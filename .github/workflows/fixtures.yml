@@ -1,0 +1,35 @@
+name: Offline fixtures
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  fixtures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Fetch Python and the pinned dependency wheels
+        run: |
+          mkdir -p "$RUNNER_TEMP/wheels"
+          docker run --rm -v "$PWD:/repo:ro" -w /repo/tacitcast \
+            -v "$RUNNER_TEMP/wheels:/wheels" python:3.13-slim \
+            python -m pip download --only-binary=:all: -d /wheels -r requirements.txt
+      - name: Run fixtures and figure checks without networking
+        run: |
+          docker run --rm --network none -v "$PWD:/repo:ro" -w /repo/tacitcast \
+            -v "$RUNNER_TEMP/wheels:/wheels:ro" python:3.13-slim sh -ec '
+              python -m pip install --no-index --find-links=/wheels -r requirements.txt
+              python preflight.py
+              python demo.py
+              python ../demo.py --branch stale
+              python -m unittest -v tests.fixtures
+              for script in plot_loop plot_recovery plot_comparisons plot_asking plot_preview build_site; do
+                python "$script.py" --check
+              done
+              python -m unittest -v tests.test_site
+            '

@@ -1,0 +1,19 @@
+{"task": "task_49", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_1807", "quote": "Modeling for this period should account for the inflated record counts resulting from the duplicate entries initiated on December 10th"},
+   {"doc": "doc_1808", "quote": "This duplication directly resulted in inflated integers being written to the primary ledger"}
+  ],
+  "start": [
+   {"doc": "doc_1807", "quote": "On December 10, 2025, a specific logic error was identified within the transactional processing module", "form": "partial"},
+   {"doc": "doc_1807", "quote": "duplicate entries initiated on December 10th", "form": "partial"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_1813", "quote": "Execution Date: 2026-01-21", "form": "end"},
+   {"doc": "doc_1812", "quote": "scheduled for execution on 2026-01-21", "form": "end"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Daily data. Window 2025-12-10 to 2026-01-21, inclusive. The documents give dates only and no clock time, so the 00:00:00 marks are not stated. The end witnesses name the patch execution date, not a stated end moment. No length. value is null, so size is empty."
+ }
+]}

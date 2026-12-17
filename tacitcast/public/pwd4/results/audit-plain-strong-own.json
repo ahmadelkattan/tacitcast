@@ -1,0 +1,103 @@
+{
+ "folder": "plain-strong",
+ "world": "own",
+ "tasks": 26,
+ "texts": {
+  "true": 293,
+  "look_alike": 650
+ },
+ "texts_with_a_note": {
+  "true": 240,
+  "look_alike": 345
+ },
+ "notes": {
+  "true": 272,
+  "look_alike": 528
+ },
+ "share_of_texts_with_a_note": {
+  "true": 0.8191126279863481,
+  "look_alike": 0.5307692307692308
+ },
+ "fields": {
+  "subject_words": {
+   "filled": 795,
+   "copied": 790,
+   "copied_loose": 792,
+   "share_copied": 0.9937106918238994,
+   "share_copied_loose": 0.9962264150943396
+  },
+  "claim_words": {
+   "filled": 800,
+   "copied": 793,
+   "copied_loose": 793,
+   "share_copied": 0.99125,
+   "share_copied_loose": 0.99125
+  },
+  "topic_words": {
+   "filled": 800,
+   "copied": 557,
+   "copied_loose": 613,
+   "share_copied": 0.69625,
+   "share_copied_loose": 0.76625
+  },
+  "start_words": {
+   "filled": 503,
+   "copied": 492,
+   "copied_loose": 492,
+   "share_copied": 0.9781312127236581,
+   "share_copied_loose": 0.9781312127236581
+  },
+  "end_words": {
+   "filled": 275,
+   "copied": 267,
+   "copied_loose": 267,
+   "share_copied": 0.9709090909090909,
+   "share_copied_loose": 0.9709090909090909
+  },
+  "length_words": {
+   "filled": 236,
+   "copied": 236,
+   "copied_loose": 236,
+   "share_copied": 1.0,
+   "share_copied_loose": 1.0
+  },
+  "size_words": {
+   "filled": 139,
+   "copied": 139,
+   "copied_loose": 139,
+   "share_copied": 1.0,
+   "share_copied_loose": 1.0
+  },
+  "text_date_words": {
+   "filled": 423,
+   "copied": 418,
+   "copied_loose": 418,
+   "share_copied": 0.9881796690307328,
+   "share_copied_loose": 0.9881796690307328
+  }
+ },
+ "what": {
+  "higher": 185,
+  "stops": 155,
+  "lower": 94,
+  "level": 52,
+  "event": 202,
+  "readings_wrong": 95,
+  "limit": 15,
+  "readings_drift_up": 2
+ },
+ "status": {
+  "happened": 547,
+  "scheduled": 149,
+  "possible": 98,
+  "cancelled": 6
+ },
+ "subject_named": {
+  "true": 260,
+  "look_alike": 439
+ },
+ "subject_not_in_text": {
+  "true": 1,
+  "look_alike": 1
+ }
+}

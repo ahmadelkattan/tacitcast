@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TacitCast · Should the buyer ask the sales rep first?</title>
+<meta name="description" content="A recorded run: TacitCast listens to what a sales rep already says and asks only when a question is worth its cost.">
+<meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TacitCast">
+<meta property="og:url" content="https://ahmadelkattan.github.io/tacitcast/">
+<meta property="og:title" content="TacitCast · Should the buyer ask the sales rep first?">
+<meta property="og:description" content="A recorded run: TacitCast listens to what a sales rep already says and asks only when a question is worth its cost.">
+<meta property="og:image" content="https://ahmadelkattan.github.io/tacitcast/preview-1200x627.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="The TacitCast loop in ten steps around a claim record: a work request is read, forecast and decided; past forecasts are scored, misses reviewed, and the missing context is named, then heard or asked for.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TacitCast · Should the buyer ask the sales rep first?">
+<meta name="twitter:description" content="A recorded run: TacitCast listens to what a sales rep already says and asks only when a question is worth its cost.">
+<meta name="twitter:image" content="https://ahmadelkattan.github.io/tacitcast/preview-1200x627.png">
+<meta name="twitter:image:alt" content="The TacitCast loop in ten steps around a claim record: a work request is read, forecast and decided; past forecasts are scored, misses reviewed, and the missing context is named, then heard or asked for.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="demo-page">
+<header class="bar">
+  <a class="brand" href="index.html" aria-label="TacitCast, home"><svg class="brandmark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="2.75" r="2.6" fill="var(--mark)" stroke="var(--onmark)" stroke-width="1.2"/></svg><span><span class="brand-name">TacitCast</span><span class="brand-line">Bringing what people know into business forecasts, when it’s worth getting.</span></span></a>
+  <nav aria-label="Pages"><a href="findings.html">Findings</a></nav>
+</header>
+<main>
+<noscript><style>.intro, .more { display: none }</style><p class="noscript">The run plays with JavaScript. The explanation below, the findings and the code are readable without it.</p></noscript>
+<section class="intro" id="intro" aria-labelledby="intro-title">
+  <div class="opening">
+    <h1 id="intro-title">Should the buyer order 30 more cases?</h1>
+    <p>Forecasts miss what people at a company already know, and asking them costs time. TacitCast listens first, then weighs the cost of asking.</p>
+    <figure class="tally">
+      <figcaption>Thursday delivery</figcaption>
+      <svg viewBox="0 0 360 142" role="img" aria-labelledby="tally-title">
+      <title id="tally-title">100 firm cases and up to 40 more. 110 scheduled, leaving a possible gap of 30 cases.</title>
+      <text x="5" y="18">100 firm</text>
+      <text x="355" y="18" text-anchor="end">Up to 40 more</text>
+      <g class="stock" transform="translate(5.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(30.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(55.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(80.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(105.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(130.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(155.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(180.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(205.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(230.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="possible" transform="translate(255.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="possible" transform="translate(280.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="possible" transform="translate(305.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="possible" transform="translate(330.00 27) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <text x="5" y="75">110 scheduled</text>
+      <text x="355" y="75" text-anchor="end">Up to 30 short</text>
+      <g class="stock" transform="translate(5.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(30.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(55.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(80.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(105.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(130.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(155.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(180.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(205.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(230.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="stock" transform="translate(255.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="short" transform="translate(280.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="short" transform="translate(305.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <g class="short" transform="translate(330.00 84) scale(1.000)"><rect x="1" y="1" width="19" height="19" rx="1"/><path d="M8 1v6l2.5-1.6L13 7V1M5 16h4"/></g>
+      <text class="unit" x="5" y="135">Each box represents 10 cases.</text></svg>
+    </figure>
+    <p class="premise">A shop may need 40 more cases of juice. Watch how a sales rep’s reply can change a simulated buyer’s order by 16:00 on Monday.</p>
+    <p class="guide">Six recorded examples follow. In the first, a timely yes pays. In the last, a stale yes costs about three times as much.</p>
+    <div class="start-options">
+      <button id="start" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l12 8-12 8Z"/></svg>Start</button>
+      <button id="manual" type="button">Step by step</button>
+    </div>
+  </div>
+</section>
+<section class="demo" id="demo" aria-label="A recorded run of the loop" hidden>
+  <div class="company">
+    <div class="company-head">
+      <span class="when" id="when"></span>
+      <span class="example-name" id="example-name"></span>
+    </div>
+    <div class="scene" id="scene"></div>
+    <p class="quiet">Simulated company · recorded run</p>
+  </div>
+  <div class="loop" id="loop">
+    <div class="track" id="track">
+      <svg class="ring" id="ring" aria-hidden="true"></svg>
+      <ol class="steps" id="steps" aria-label="The loop’s steps"></ol>
+      <div class="stage" id="stage" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="readout"><p class="caption" id="caption"></p><p class="sr-only" id="announce" aria-live="polite"></p></div>
+  <div class="controls" role="group" aria-label="Playback">
+    <span class="reading-progress" aria-hidden="true"></span>
+    <button class="ctl" id="prev" type="button" aria-label="Previous step"><svg class="icon" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="ctl" id="play" type="button" aria-label="Play"><svg class="icon" viewBox="0 0 24 24"><path id="play-icon" d="M9 5v14M15 5v14"/></svg></button>
+    <button class="ctl" id="next" type="button" aria-label="Next step"><svg class="icon" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="examples" role="group" aria-labelledby="examples-label">
+      <span id="examples-label">Examples</span>
+      <button class="ex" type="button" data-example="0" aria-pressed="false" aria-label="Example 1: Correct answer in time">1</button>
+      <button class="ex" type="button" data-example="1" aria-pressed="false" aria-label="Example 2: Answer corrected in time">2</button>
+      <button class="ex" type="button" data-example="2" aria-pressed="false" aria-label="Example 3: Correct answer, too late">3</button>
+      <button class="ex" type="button" data-example="3" aria-pressed="false" aria-label="Example 4: No answer">4</button>
+      <button class="ex" type="button" data-example="4" aria-pressed="false" aria-label="Example 5: Wrong answer">5</button>
+      <button class="ex" type="button" data-example="5" aria-pressed="false" aria-label="Example 6: Stale answer, acted on">6</button>
+    </div>
+  </div>
+</section>
+<a class="more" href="#about"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17M5 13l7 7 7-7"/></svg>How to read the examples</a>
+<section class="about" id="about" aria-labelledby="about-title">
+  <div class="about-inner">
+    <h2 id="about-title">What you are watching</h2>
+    <p>A simulated juice company. A customer, S01, may add 40 cases to the delivery on Thu 6 Nov, and the plan has 10 spare, so 30 are not covered. By 16:00 the loop must decide whether to buy a spare batch. The person who would know is Torin Kelvi, the sales rep. The loop listens to what he already says, asks him when a question is worth its cost, and checks his answer against the order book the next day. Each example is one recorded branch of the same first Monday, followed by its next bid. Fictional demonstration on 48 chosen pairs of Mondays only.</p>
+    <h3>Six recorded examples, strongest answer first</h3>
+    <p>Each answer is judged against the next day’s order book. First comes a correct answer that was in the record by the deadline, then a correct answer that came too late, then no answer, then a wrong or stale answer. Within a group, the larger recorded net against records alone comes first.</p>
+    <p>Start plays the first two examples in full. From the third, steps that match the previous example pass quickly. Use the arrows to read any step at your own pace. The numbered buttons select an example.</p>
+    <ol class="ex-list">
+      <li><b>Correct answer in time.</b> First Monday: released 140, demand 140, +7.55. Second bid: released 140, demand 140, +7.55.</li>
+      <li><b>Answer corrected in time.</b> First Monday: released 110, demand 100, −0.25. Second bid: released 140, demand 140, +7.55.</li>
+      <li><b>Correct answer, too late.</b> First Monday: released 110, demand 140, −0.25. Second bid: released 140, demand 140, +7.55.</li>
+      <li><b>No answer.</b> First Monday: released 110, demand 140, −0.25. Second bid: released 110, demand 140, 0.00.</li>
+      <li><b>Wrong answer.</b> First Monday: released 110, demand 140, −0.25. Second bid: released 110, demand 140, 0.00.</li>
+      <li><b>Stale answer, acted on.</b> First Monday: released 140, demand 100, −22.45. Second bid: released 110, demand 140, 0.00.</li>
+    </ol>
+    <p>Nets are in units of one case’s sale price, against records alone: a buyer that reads the same messages but never asks. On the first Monday one of the six examples gained; on the second bid examples 1 to 3 each gained 7.55 and examples 4 to 6 matched records alone. Across all 96 decisions in the primary setting, where replies can be late or missing and the rep may withhold a correction, the loop gained on 9, lost on 29 and matched records alone on 58; it made 38 calls and finished −72.50. The buyer who always asks made 96 calls and finished −49.20. In a check made after the run, carrying trust in Torin from the first Monday to the second cost 22.45 more than resetting it, over all the chosen pairs. That total is separate from the sixth example’s loss of the same size.</p>
+    <h3>Who acts</h3>
+    <ul class="legend">
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5ZM5.25 20.25c.55-3.95 3.3-6.25 6.75-6.25s6.2 2.3 6.75 6.25"/></svg><span><b>A person acts.</b> In this run people are simulated: a script decides what they know.</span></li>
+      <li><svg class="icon agent" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8.25h8a3 3 0 0 1 3 3v5.5a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3v-5.5a3 3 0 0 1 3-3ZM12 8.25V5.5M12 5.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM9.5 13v1.75M14.5 13v1.75M2.75 12.75v3M21.25 12.75v3"/></svg><span><b>A language model or agent acts.</b> It words the rep’s replies and, as his assistant, files what he says.</span></li>
+      <li><span class="pill-key" aria-hidden="true"></span><span><b>Code acts.</b> The loop’s own code calls no model; the model at listening and asking is part of the simulation.</span></li>
+      <li><span class="pill-key mark" aria-hidden="true"></span><span><b>Yellow steps</b> are where what people know enters: listening and asking.</span></li>
+    </ul>
+    <p class="links"><a href="findings.html">Findings</a> · <a href="https://github.com/ahmadelkattan/tacitcast">The code and the full write-up</a> · <a href="https://github.com/ahmadelkattan/tacitcast/blob/main/tacitcast/docs/loop-demo.md">The demonstration in detail</a></p>
+  </div>
+</section>
+</main>
+<script src="data.js"></script>
+<script src="loop.js"></script>
+</body>
+</html>

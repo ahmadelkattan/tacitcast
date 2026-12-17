@@ -1,0 +1,9 @@
+{"task": "task_106", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_3877", "quote": "the local reservoir at Central-Hub-005 has reached a zero-balance state."}, {"doc": "doc_3878", "quote": "the dispensing mechanism contains no physical currency to facilitate requests from users."}],
+   "start": [{"doc": "doc_3877", "quote": "The fiscal shortfall associated with this depletion event began at 00:00 on November 12, 1996.", "form": "calendar"}, {"doc": "doc_3878", "quote": "The system clock registered a fiscal shortfall starting at midnight on November 12, 1996.", "form": "calendar"}, {"doc": "doc_3879", "quote": "beginning at 00:00 on November 12, 1996", "form": "calendar"}],
+   "end_or_length": [{"doc": "doc_3877", "quote": "remained in effect for a 1-day duration, spanning the full 24-hour cycle until 00:00 on November 13, 1996.", "form": "length"}, {"doc": "doc_3879", "quote": "The resulting lack of available funds persisted continuously for the full 1-day duration.", "form": "length"}, {"doc": "doc_3880", "quote": "Due to the 24-hour depletion window (ending 00:00 Nov 13, 1996)", "form": "end"}],
+   "size": [],
+   "start_needs": "none",
+   "notes": "Start 00:00 on Nov 12 1996 and a 1-day length are stated in several documents; doc_3877 also gives the end as 00:00 on Nov 13 1996. Size is empty because value is null."}
+]}

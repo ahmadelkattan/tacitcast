@@ -1,0 +1,1 @@
+{"completion_tokens":76,"cost":0.00010808,"model":"deepseek/deepseek-v3.2","prompt_tokens":848,"text":"{\"facts\":[{\"route\":\"mask\",\"start\":\"A\",\"end\":\"B\",\"effect\":\"\"},{\"route\":\"mask\",\"start\":\"C\",\"end\":\"D\",\"effect\":\"\"},{\"route\":\"limit\",\"start\":\"2025-10-08 00:06:52\",\"end\":\"2025-10-08 00:08:31\",\"effect\":\"\"}]}"}

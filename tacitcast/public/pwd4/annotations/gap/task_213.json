@@ -1,0 +1,20 @@
+{"task": "task_213", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_7840", "quote": "the unit entered a persistent state of malfunction"},
+     {"doc": "doc_7841", "quote": "the unit continued to process information and generate continuous data logs while in a compromised operational state"}
+   ],
+   "start": [
+     {"doc": "doc_7842", "quote": "the hours starting 2025-08-01 00:00", "form": "iso"},
+     {"doc": "doc_7842", "quote": "remained active from August 1, 2025", "form": "partial"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_7842", "quote": "through 2025-08-12 10:00 inclusive", "form": "end"},
+     {"doc": "doc_7843", "quote": "correspond to the measurements through the 10:00:00 timestamp", "form": "end"},
+     {"doc": "doc_7841", "quote": "with the final compromised log entry recorded at 10:00:00", "form": "end"}
+   ],
+   "size": [],
+   "start_needs": "none",
+   "notes": "Start (2025-08-01 00:00) is stated only in doc_7842; end (10:00, inclusive) is in docs 7841, 7842 and 7843; no length is stated; size is empty because value is null."
+  }
+]}

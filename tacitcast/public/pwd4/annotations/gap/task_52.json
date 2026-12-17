@@ -1,0 +1,19 @@
+{"task": "task_52", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_1928", "quote": "spanning from 2025-11-12 00:00:00 through 2025-12-27 00:00:00, applies specifically to Vista Optical Store sales volume calculations"},
+   {"doc": "doc_1927", "quote": "the period of anomalous data inflation spans exactly from 2025-11-12 00:00:00 through 2025-12-27 00:00:00"}
+  ],
+  "start": [
+   {"doc": "doc_1927", "quote": "spans exactly from 2025-11-12 00:00:00 through 2025-12-27 00:00:00", "form": "iso"},
+   {"doc": "doc_1928", "quote": "spanning from 2025-11-12 00:00:00 through 2025-12-27 00:00:00", "form": "iso"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_1928", "quote": "through 2025-12-27 00:00:00", "form": "end"},
+   {"doc": "doc_1927", "quote": "through 2025-12-27 00:00:00", "form": "end"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Window 2025-11-12 00:00:00 to 2025-12-27 00:00:00, inclusive. The documents say 'through', so the end is the inclusive last moment as stated. No document states the length. doc_1931 gives dates only and is not used. value is null, so size is empty."
+ }
+]}

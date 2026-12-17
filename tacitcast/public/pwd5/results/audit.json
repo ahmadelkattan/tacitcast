@@ -1,0 +1,116 @@
+{
+  "channels": {
+    "cards": {
+      "calls": 11952,
+      "invalid_json": 260,
+      "unusable": 260,
+      "valid_empty_objects": 0
+    },
+    "native": {
+      "calls": 60,
+      "invalid_json": 0,
+      "unusable": 0,
+      "valid_empty_objects": 0
+    },
+    "relay": {
+      "calls": 391,
+      "invalid_json": 0,
+      "unusable": 0,
+      "valid_empty_objects": 0
+    },
+    "reply": {
+      "calls": 391,
+      "invalid_json": 4,
+      "unusable": 0,
+      "valid_empty_objects": 0
+    }
+  },
+  "draft": {
+    "aside": {
+      "different or missing subject": 182,
+      "time unresolved or outside clock": 84,
+      "undated lead for a question": 93
+    },
+    "events": {
+      "open": 10,
+      "unconfirmed": 5
+    },
+    "notes": 374,
+    "questions_available": 10,
+    "tasks": 80,
+    "texts": 728
+  },
+  "listen": {
+    "aside": {
+      "different or missing subject": 376,
+      "time unresolved or outside clock": 701,
+      "undated lead for a question": 565
+    },
+    "events": {
+      "conflict": 112,
+      "no change": 2,
+      "open": 116,
+      "unconfirmed": 52
+    },
+    "notes": 2266,
+    "questions_available": 115,
+    "tasks": 133,
+    "texts": 4428
+  },
+  "review_reasons": {
+    "conflict": 260,
+    "conflict end": 29,
+    "conflict end size": 26,
+    "conflict size": 28,
+    "different or missing subject": 4995,
+    "hedge, alternative or fragment": 918,
+    "no change": 41,
+    "open end": 24,
+    "open end size": 33,
+    "open kind": 41,
+    "open size": 70,
+    "outside requested forecast and no past miss": 336,
+    "time unresolved or outside clock": 3208,
+    "unconfirmed": 116,
+    "undated lead for a question": 4430
+  },
+  "slice": {
+    "same_as_full": 1,
+    "texts": 132,
+    "texts_per_task": {
+      "0": 59,
+      "1": 43,
+      "2": 14,
+      "3": 12,
+      "4": 2,
+      "5": 2,
+      "7": 1
+    }
+  },
+  "threshold_differences": {
+    "thin0_two_minus_one": {
+      "discarded": 0,
+      "interval": [
+        -6.067182404395596,
+        57.87562100699088
+      ],
+      "points": 17.983883290442833
+    },
+    "thin1_two_minus_one": {
+      "discarded": 0,
+      "interval": [
+        2.019544194628856,
+        81.2694038522181
+      ],
+      "points": 28.611582302138483
+    },
+    "thin2_two_minus_one": {
+      "discarded": 0,
+      "interval": [
+        4.617131409312626,
+        88.18902893288102
+      ],
+      "points": 31.91212284732048
+    }
+  }
+}

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="650" viewBox="0 0 1080 650" role="img" aria-labelledby="title description">
+<title id="title">How do questions change errors with simulated people?</title>
+<desc id="description">199 development tasks   ·   Mean scaled CRPS   ·   Lower scores are better. Simulated routing policies share one initial search. Each dot shows a question budget’s error.</desc>
+<rect width="1080" height="650" fill="white"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="30.00" y="42.00" fill="#152e42" font-size="30" font-weight="700" text-anchor="start">How do questions change errors with simulated people?</text>
+<text x="30.00" y="71.00" fill="#4b6071" font-size="18" font-weight="400" text-anchor="start">199 development tasks   ·   Mean scaled CRPS   ·   Lower scores are better</text>
+<line x1="30.00" y1="91.00" x2="1050.00" y2="91.00" stroke="#cdd9e0" stroke-width="1"/>
+<text x="505.00" y="127.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">Score</text>
+<text x="631.00" y="127.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">Recovered</text>
+<text x="737.00" y="127.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">Taps</text>
+<text x="866.00" y="127.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">Wrong desk</text>
+<text x="1048.00" y="127.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">Gain per tap</text>
+<line x1="31.00" y1="151.00" x2="31.00" y2="169.00" stroke="#74488b" stroke-width="4"/>
+<text x="43.00" y="167.00" fill="#74488b" font-size="18" font-weight="700" text-anchor="start">Learned routing</text>
+<text x="43.00" y="204.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="start">No questions</text>
+<line x1="213.00" y1="198.00" x2="375.00" y2="198.00" stroke="#cdd9e0" stroke-width="1"/>
+<circle cx="343.54" cy="198.00" r="6" stroke="white" fill="#74488b"/>
+<text x="505.00" y="204.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.2896481</text>
+<text x="631.00" y="204.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">33.6%</text>
+<text x="737.00" y="204.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0</text>
+<text x="866.00" y="204.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0</text>
+<text x="1048.00" y="204.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">—</text>
+<text x="43.00" y="238.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="start">One question</text>
+<line x1="213.00" y1="232.00" x2="375.00" y2="232.00" stroke="#cdd9e0" stroke-width="1"/>
+<circle cx="338.93" cy="232.00" r="6" stroke="white" fill="#74488b"/>
+<text x="505.00" y="238.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.2895852</text>
+<text x="631.00" y="238.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">33.7%</text>
+<text x="737.00" y="238.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">199</text>
+<text x="866.00" y="238.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">71</text>
+<text x="1048.00" y="238.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">+0.0000630</text>
+<text x="43.00" y="272.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="start">Two questions</text>
+<line x1="213.00" y1="266.00" x2="375.00" y2="266.00" stroke="#cdd9e0" stroke-width="1"/>
+<circle cx="375.00" cy="266.00" r="6" stroke="white" fill="#74488b"/>
+<text x="505.00" y="272.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.2900784</text>
+<text x="631.00" y="272.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">33.0%</text>
+<text x="737.00" y="272.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">398</text>
+<text x="866.00" y="272.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">184</text>
+<text x="1048.00" y="272.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">-0.0002151</text>
+<line x1="31.00" y1="292.00" x2="31.00" y2="310.00" stroke="#74488b" stroke-width="4"/>
+<text x="43.00" y="308.00" fill="#74488b" font-size="18" font-weight="700" text-anchor="start">Fixed routing</text>
+<text x="43.00" y="345.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="start">No questions</text>
+<line x1="213.00" y1="339.00" x2="375.00" y2="339.00" stroke="#cdd9e0" stroke-width="1"/>
+<circle cx="343.54" cy="339.00" r="6" stroke="white" fill="#74488b"/>
+<text x="505.00" y="345.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.2896481</text>
+<text x="631.00" y="345.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">33.6%</text>
+<text x="737.00" y="345.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0</text>
+<text x="866.00" y="345.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0</text>
+<text x="1048.00" y="345.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">—</text>
+<text x="43.00" y="379.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="start">One question</text>
+<line x1="213.00" y1="373.00" x2="375.00" y2="373.00" stroke="#cdd9e0" stroke-width="1"/>
+<circle cx="336.38" cy="373.00" r="6" stroke="white" fill="#74488b"/>
+<text x="505.00" y="379.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.2895503</text>
+<text x="631.00" y="379.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">33.8%</text>
+<text x="737.00" y="379.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">199</text>
+<text x="866.00" y="379.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">114</text>
+<text x="1048.00" y="379.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">+0.0000979</text>
+<text x="43.00" y="413.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="start">Two questions</text>
+<line x1="213.00" y1="407.00" x2="375.00" y2="407.00" stroke="#cdd9e0" stroke-width="1"/>
+<circle cx="343.22" cy="407.00" r="6" stroke="white" fill="#74488b"/>
+<text x="505.00" y="413.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.2896438</text>
+<text x="631.00" y="413.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">33.6%</text>
+<text x="737.00" y="413.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">398</text>
+<text x="866.00" y="413.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">218</text>
+<text x="1048.00" y="413.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">+0.0000021</text>
+<line x1="31.00" y1="433.00" x2="31.00" y2="451.00" stroke="#74488b" stroke-width="4"/>
+<text x="43.00" y="449.00" fill="#74488b" font-size="18" font-weight="700" text-anchor="start">Random routing</text>
+<text x="43.00" y="486.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="start">No questions</text>
+<line x1="213.00" y1="480.00" x2="375.00" y2="480.00" stroke="#cdd9e0" stroke-width="1"/>
+<circle cx="343.54" cy="480.00" r="6" stroke="white" fill="#74488b"/>
+<text x="505.00" y="486.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.2896481</text>
+<text x="631.00" y="486.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">33.6%</text>
+<text x="737.00" y="486.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0</text>
+<text x="866.00" y="486.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0</text>
+<text x="1048.00" y="486.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">—</text>
+<text x="43.00" y="520.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="start">One question</text>
+<line x1="213.00" y1="514.00" x2="375.00" y2="514.00" stroke="#cdd9e0" stroke-width="1"/>
+<circle cx="213.00" cy="514.00" r="6" stroke="white" fill="#74488b"/>
+<text x="505.00" y="520.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.2878631</text>
+<text x="631.00" y="520.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">36.0%</text>
+<text x="737.00" y="520.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">199</text>
+<text x="866.00" y="520.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">106</text>
+<text x="1048.00" y="520.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">+0.0017850</text>
+<text x="43.00" y="554.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="start">Two questions</text>
+<line x1="213.00" y1="548.00" x2="375.00" y2="548.00" stroke="#cdd9e0" stroke-width="1"/>
+<circle cx="213.96" cy="548.00" r="6" stroke="white" fill="#74488b"/>
+<text x="505.00" y="554.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.2878762</text>
+<text x="631.00" y="554.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">36.0%</text>
+<text x="737.00" y="554.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">398</text>
+<text x="866.00" y="554.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">234</text>
+<text x="1048.00" y="554.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">+0.0008860</text>
+<line x1="30.00" y1="575.00" x2="1048.00" y2="575.00" stroke="#cdd9e0" stroke-width="1"/>
+<text x="30.00" y="604.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">Each route starts with the same pooled read. Dots farther left mean less error. A wrong desk holds no supporting file.</text>
+<text x="30.00" y="627.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">Recovery uses the supplied stack’s gain over TimesFM. Gain per tap counts all questions, including unanswered ones.</text>
+</g></svg>

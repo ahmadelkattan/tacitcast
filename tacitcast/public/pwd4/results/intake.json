@@ -1,0 +1,29 @@
+{
+ "deepseek/deepseek-v4-flash": {
+  "replies": 22533,
+  "replies_not_json": 7,
+  "calls_written": 13897,
+  "read_one_shape": 11909,
+  "read": 13897,
+  "unread": 0,
+  "past_the_eighth": 0
+ },
+ "qwen/qwen3.8-flash": {
+  "replies": 6388,
+  "replies_not_json": 5,
+  "calls_written": 3547,
+  "read_one_shape": 1163,
+  "read": 3504,
+  "unread": 43,
+  "past_the_eighth": 0
+ },
+ "deepseek/deepseek-v4-pro-0813": {
+  "replies": 2117,
+  "replies_not_json": 0,
+  "calls_written": 1887,
+  "read_one_shape": 1887,
+  "read": 1887,
+  "unread": 0,
+  "past_the_eighth": 0
+ }
+}

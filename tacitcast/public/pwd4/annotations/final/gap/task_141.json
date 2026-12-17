@@ -1,0 +1,32 @@
+{
+ "task": "task_141",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_5271", "quote": "current regional consumption is operating at a factor of triple ordinary levels"},
+    {"doc": "doc_5270", "quote": "the elevated consumption levels observed in the city of Vesper Heights (kW) are tied specifically to the intensified mechanical load event"},
+    {"doc": "doc_5269", "quote": "The local distribution network is experiencing a significant surge in current demand"}
+   ],
+   "start": [
+    {"doc": "doc_5266", "quote": "Commencement Time: 16:00 (4:00 PM) LST", "form": "partial"},
+    {"doc": "doc_5266", "quote": "Event Date: May 13, 2012", "form": "partial"},
+    {"doc": "doc_5267", "quote": "On May 13, 2012, internal meteorological station logs", "form": "partial"},
+    {"doc": "doc_5267", "quote": "commencing at 4:00 PM", "form": "partial"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_5266", "quote": "Event Duration: 120 Minutes", "form": "length"},
+    {"doc": "doc_5267", "quote": "during a 120-minute window", "form": "length"},
+    {"doc": "doc_5272", "quote": "a concentrated two-hour window", "form": "length"},
+    {"doc": "doc_5266", "quote": "Conclusion Time: 18:00 (6:00 PM) LST", "form": "end"}
+   ],
+   "size": [
+    {"doc": "doc_5271", "quote": "Regional Multiplier: 3x baseline", "form": "literal"},
+    {"doc": "doc_5271", "quote": "current regional consumption is operating at a factor of triple ordinary levels", "form": "reworded"},
+    {"doc": "doc_5277", "quote": "power intake remained at a factor of triple ordinary levels", "form": "reworded"}
+   ],
+   "start_needs": "join",
+   "notes": "The date (May 13, 2012) and the 16:00 start are in doc_5266 on separate lines, and doc_5267 gives the date and 4:00 PM in separate phrases, so no single quote holds both. The 120-minute length and 3x level are stated consistently, but docs 5272 to 5276 describe a conservation-driven drop in cooling load on the same date, which contradicts the surge narrative in docs 5268 to 5271; that conflict is not resolved by any quote here. doc_5271 also gives a 600% counterfactual that is not the reference value and was not used."
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "task": "task_170",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_6325", "quote": "the frequency of withdrawal requests increased by a factor of five (5x)"},
+    {"doc": "doc_6323", "quote": "deviates significantly from the anticipated distribution of withdrawal events at Kiosk-Sigma-9"},
+    {"doc": "doc_6322", "quote": "a primary driver for the heightened frequency and total volume of withdrawals"}
+   ],
+   "start": [
+    {"doc": "doc_6316", "quote": "The localized festive commemoration begins at midnight on January 30th during the late 1990s (1998)", "form": "calendar"},
+    {"doc": "doc_6323", "quote": "spanning the period of 1998-01-30 to 1998-02-03", "form": "partial"},
+    {"doc": "doc_6324", "quote": "beginning January 30, 1998", "form": "partial"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_6316", "quote": "The event schedule consists of a 96-hour window", "form": "length"},
+    {"doc": "doc_6317", "quote": "specifically covering a 96-hour window", "form": "length"},
+    {"doc": "doc_6320", "quote": "Four-day festival schedule ending February 3rd", "form": "length"},
+    {"doc": "doc_6316", "quote": "This period concludes exactly at midnight on February 3rd, 1998", "form": "end"}
+   ],
+   "size": [
+    {"doc": "doc_6325", "quote": "a factor of five (5x)", "form": "literal"},
+    {"doc": "doc_6325", "quote": "represents a definitive quintuple expansion", "form": "reworded"},
+    {"doc": "doc_6325", "quote": "culminating in the fivefold multiplier recorded", "form": "reworded"}
+   ],
+   "start_needs": "none",
+   "notes": "The documents agree on a fivefold rise in withdrawals over a 96-hour (four-day) window from midnight on January 30, 1998 to midnight on February 3, 1998. The start clock time is written only as midnight, not as 00:00:00, and doc_6316 gives the date and midnight in one sentence. doc_6325 is the only document that states the 5x factor as a multiplier on withdrawal frequency; the other documents describe the surge without a number."
+  }
+ ]
+}

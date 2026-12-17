@@ -1,0 +1,212 @@
+{
+ "world": "pooled",
+ "all": {
+  "tasks": 80,
+  "notes": 374,
+  "a time that is read, and that no rule places on the series": 17,
+  "words in which code finds no time": 47
+ },
+ "by_clock": {
+  "1 day": {
+   "tasks": 12,
+   "notes": 16,
+   "words in which code finds no time": 4
+  },
+  "1 hour": {
+   "tasks": 22,
+   "notes": 185,
+   "a time that is read, and that no rule places on the series": 14,
+   "words in which code finds no time": 15
+  },
+  "13 minutes": {
+   "tasks": 3,
+   "notes": 19,
+   "a time that is read, and that no rule places on the series": 1
+  },
+  "26 hours": {
+   "tasks": 2,
+   "notes": 7,
+   "a time that is read, and that no rule places on the series": 1
+  },
+  "28 days": {
+   "tasks": 5,
+   "notes": 25,
+   "words in which code finds no time": 6
+  },
+  "31 days": {
+   "tasks": 10,
+   "notes": 44,
+   "words in which code finds no time": 13
+  },
+  "365 days": {
+   "tasks": 3
+  },
+  "366 days": {
+   "tasks": 2,
+   "notes": 9
+  },
+  "6 hours": {
+   "tasks": 2,
+   "notes": 1
+  },
+  "7 days": {
+   "tasks": 13,
+   "notes": 68,
+   "words in which code finds no time": 9,
+   "a time that is read, and that no rule places on the series": 1
+  },
+  "90 days": {
+   "tasks": 6
+  }
+ },
+ "examples": {
+  "a time that is read, and that no rule places on the series": [
+   {
+    "clock": "1 hour",
+    "start_words": "April 2021",
+    "end_words": "",
+    "text_date_words": "July 15, 2021"
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "",
+    "end_words": "early February",
+    "text_date_words": ""
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "October 2017",
+    "end_words": "January 2018",
+    "text_date_words": ""
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "June 8",
+    "end_words": "",
+    "text_date_words": "July 2023 Update"
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "July 14",
+    "end_words": "",
+    "text_date_words": "July 2023 Update"
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "June 8",
+    "end_words": "",
+    "text_date_words": "July 2023 Update"
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "July 2015",
+    "end_words": "through July 2015",
+    "text_date_words": ""
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "early April 2023",
+    "end_words": "",
+    "text_date_words": "June 15, 2023"
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "from mid-June",
+    "end_words": "mid-July 2023",
+    "text_date_words": ""
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "",
+    "end_words": "late August",
+    "text_date_words": "June 2023"
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "April 2015",
+    "end_words": "",
+    "text_date_words": "Date: January 12, 2016"
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "early December",
+    "end_words": "",
+    "text_date_words": "November 28"
+   }
+  ],
+  "words in which code finds no time": [
+   {
+    "clock": "1 hour",
+    "start_words": "August, October, and November",
+    "end_words": "",
+    "text_date_words": ""
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "second and third weeks of April",
+    "end_words": "",
+    "text_date_words": "March 1, 202X"
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "February",
+    "end_words": "",
+    "text_date_words": "March 1, 202X"
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "second and third weeks of April",
+    "end_words": "",
+    "text_date_words": "March 1, 202X"
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "the early part of the new year",
+    "end_words": "",
+    "text_date_words": ""
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "during the month",
+    "end_words": "",
+    "text_date_words": ""
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "By the start of the following month",
+    "end_words": "",
+    "text_date_words": ""
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "since the start of the last peak period",
+    "end_words": "",
+    "text_date_words": "December 15, 2022"
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "October",
+    "end_words": "",
+    "text_date_words": ""
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "within the same month",
+    "end_words": "",
+    "text_date_words": ""
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "since the initial shift occurred",
+    "end_words": "",
+    "text_date_words": ""
+   },
+   {
+    "clock": "1 hour",
+    "start_words": "first week of Month 8",
+    "end_words": "",
+    "text_date_words": "Reporting Period: Month 8 Forecast"
+   }
+  ]
+ }
+}

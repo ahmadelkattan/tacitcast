@@ -1,0 +1,23 @@
+{"task": "task_172", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_6387", "quote": "the direct cause of the increased volume of users at local banking infrastructure"},
+     {"doc": "doc_6386", "quote": "leads to a marked increase in the immediate need for liquid funds among the public"},
+     {"doc": "doc_6388", "quote": "Automated teller machines (ATMs) and local banking branches are currently experiencing high demand levels"}
+   ],
+   "start": [
+     {"doc": "doc_6383", "quote": "inaugurated at midnight on September 5, 1997", "form": "calendar"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_6383", "quote": "scheduled to span a continuous timeframe of exactly 264 hours", "form": "length"},
+     {"doc": "doc_6384", "quote": "to conclude exactly 264 hours after the opening ceremony", "form": "length"},
+     {"doc": "doc_6383", "quote": "concludes 264 hours after the opening ceremony", "form": "relative"}
+   ],
+   "size": [
+     {"doc": "doc_6388", "quote": "Cash payout transaction volumes have reached five times the baseline expectations for this period", "form": "literal"},
+     {"doc": "doc_6388", "quote": "the total withdrawal count has reached five times the typical frequency", "form": "literal"}
+   ],
+   "start_needs": "none",
+   "notes": "The midnight 5 September 1997 start is in doc_6383, the 264-hour length (11 days, converted by arithmetic) in docs 6383 and 6384, and only doc_6388 states the 5x multiplier."
+  }
+]}

@@ -1,0 +1,9 @@
+{"task": "task_89", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_3293", "quote": "every mechanical asset within the structure, including the primary self-service banking terminal (ATM-Reference-55), is currently de-energized."}, {"doc": "doc_3294", "quote": "the public entry points are strictly barred"}],
+   "start": [{"doc": "doc_3292", "quote": "the maintenance schedule is officially activated at 12:00 AM on November 12, 1996.", "form": "calendar"}, {"doc": "doc_3291", "quote": "The maintenance schedule for this specific protocol is officially activated at 00:00 on November 12, 1996.", "form": "calendar"}],
+   "end_or_length": [{"doc": "doc_3294", "quote": "During this 24-hour interval, no entry will be permitted under any circumstances.", "form": "length"}, {"doc": "doc_3295", "quote": "Normal service is scheduled to resume exactly twenty-four hours after the initial cessation.", "form": "length"}, {"doc": "doc_3295", "quote": "This service resumption coincides with the date successfully incrementing to 1996-11-13.", "form": "end"}],
+   "size": [],
+   "start_needs": "none",
+   "notes": "Start 00:00 on Nov 12 1996 and a 24-hour length are stated; the end date 1996-11-13 is date only. doc_3291 is about the Zenith Pavilion and does not name the ATM. Size is empty because value is null."}
+]}

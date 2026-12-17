@@ -1,0 +1,24 @@
+{"task": "task_171", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_6355", "quote": "has resulted in localized spikes in withdrawal volumes"},
+     {"doc": "doc_6356", "quote": "automated teller machines (ATMs) and local bank branches are currently experiencing an overwhelming demand for liquid funds"},
+     {"doc": "doc_6357", "quote": "The triple-rate consumption of available cash units recorded this week"}
+   ],
+   "start": [
+     {"doc": "doc_6351", "quote": "Date: 1997-03-22", "form": "partial"},
+     {"doc": "doc_6351", "quote": "Time: 00:00:00", "form": "partial"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_6352", "quote": "foot traffic remains consistent for a full one-week duration", "form": "length"},
+     {"doc": "doc_6353", "quote": "the influx of attendees reached its peak and sustained itself through the morning of March 29, 1997", "form": "end"},
+     {"doc": "doc_6352", "quote": "the influx of attendees reaches its peak and sustains itself through the morning of 1997-03-29", "form": "end"}
+   ],
+   "size": [
+     {"doc": "doc_6356", "quote": "demonstrate a three-fold increase in the extraction of paper money compared to baseline averages established in previous quarters", "form": "reworded"},
+     {"doc": "doc_6357", "quote": "The triple-rate consumption of available cash units recorded this week", "form": "reworded"}
+   ],
+   "start_needs": "join",
+   "notes": "The date and clock time sit on separate lines of doc_6351, so no single quote gives both; the 7-day length is in doc_6352 and the end through the morning of 03-29 in docs 6352 and 6353."
+  }
+]}

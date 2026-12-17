@@ -1,0 +1,24 @@
+{
+ "task": "task_42",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_1548", "quote": "This error resulted in the recursive generation of transaction logs"},
+    {"doc": "doc_1548", "quote": "the ledger entries for the period in question were regenerating or multiplying at a rate inconsistent with actual sales activity"},
+    {"doc": "doc_1552", "quote": "Following the identification of inflated sales volume data for Nuance Cosmetic Lab"}
+   ],
+   "start": [
+    {"doc": "doc_1548", "quote": "the engine error began manifesting shortly after the midnight shift on October 12, 2025", "form": "calendar"},
+    {"doc": "doc_1549", "quote": "began manifesting shortly after the midnight shift on October 12, 2025", "form": "calendar"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_1552", "quote": "the system achieved stabilization as of November 3", "form": "end"},
+    {"doc": "doc_1552", "quote": "from the third of November onwards", "form": "relative"}
+   ],
+   "size": [],
+   "start_needs": "none",
+   "notes": "The window 2025-10-12 (after midnight) to 2025-11-03 is stated in doc_1548 and doc_1552; the day-level end is enough for a daily series. The promotion dates (December 21, 2025 to January 28, 2026) in doc_1553 to doc_1560 are unrelated to this window and are not used. Size is null, so no size witnesses."
+  }
+ ]
+}

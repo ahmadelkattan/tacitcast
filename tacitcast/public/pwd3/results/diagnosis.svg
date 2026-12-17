@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="705" viewBox="0 0 1080 705" role="img" aria-labelledby="title description">
+<title id="title">How much of the listener’s loss can an oracle remove?</title>
+<desc id="description">199 development tasks   ·   Mean scaled CRPS   ·   Lower scores are better. Dots farther left indicate lower error. Each contrast uses the cross-fitted PWD2 listener as reference.</desc>
+<rect width="1080" height="705" fill="white"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="30.00" y="42.00" fill="#152e42" font-size="30" font-weight="700" text-anchor="start">How much of the listener’s loss can an oracle remove?</text>
+<text x="30.00" y="71.00" fill="#4b6071" font-size="18" font-weight="400" text-anchor="start">199 development tasks   ·   Mean scaled CRPS   ·   Lower scores are better</text>
+<line x1="30.00" y1="91.00" x2="1050.00" y2="91.00" stroke="#cdd9e0" stroke-width="1"/>
+<text x="891.00" y="122.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">Score</text>
+<text x="1048.00" y="122.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">Gap closed</text>
+<line x1="390.00" y1="139.00" x2="390.00" y2="559.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="710.38" y1="139.00" x2="710.38" y2="559.00" stroke="#235a98" stroke-width="1"/>
+<line x1="743.00" y1="139.00" x2="743.00" y2="559.00" stroke="#cdd9e0" stroke-width="1"/>
+<text x="31.00" y="160.00" fill="#4b6071" font-size="18" font-weight="400" text-anchor="start">TimesFM history</text>
+<circle cx="743.00" cy="154.00" r="7" stroke="white" fill="#4b6071"/>
+<text x="891.00" y="160.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="end">0.314673</text>
+<text x="1048.00" y="160.00" fill="#4b6071" font-size="18" font-weight="400" text-anchor="end">—</text>
+<text x="31.00" y="203.00" fill="#235a98" font-size="18" font-weight="400" text-anchor="start">Frozen pooled listener</text>
+<circle cx="708.70" cy="197.00" r="7" stroke="white" fill="#235a98"/>
+<text x="891.00" y="203.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="end">0.306735</text>
+<text x="1048.00" y="203.00" fill="#235a98" font-size="18" font-weight="400" text-anchor="end">—</text>
+<text x="31.00" y="246.00" fill="#235a98" font-size="18" font-weight="700" text-anchor="start">Cross-fitted pooled listener</text>
+<circle cx="710.38" cy="240.00" r="7" stroke="white" fill="#235a98"/>
+<text x="891.00" y="246.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="end">0.307123</text>
+<text x="1048.00" y="246.00" fill="#235a98" font-size="18" font-weight="400" text-anchor="end">0.0%</text>
+<text x="31.00" y="289.00" fill="#aa401b" font-size="18" font-weight="400" text-anchor="start">Add all supporting documents</text>
+<circle cx="712.47" cy="283.00" r="7" stroke="white" fill="#aa401b"/>
+<text x="891.00" y="289.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="end">0.307606</text>
+<text x="1048.00" y="289.00" fill="#aa401b" font-size="18" font-weight="400" text-anchor="end">-0.7%</text>
+<text x="31.00" y="332.00" fill="#aa401b" font-size="18" font-weight="400" text-anchor="start">Filter the original kept set</text>
+<circle cx="725.76" cy="326.00" r="7" stroke="white" fill="#aa401b"/>
+<text x="891.00" y="332.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="end">0.310683</text>
+<text x="1048.00" y="332.00" fill="#aa401b" font-size="18" font-weight="400" text-anchor="end">-4.8%</text>
+<text x="31.00" y="375.00" fill="#aa401b" font-size="18" font-weight="400" text-anchor="start">Filter and supply matched times</text>
+<circle cx="692.55" cy="369.00" r="7" stroke="white" fill="#aa401b"/>
+<text x="891.00" y="375.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="end">0.302996</text>
+<text x="1048.00" y="375.00" fill="#aa401b" font-size="18" font-weight="400" text-anchor="end">5.6%</text>
+<text x="31.00" y="418.00" fill="#aa401b" font-size="18" font-weight="400" text-anchor="start">Add and filter</text>
+<circle cx="729.61" cy="412.00" r="7" stroke="white" fill="#aa401b"/>
+<text x="891.00" y="418.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="end">0.311575</text>
+<text x="1048.00" y="418.00" fill="#aa401b" font-size="18" font-weight="400" text-anchor="end">-6.0%</text>
+<text x="31.00" y="461.00" fill="#aa401b" font-size="18" font-weight="400" text-anchor="start">Add, filter and supply matched times</text>
+<circle cx="700.13" cy="455.00" r="7" stroke="white" fill="#aa401b"/>
+<text x="891.00" y="461.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="end">0.304751</text>
+<text x="1048.00" y="461.00" fill="#aa401b" font-size="18" font-weight="400" text-anchor="end">3.2%</text>
+<text x="31.00" y="504.00" fill="#006c5f" font-size="18" font-weight="400" text-anchor="start">Supplied evidence · stack</text>
+<circle cx="421.46" cy="498.00" r="7" stroke="white" fill="#006c5f"/>
+<text x="891.00" y="504.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="end">0.240252</text>
+<text x="1048.00" y="504.00" fill="#006c5f" font-size="18" font-weight="400" text-anchor="end">90.2%</text>
+<text x="31.00" y="547.00" fill="#006c5f" font-size="18" font-weight="700" text-anchor="start">Supplied evidence · loop reader</text>
+<circle cx="390.00" cy="541.00" r="7" stroke="white" fill="#006c5f"/>
+<text x="891.00" y="547.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="end">0.232970</text>
+<text x="1048.00" y="547.00" fill="#006c5f" font-size="18" font-weight="400" text-anchor="end">100.0%</text>
+<line x1="30.00" y1="577.00" x2="1050.00" y2="577.00" stroke="#cdd9e0" stroke-width="1"/>
+<text x="30.00" y="608.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">Blue line marks the cross-fitted listener at round 3. Gap closure is measured against the supplied loop reader.</text>
+<text x="30.00" y="631.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">Orange rows use privileged evidence. Filtering keeps supporting documents. For timing, a unique match is required.</text>
+<text x="30.00" y="654.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">Each percentage measures a separate change from the blue line. The interventions overlap and cannot be summed.</text>
+</g></svg>

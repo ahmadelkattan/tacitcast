@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What TacitCast found</title>
+<meta name="description" content="Bringing what people know into business forecasts, when it’s worth getting.">
+<meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TacitCast">
+<meta property="og:url" content="https://ahmadelkattan.github.io/tacitcast/findings.html">
+<meta property="og:title" content="What TacitCast found">
+<meta property="og:description" content="Bringing what people know into business forecasts, when it’s worth getting.">
+<meta property="og:image" content="https://ahmadelkattan.github.io/tacitcast/preview-1200x627.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="The TacitCast loop in ten steps around a claim record: a work request is read, forecast and decided; past forecasts are scored, misses reviewed, and the missing context is named, then heard or asked for.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What TacitCast found">
+<meta name="twitter:description" content="Bringing what people know into business forecasts, when it’s worth getting.">
+<meta name="twitter:image" content="https://ahmadelkattan.github.io/tacitcast/preview-1200x627.png">
+<meta name="twitter:image:alt" content="The TacitCast loop in ten steps around a claim record: a work request is read, forecast and decided; past forecasts are scored, misses reviewed, and the missing context is named, then heard or asked for.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="read-page">
+<header class="bar">
+  <a class="brand" href="index.html" aria-label="TacitCast, the recorded run"><svg class="brandmark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="2.75" r="2.6" fill="var(--mark)" stroke="var(--onmark)" stroke-width="1.2"/></svg><span><span class="brand-name">TacitCast</span><span class="brand-line">Bringing what people know into business forecasts, when it’s worth getting.</span></span></a>
+  <nav aria-label="Pages"><a href="index.html">The recorded run</a></nav>
+</header>
+<main class="read">
+<h1>What TacitCast found</h1>
+<p class="lede">Published methods can improve forecasts when someone hands them the right context. A sales rep’s message, for example, has to reach the forecast for the right product, shop and week. This research starts from the premise that most businesses have no one whose job is to prepare that context.</p>
+<p class="question">Can a loop get the context a forecast needs from what people already know, without anyone preparing it, and when is each piece worth getting?</p>
+
+<h2>Results</h2>
+<p class="labels-note">Each result carries its label. <span class="label">Development</span> means the data also shaped the method, so the result is not a clean test. <span class="label">Locked</span> tasks were set aside before a study wrote its rules, but earlier studies had scored them, so they are not an unseen test either. <span class="label">Chosen cases</span> were built by hand to show the mechanism: the cases, and how often each occurs, are design choices.</p>
+
+<h3>What listening recovered</h3>
+<p class="result"><span class="label">Development</span> On 199 Dr-CiK tasks, an earlier listener, whose code has a language model read the documents, recovered <strong>31.4%</strong> of the gain that handing over the right evidence gives, with zero questions. Against history alone, 45 forecasts improved, 15 got worse and 139 stayed the same. Average error fell by 0.0234 (95% interval 0.0055 to 0.0420).</p>
+<p class="result"><span class="label">Locked</span> In a later study a simulated assistant read each task’s own documents and filed quoted claims. On 66 locked tasks it helped 15 forecasts and harmed 13. Estimated recovery was 41.6% (95% interval −52% to +84%), so <strong>a gain was not confirmed</strong>; with two tasks from one template left out it was 12.4%.</p>
+<figure>
+  <picture>
+    <source media="(max-width: 839px) and (prefers-color-scheme: dark)" srcset="figures/recovery-narrow-dark.svg" width="400" height="742">
+    <source media="(max-width: 839px)" srcset="figures/recovery-narrow.svg" width="400" height="742">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/recovery-dark.svg">
+    <img src="figures/recovery.svg" width="1040" height="558" alt="Mean scaled CRPS on Dr-CiK tasks, lower is better, with zero questions. Development, 199 tasks, one shared search, five-fold: history alone 0.315, listening 0.291, context handed over 0.240, recovering 31.4% of the gain; 45 better, 15 worse, 139 unchanged. Locked, 66 tasks, each task&#x27;s own documents: history alone 0.290, listening 0.257, context handed over 0.210, an estimated 41.6% of the gain, not confirmed (95% interval −52% to +84%), and 12.4% with two tasks from one template left out, in a check after scoring; 15 better, 13 worse, 38 unchanged." loading="lazy">
+  </picture>
+  <figcaption>Error with history alone, with listening, and with the right evidence handed over. Lower is better. The shaded share is what listening recovered; the locked share is not confirmed.</figcaption>
+</figure>
+
+<h3>Applying context once someone has found it</h3>
+<p class="result"><span class="label">Development</span> GIFT-Eval-CTX: applying changes calculated from actual outcomes cut forecast error by <strong>22.4%</strong> across 10,000 windows. That came close to the published rules method (0.617 against 0.608, or 1.4% higher error) and trailed MoiraiAgent (0.497). The rules used a different base model. There is no uncertainty interval.</p>
+<p class="result"><span class="label">Development</span> Dr-CiK: on 99 tasks held out for one study, which earlier studies had scored, supplied evidence cut TimesFM’s error from 0.295 to 0.214 (95% interval for the drop, 0.040 to 0.122). It also beat the best method tested without context by 20.6%.</p>
+
+<figure>
+  <picture>
+    <source media="(max-width: 839px) and (prefers-color-scheme: dark)" srcset="figures/supplied-narrow-dark.svg" width="400" height="843">
+    <source media="(max-width: 839px)" srcset="figures/supplied-narrow.svg" width="400" height="843">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/supplied-dark.svg">
+    <img src="figures/supplied.svg" width="1040" height="407" alt="Lower is better on each benchmark. The scores use different scales. GIFT-Eval-CTX. Development · 10,000 windows. Relative MASE. Released Chronos-2 scored 0.795. Chronos-2 + the paper&#x27;s rules, run here scored 0.617. Published Moirai-2 + rules scored 0.608. Published MoiraiAgent scored 0.497. The context came from realised outcomes. The published scores use Moirai-2 as the base. No uncertainty intervals are available. Dr-CiK. Development · 99 previously scored tasks. Local scaled CRPS. TimesFM, history alone scored 0.295. TacitCast supplied stack (TimesFM + evidence) scored 0.214. Best no-context prompt tested here scored 0.269. Same prompt with supplied context scored 0.265. The stack cut error by 0.081 versus history alone (95% interval 0.040 to 0.122). The comparison with the prompt given the same context was inconclusive." loading="lazy">
+  </picture>
+  <figcaption>Each panel uses its own error measure. On Dr-CiK the comparison with the same direct prompt given the evidence was inconclusive.</figcaption>
+</figure>
+
+<h3>Strict source checks</h3>
+<p class="result"><span class="label">Development</span> Requiring two independent sources left all 133 forecasts unchanged. Accepting a single dated report from an authorised source changed one forecast and made it worse.</p>
+
+<figure>
+  <picture>
+    <source media="(max-width: 839px) and (prefers-color-scheme: dark)" srcset="figures/changes-narrow-dark.svg" width="400" height="499">
+    <source media="(max-width: 839px)" srcset="figures/changes-narrow.svg" width="400" height="499">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/changes-dark.svg">
+    <img src="figures/changes.svg" width="1040" height="310" alt="Each row shows the same 133 Dr-CiK development tasks. One square per forecast, sorted by change from history alone. Helped means lower scaled CRPS and harmed means higher. Authority in the last row was simulated. Earlier write-tool record. 35 helped, 17 harmed, 81 unchanged. Strict with two independent sources. 0 helped, 0 harmed, 133 unchanged. Strict with one authorised source allowed. 0 helped, 1 harmed, 132 unchanged." loading="lazy">
+  </picture>
+  <figcaption>Two records received the same filings. The strict record ran under two source rules. Each row groups forecasts by outcome. The authority of a source was simulated.</figcaption>
+</figure>
+
+<h3>The purchase demonstration</h3>
+<p class="result"><span class="label">Chosen cases</span> On 48 chosen pairs of Mondays at a fictional juice company, three buyers saw the same routine messages and bookings. When every call brought the correct allocation on time, always asking gained <strong>310.20</strong> over records alone and the loop <strong>199.85</strong> with 43 calls. In the primary setting the rep’s information could be stale, replies could be late or missing, and he could withhold a correction. There records alone cost least: always asking finished −49.20 with 96 calls, the loop −72.50 with 38. The loop made 60% fewer calls, spent 14.50 less on them and lost 37.80 more on missed sales and write-offs. In a check made after the run, carrying trust in the rep from the first Monday to the second cost 22.45 more than resetting it, over all the chosen pairs. One unit is one case’s sale price.</p>
+<figure>
+  <picture>
+    <source media="(max-width: 839px) and (prefers-color-scheme: dark)" srcset="figures/asking-narrow-dark.svg" width="400" height="1042">
+    <source media="(max-width: 839px)" srcset="figures/asking-narrow.svg" width="400" height="1042">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/asking-dark.svg">
+    <img src="figures/asking.svg" width="1040" height="604" alt="Fictional demonstration on 48 chosen pairs of Mondays only. Net against the buyer who uses records alone and never calls, in one case&#x27;s sale price, and calls made of 96 decisions. Every call answered on time with the correct allocation: Always asks +310.20 with 96 calls; The loop +199.85 with 43 calls. Rep may withhold a correction 7% threshold: Always asks −24.60 with 96 calls; The loop −41.30 with 38 calls. The same at 43% primary setting: Always asks −49.20 with 96 calls; The loop −72.50 with 38 calls. The same at 43%, and the rep understands a broad question: Always asks −85.80 with 96 calls; The loop −72.50 with 38 calls." loading="lazy">
+  </picture>
+  <figcaption>Net against records alone, and calls made, in all four settings. <a href="index.html">The recorded run</a> follows one of these orders step by step.</figcaption>
+</figure>
+
+<h3>The annual test</h3>
+<p class="result"><span class="label">Development</span> Supplying every report free showed no annual saving over 16 simulated years. The estimate was −0.11% (95% interval about −1.8% to +1.6%). No loop ran in this comparison.</p>
+
+<h2>How the loop works</h2>
+<p>A forecast can miss because the history is misleading or because something is about to change. TacitCast records each source and any available dates. It can repair the history before running a model again, or adjust just the future dates the claim covers.</p>
+<figure>
+  <picture>
+    <source media="(max-width: 839px) and (prefers-color-scheme: dark)" srcset="figures/overview-narrow-dark.svg" width="400" height="1014">
+    <source media="(max-width: 839px)" srcset="figures/overview-narrow.svg" width="400" height="1014">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/overview-dark.svg">
+    <img src="figures/overview.svg" width="1040" height="542" alt="1 A person requests work. 2 The loop reads and checks the company&#x27;s systems, 3 forecasts and 4 decides, and the decision goes back to the person. Round the claim record it then 5 scores past forecasts against what came in and 6 reviews the misses. A miss that needs context leads to 7 naming the need and who knows it, 8 listening to that person&#x27;s assistant or asking when it is worth it, 9 reading dates, units and sizes and keeping the claim with its source and dates, and 10 applying it to the forecast. What the record leaves unresolved names the next need. Straight back from the results, without the review, actuals withdraw a contradicted report, past errors set the plan&#x27;s buffers, and the order book sets trust for the next bid. The studies&#x27; held-out scores and replays stay outside the loop and never feed back within a run. Separate studies tested different parts; no study ran the whole loop.">
+  </picture>
+  <figcaption><strong>The TacitCast loop.</strong> Steps 1 to 4 turn a request into a decision. Steps 5 to 10 run round the claim record: the loop scores past forecasts, a language model helps judge which misses need context, and the loop looks up who knows, listens or asks, and applies the claim to the next forecast. Some results go straight back without the review. A robot head marks a language model acting and a plain box is code. The people and assistants were simulated. Separate studies tested different parts, and no study ran the whole loop; the figure below is the close-up.
+    <a href="https://github.com/ahmadelkattan/tacitcast/blob/main/tacitcast/docs/architecture.md#from-the-cover-to-the-detailed-figure">Each step and its components</a>
+  </figcaption>
+</figure>
+<figure>
+  <picture>
+    <source media="(max-width: 839px) and (prefers-color-scheme: dark)" srcset="figures/architecture-narrow-dark.svg" width="400" height="2420">
+    <source media="(max-width: 839px)" srcset="figures/architecture-narrow.svg" width="400" height="2420">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/architecture-dark.svg">
+    <img src="figures/architecture.svg" width="1040" height="1130" alt="TacitCast across its studies. Backtests score completed history, and a language model reviews which misses need context. A document search or a simulated owner&#x27;s assistant supplies evidence. A language model words the simulated owner&#x27;s replies. Code reads dates, units and sizes. The record tracks sources, versions and agreement. Past corrections feed the forecasting model and forward effects adjust its output. The supplied benchmarks also test prepared effects. The purchase desk locates an owner, estimates demand, prices a question and commits a quantity. The order book updates trust and retry memory. Separate company simulations turn supplied reports into plans. The evaluator compares runs with and without a fact or reply. Evaluator scores do not return to the buyer." loading="lazy">
+  </picture>
+  <figcaption>The panels connect separate studies. The field owner is a simulated person: a script fixed what they knew, and a language model worded their replies.
+    <p><strong>(a) Forecasting and diagnosis.</strong> Dr-CiK used TimesFM 2.5 as the base. Chronos-2, Chronos-Bolt Base and TiRex also ran without context. The study <a href="https://github.com/ahmadelkattan/tacitcast/blob/main/tacitcast/docs/public-data.md#local-models-and-licences">excluded TiRex as a base</a> because its licence adds commercial conditions. The full GIFT-Eval-CTX comparison used released Chronos-2 forecasts and supplied effects calculated from outcomes.</p>
+    <p><strong>Asking on Dr-CiK.</strong> Separate experiments let a simulated document holder, series owner or colleague answer a question. They ran apart from listening alone and used different question policies from the buyer in (b).</p>
+    <p><strong>(b) Asking and deciding.</strong> The simulated rep’s assistant files claims. The buyer prices the question in code. Only the order book updates trust.</p>
+    <p><strong>(c) Planning and replay.</strong> The weekly forecast used supplied reports. Code drafted the plan for a planner to accept or edit. Replay accepts by default. Paired replay recomputed the forecast and plan with and without a fact and its revisions.</p>
+    <a href="https://github.com/ahmadelkattan/tacitcast/blob/main/tacitcast/docs/architecture.md#the-diagram-element-by-element">Each component and its code</a>
+  </figcaption>
+</figure>
+
+<div class="reading">
+<h2>The author’s reading</h2>
+<p>Context is most useful when it can arrive before a decision closes, the source is reliable enough for the cost of a mistake and spare stock cannot cover the miss.</p>
+</div>
+
+<p class="limits">People and their assistants were simulated, and there has been no live company trial. <a href="https://github.com/ahmadelkattan/tacitcast/blob/main/tacitcast/docs/limitations.md">Limitations and next work</a></p>
+
+<footer>
+<p>This is Ahmad ElKattan’s independent research. It explores questions he also works on at a company he co-founded. The code and results here describe this research alone.</p>
+<p><a href="https://github.com/ahmadelkattan/tacitcast">The code and the full write-up</a> · <a href="https://github.com/ahmadelkattan/tacitcast/blob/main/tacitcast/docs/claims.md">Where every number comes from</a> · <a href="index.html">The recorded run</a></p>
+</footer>
+</main>
+<script src="loop.js"></script>
+</body>
+</html>

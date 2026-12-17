@@ -1,0 +1,19 @@
+{
+  "base": "timesfm",
+  "control": "tirex",
+  "comparator": "dated_gold",
+  "margin": 0.014463589522620546,
+  "trust": {
+    "trend": 0.0,
+    "seasonality": 0.0,
+    "bounds": 0.0,
+    "excursion": 0.0,
+    "mean_shift": 0.0,
+    "seasonal_change": 0.0,
+    "stop": 0.0,
+    "correction": 0.0,
+    "direction": 0.0
+  },
+  "description": false,
+  "repair": "linear"
+}

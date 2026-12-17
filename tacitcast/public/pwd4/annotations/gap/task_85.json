@@ -1,0 +1,9 @@
+{"task": "task_85", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_3158", "quote": "the self-service banking terminal (Unit-Alpha-9921) located inside the facility will be powered down during this period."}, {"doc": "doc_3159", "quote": "This shutdown includes the internal self-service banking terminal (Unit-Alpha-9921)."}],
+   "start": [{"doc": "doc_3159", "quote": "Zero-entry protocols are officially scheduled to commence at 00:00:00 on November 24, 1996.", "form": "calendar"}, {"doc": "doc_3160", "quote": "Zero-entry protocols are scheduled to begin at 00:00:00 on November 24, 1996.", "form": "calendar"}],
+   "end_or_length": [{"doc": "doc_3161", "quote": "This labor requirement results in the building remaining inaccessible for a period of 10 days", "form": "length"}, {"doc": "doc_3162", "quote": "result in a total building inaccessibility period of 10 days", "form": "length"}],
+   "size": [],
+   "start_needs": "none",
+   "notes": "Start 00:00:00 on Nov 24 1996 and 10-day length are stated in several documents; size is empty because value is null."}
+]}

@@ -1,0 +1,24 @@
+{
+ "task": "task_190",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_7001", "quote": "the drift magnitude increases by 0.0072 units every sixty minutes"},
+    {"doc": "doc_6998", "quote": "The resulting data sequence is characterized by the presence of a continuous additive trend"},
+    {"doc": "doc_7000", "quote": "a linear progression exists with a constant rate of change across the measurement series"}
+   ],
+   "start": [
+    {"doc": "doc_6995", "quote": "On April 20, 2024, at exactly 13:00:00", "form": "calendar"},
+    {"doc": "doc_6995", "quote": "On April 20, 2024,", "form": "partial"}
+   ],
+   "end_or_length": [],
+   "size": [
+    {"doc": "doc_7000", "quote": "the magnitude of the drift increments by 0.0072 units for each sixty-minute duration", "form": "literal"},
+    {"doc": "doc_7001", "quote": "increases by 0.0072 units every sixty minutes", "form": "literal"}
+   ],
+   "start_needs": "none",
+   "notes": "doc_6995 gives the onset at exactly 13:00:00 on April 20, 2024 in one sentence, and the 0.0072 hourly drift is stated in doc_7000 and doc_7001. The packet has no end or duration, so no end witnesses were given. doc_7002 gives 13:00:00 on April 24, 2024 for a maintenance window and doc_7007 is dated October 14, 2023; neither is used as the start. Docs 7003 to 7008 describe a later correction that stops the trend; that is not in the reference and was not used."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="418" viewBox="0 0 1000 418" role="img">
+<title>Do the learned parts help?   /   Held-out · round three</title><desc>Mean scaled CRPS. Up means lower error. The vertical scale is enlarged to show small changes.</desc>
+<rect width="1000" height="418" fill="#f7faf9"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="28.00" y="38.00" font-size="26" fill="#142e37" font-weight="650" text-anchor="start">Do the learned parts help?   /   Held-out · round three</text>
+<text x="28.00" y="66.00" font-size="17" fill="#516970" font-weight="400" text-anchor="start">Mean scaled CRPS. Up means lower error. The vertical scale is enlarged to show small changes.</text>
+<text x="30.00" y="115.00" font-size="20" fill="#142e37" font-weight="600" text-anchor="start">Pooled listener</text>
+<line x1="36.00" x2="471.00" y1="148.00" y2="148.00" stroke="#c6d4d1" />
+<line x1="36.00" x2="471.00" y1="205.00" y2="205.00" stroke="#c6d4d1" />
+<line x1="36.00" x2="471.00" y1="262.00" y2="262.00" stroke="#c6d4d1" />
+<polyline points="79.00,148.00 191.00,262.00 303.00,173.03 415.00,179.75" stroke="#006858" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="79" cy="148.00" r="5" fill="#006858" stroke="white" stroke-width="1.5"><title>0.2780957</title></circle>
+<circle cx="191" cy="262.00" r="5" fill="#006858" stroke="white" stroke-width="1.5"><title>0.2925329</title></circle>
+<circle cx="303" cy="173.03" r="5" fill="#006858" stroke="white" stroke-width="1.5"><title>0.2812655</title></circle>
+<circle cx="415" cy="179.75" r="5" fill="#006858" stroke="white" stroke-width="1.5"><title>0.2821166</title></circle>
+<text x="79.00" y="300.00" font-size="17" fill="#142e37" font-weight="550" text-anchor="middle">0.278096</text>
+<text x="79.00" y="326.00" font-size="15" fill="#516970" font-weight="400" text-anchor="middle">0 blocks</text>
+<text x="191.00" y="300.00" font-size="17" fill="#142e37" font-weight="550" text-anchor="middle">0.292533</text>
+<text x="191.00" y="326.00" font-size="15" fill="#516970" font-weight="400" text-anchor="middle">11 blocks</text>
+<text x="303.00" y="300.00" font-size="17" fill="#142e37" font-weight="550" text-anchor="middle">0.281266</text>
+<text x="303.00" y="326.00" font-size="15" fill="#516970" font-weight="400" text-anchor="middle">22 blocks</text>
+<text x="415.00" y="300.00" font-size="17" fill="#142e37" font-weight="550" text-anchor="middle">0.282117</text>
+<text x="415.00" y="326.00" font-size="15" fill="#516970" font-weight="400" text-anchor="middle">43 blocks</text>
+<text x="520.00" y="115.00" font-size="20" fill="#142e37" font-weight="600" text-anchor="start">Local + bandit</text>
+<line x1="526.00" x2="961.00" y1="148.00" y2="148.00" stroke="#c6d4d1" />
+<line x1="526.00" x2="961.00" y1="205.00" y2="205.00" stroke="#c6d4d1" />
+<line x1="526.00" x2="961.00" y1="262.00" y2="262.00" stroke="#c6d4d1" />
+<polyline points="569.00,191.56 681.00,211.05 793.00,191.57 905.00,199.94" stroke="#142e37" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="569" cy="191.56" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2836127</title></circle>
+<circle cx="681" cy="211.05" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2860804</title></circle>
+<circle cx="793" cy="191.57" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2836133</title></circle>
+<circle cx="905" cy="199.94" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2846741</title></circle>
+<text x="569.00" y="300.00" font-size="17" fill="#142e37" font-weight="550" text-anchor="middle">0.283613</text>
+<text x="569.00" y="326.00" font-size="15" fill="#516970" font-weight="400" text-anchor="middle">0 blocks</text>
+<text x="681.00" y="300.00" font-size="17" fill="#142e37" font-weight="550" text-anchor="middle">0.286080</text>
+<text x="681.00" y="326.00" font-size="15" fill="#516970" font-weight="400" text-anchor="middle">11 blocks</text>
+<text x="793.00" y="300.00" font-size="17" fill="#142e37" font-weight="550" text-anchor="middle">0.283613</text>
+<text x="793.00" y="326.00" font-size="15" fill="#516970" font-weight="400" text-anchor="middle">22 blocks</text>
+<text x="905.00" y="300.00" font-size="17" fill="#142e37" font-weight="550" text-anchor="middle">0.284674</text>
+<text x="905.00" y="326.00" font-size="15" fill="#516970" font-weight="400" text-anchor="middle">43 blocks</text>
+<text x="28.00" y="371.00" font-size="17" fill="#516970" font-weight="400" text-anchor="start">Training covers 0, 24, 52 and 100 design tasks. The zero-block arm shares the prompts and rules.</text>
+<text x="28.00" y="397.00" font-size="16" fill="#516970" font-weight="400" text-anchor="start">Dots are paired task means. See the table for uncertainty in the differences.</text>
+</g></svg>

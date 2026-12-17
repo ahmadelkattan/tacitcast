@@ -1,0 +1,9 @@
+{"task": "task_110", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_4002", "quote": "a hard closure was initiated on the thoroughfare"}, {"doc": "doc_4003", "quote": "general public motorists are currently excluded from using this route"}],
+   "start": [{"doc": "doc_4002", "quote": "At the 16:00:00 standard mark on January 15, 2024", "form": "calendar"}, {"doc": "doc_4001", "quote": "16:00 | Initiation of Hard Closure", "form": "partial"}],
+   "end_or_length": [{"doc": "doc_4002", "quote": "remained in effect for a total of 360 minutes", "form": "length"}, {"doc": "doc_4003", "quote": "a 360-minute window of constrained access", "form": "length"}],
+   "size": [{"doc": "doc_4004", "quote": "vehicle density dropped to exactly one-tenth of its standard historical baseline", "form": "reworded"}],
+   "start_needs": "none",
+   "notes": "Start and 360-minute length are both stated in doc_4002; no document gives an end moment; size (one-tenth) appears only in doc_4004."}
+]}

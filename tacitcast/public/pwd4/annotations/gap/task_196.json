@@ -1,0 +1,24 @@
+{"task": "task_196", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_7214", "quote": "This synchronized mechanical draw caused an immediate and substantial surge in regional distribution grid demand"},
+   {"doc": "doc_7216", "quote": "a recorded sharp anomaly in energy expenditure across Lumina Springs"},
+   {"doc": "doc_7217", "quote": "a sharp anomaly in energy expenditure that deviated significantly from standard seasonal baselines"}
+  ],
+  "start": [
+   {"doc": "doc_7210", "quote": "At 12:00 PM (noon) on 2013-10-03, atmospheric conditions shifted abruptly", "form": "calendar"},
+   {"doc": "doc_7217", "quote": "Event Observation Start: 12:00:00", "form": "partial"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_7211", "quote": "The duration of the extreme peak temperature window was sustained for a period of sixty minutes", "form": "length"},
+   {"doc": "doc_7212", "quote": "the extreme peak temperature window lasted for a duration of sixty minutes", "form": "length"},
+   {"doc": "doc_7217", "quote": "Event Observation End: 13:00:00", "form": "end"}
+  ],
+  "size": [
+   {"doc": "doc_7214", "quote": "a total load representing a fourfold increase over historical seasonal averages in Lumina Springs", "form": "reworded"},
+   {"doc": "doc_7215", "quote": "recorded a total power load representing a fourfold increase compared to historical seasonal averages", "form": "reworded"}
+  ],
+  "start_needs": "none",
+  "notes": "Start 12:00 PM on 2013-10-03 is in doc_7210; the 60-minute length appears in doc_7211 and doc_7212, the 13:00:00 end in doc_7217; fourfold size in doc_7214 and doc_7215."
+ }
+]}

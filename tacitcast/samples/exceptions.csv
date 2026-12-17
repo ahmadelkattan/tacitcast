@@ -1,0 +1,22 @@
+as_of,date,source,figure,actual,expected,status,reason
+2025-12-29,2025-09-08,warehouse vs ERP,dispatches.sales,4132,4090.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-09,warehouse vs ERP,dispatches.sales,4053,4011.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-10,warehouse vs ERP,dispatches.sales,4152,4110.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-11,warehouse vs ERP,dispatches.sales,5009,4967.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-12,warehouse vs ERP,dispatches.sales,5823,5781.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-13,warehouse vs ERP,dispatches.sales,5628,5586.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-14,warehouse vs ERP,dispatches.sales,4233,4191.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-15,warehouse vs ERP,dispatches.sales,4187,4145.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-16,warehouse vs ERP,dispatches.sales,4071,4029.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-17,warehouse vs ERP,dispatches.sales,4510,4468.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-18,warehouse vs ERP,dispatches.sales,4632,4590.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-19,warehouse vs ERP,dispatches.sales,5225,5183.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-20,warehouse vs ERP,dispatches.sales,5110,5068.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-21,warehouse vs ERP,dispatches.sales,3461,3419.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-22,warehouse vs ERP,dispatches.sales,3996,3954.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-23,warehouse vs ERP,dispatches.sales,3823,3781.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-24,warehouse vs ERP,dispatches.sales,4364,4322.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-25,warehouse vs ERP,dispatches.sales,4538,4496.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-26,warehouse vs ERP,dispatches.sales,5204,5162.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-27,warehouse vs ERP,dispatches.sales,5022,4980.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.
+2025-12-29,2025-09-28,warehouse vs ERP,dispatches.sales,4117,4075.0,unreconciled,East S02: 42 cases went to another depot but were booked as sales. There is no customer invoice.

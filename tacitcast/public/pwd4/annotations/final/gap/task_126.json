@@ -1,0 +1,31 @@
+{
+  "task": "task_126",
+  "changes": [
+    {
+      "k": 0,
+      "event": [
+        {"doc": "doc_4670", "quote": "electricity consumption patterns in Ardentia City deviated sharply from established statistical norms"},
+        {"doc": "doc_4669", "quote": "recorded a volume of consumption triple the standard baseline for this period"},
+        {"doc": "doc_4665", "quote": "the municipal power grid is experiencing a surge in demand"}
+      ],
+      "start": [
+        {"doc": "doc_4660", "quote": "At 16:00:00 on 2012-05-13", "form": "calendar"},
+        {"doc": "doc_4669", "quote": "on May 13, 2012, between the hours of 16:00 and 18:00", "form": "calendar"},
+        {"doc": "doc_4670", "quote": "During the standard monitoring interval, beginning at 16:00:00", "form": "partial"},
+        {"doc": "doc_4662", "quote": "This two-hour duration, beginning at 16:00", "form": "partial"}
+      ],
+      "end_or_length": [
+        {"doc": "doc_4661", "quote": "remained constant for a total duration of 120 minutes", "form": "length"},
+        {"doc": "doc_4667", "quote": "During the two-hour observation period beginning at 16:00", "form": "length"},
+        {"doc": "doc_4670", "quote": "the two-hour window ending at 18:00:00", "form": "end"}
+      ],
+      "size": [
+        {"doc": "doc_4670", "quote": "its precise three-fold increase over the rolling average", "form": "reworded"},
+        {"doc": "doc_4670", "quote": "recorded a total energy expenditure exactly triple the volume typically found in historical logs", "form": "reworded"},
+        {"doc": "doc_4669", "quote": "triple the standard baseline for this period", "form": "reworded"}
+      ],
+      "start_needs": "none",
+      "notes": "The 16:00 start on 2012-05-13 and the 120-minute (two-hour) length are stated in several documents, and the tripling appears only in reworded form such as triple and three-fold. The 18:00 end appears only in doc_4670, and no other document conflicts with the reference values."
+    }
+  ]
+}

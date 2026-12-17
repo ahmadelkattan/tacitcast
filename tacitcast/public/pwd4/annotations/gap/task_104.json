@@ -1,0 +1,9 @@
+{"task": "task_104", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_3814", "quote": "Internal inventory sensors have detected that the physical supply of banknotes is entirely exhausted."}, {"doc": "doc_3815", "quote": "Inventory sensors within the unit detect that the physical supply of banknotes has been entirely exhausted."}],
+   "start": [{"doc": "doc_3816", "quote": "[1997-03-22 00:00:00] INITIAL LEDGER REGISTRATION:", "form": "iso"}, {"doc": "doc_3815", "quote": "Reporting Period: 1997-03-22 00:00:00 through 1997-03-26 00:00:00", "form": "iso"}, {"doc": "doc_3814", "quote": "occurring at midnight on the first day of the third week in March (March 22, 1997).", "form": "calendar"}],
+   "end_or_length": [{"doc": "doc_3816", "quote": "The empty currency state lasted for a continuous period of ninety-six hours, ending at 1997-03-26 00:00:00.", "form": "length"}, {"doc": "doc_3817", "quote": "has not been replenished for a total of ninety-six hours, specifically covering the interval from 1997-03-22 00:00:00 through 1997-03-26 00:00:00", "form": "length"}, {"doc": "doc_3819", "quote": "REPORTING INTERVAL: 1997-03-22 00:00:00 to 1997-03-26 00:00:00", "form": "end"}],
+   "size": [],
+   "start_needs": "none",
+   "notes": "Start 1997-03-22 00:00:00 and a 96-hour (4-day) stock-out are stated in several documents. Size is empty because value is null."}
+]}

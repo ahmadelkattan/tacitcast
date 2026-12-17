@@ -1,0 +1,1 @@
+{"completion_tokens":16,"cost":0.00028064,"model":"deepseek/deepseek-v3.2","prompt_tokens":1088,"text":"{\n  \"keep\": [\"A\", \"B\", \"D\"]\n}"}

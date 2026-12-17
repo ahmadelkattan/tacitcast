@@ -1,0 +1,19 @@
+{"task": "task_178", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_6580", "quote": "monitoring dashboards recorded a flatline value of 0.00% occupancy"},
+   {"doc": "doc_6576", "quote": "During this state, the occupancy rate (%) data flow is interrupted"},
+   {"doc": "doc_6578", "quote": "All downstream reporting services are configured to default to a null-state output in instances where digital samples fail to reach the telemetry gateway"}
+  ],
+  "start": [
+   {"doc": "doc_6575", "quote": "Scheduled maintenance is officially initiated for the primary data processing hardware on 2024-04-11. The designated maintenance window spans two hours, starting at 13:00:00.", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_6575", "quote": "The designated maintenance window spans two hours", "form": "length"},
+   {"doc": "doc_6580", "quote": "A scheduled restoration time for the Suburban Connector Trunk is set for 15:00:00", "form": "end"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Start and two-hour length are in doc_6575; the 15:00:00 end is only a Suburban Connector Trunk restoration time in doc_6580, a weak match; value is null so size is empty."
+ }
+]}

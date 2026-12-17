@@ -1,0 +1,9 @@
+{"task": "task_88", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_3260", "quote": "customer-facing access to the internal high-traffic cash dispensing kiosk (Atm-Reference-55) is disabled."}, {"doc": "doc_3259", "quote": "INTERNAL CASH DISPENSING KIOSK (ATM-REFERENCE-55) DISABLED."}],
+   "start": [{"doc": "doc_3261", "quote": "scheduled to run from 1997-09-05 00:00:00 through 1997-09-12 23:59:59.", "form": "iso"}, {"doc": "doc_3260", "quote": "At exactly 00:00:01 on September 5, 1997, a security lockout sequence for the structure was initiated.", "form": "calendar"}],
+   "end_or_length": [{"doc": "doc_3261", "quote": "The planned period of restricted access for the hardware is slated to occupy a total of 8 days.", "form": "length"}, {"doc": "doc_3262", "quote": "Planned restricted access to the complex is scheduled for a total duration of 8 days.", "form": "length"}, {"doc": "doc_3263", "quote": "The restriction window is scheduled to conclude at 23:59:59 on September 12", "form": "end"}],
+   "size": [],
+   "start_needs": "none",
+   "notes": "doc_3261 gives 00:00:00 on 1997-09-05 with an 8-day length; doc_3260 gives 00:00:01 (one second later) on the same date. Size is empty because value is null."}
+]}

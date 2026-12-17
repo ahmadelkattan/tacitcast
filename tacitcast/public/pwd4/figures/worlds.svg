@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="941" viewBox="0 0 1080 941" role="img" aria-labelledby="title description">
+<title id="title">The locked check set, scored once</title>
+<desc id="description">66 tasks in 28 blocks · share of the supplied stack&#x27;s gain over TimesFM · 95% intervals. A dot and interval for each arm on the locked check set, with the development value as a hollow circle.</desc>
+<rect width="1080" height="941" fill="white"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="30.00" y="42.00" fill="#152e42" font-size="30" font-weight="700" text-anchor="start">The locked check set, scored once</text>
+<text x="30.00" y="71.00" fill="#4b6071" font-size="18" font-weight="400" text-anchor="start">66 tasks in 28 blocks · share of the supplied stack&#x27;s gain over TimesFM · 95% intervals</text>
+<line x1="30.00" y1="91.00" x2="1050.00" y2="91.00" stroke="#cdd9e0" stroke-width="1"/>
+<circle cx="40.00" cy="116.00" r="6" fill="#152e42" stroke="white"/>
+<text x="53.00" y="121.00" fill="#4b6071" font-size="15" font-weight="400" text-anchor="start">Locked check set</text>
+<circle cx="200.00" cy="116.00" r="5" fill="white" stroke="#152e42" stroke-width="2"/>
+<text x="212.00" y="121.00" fill="#4b6071" font-size="15" font-weight="400" text-anchor="start">Development (rules were written on these tasks)</text>
+<text x="360.00" y="160.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="start">Share of the supplied stack&#x27;s gain</text>
+<text x="905.00" y="160.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">Locked</text>
+<text x="1048.00" y="160.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">Development</text>
+<line x1="30.00" y1="170.00" x2="1050.00" y2="170.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="31.00" y1="196.00" x2="31.00" y2="214.00" stroke="#4b6071" stroke-width="4"/>
+<text x="43.00" y="212.00" fill="#4b6071" font-size="18" font-weight="700" text-anchor="start">Reference points</text>
+<line x1="31.00" y1="332.00" x2="31.00" y2="350.00" stroke="#74488b" stroke-width="4"/>
+<text x="43.00" y="348.00" fill="#74488b" font-size="18" font-weight="700" text-anchor="start">PWD3 on the same tasks · listener and reader refitted on unlocked tasks</text>
+<line x1="31.00" y1="468.00" x2="31.00" y2="486.00" stroke="#235a98" stroke-width="4"/>
+<text x="43.00" y="484.00" fill="#235a98" font-size="18" font-weight="700" text-anchor="start">New loop, no question</text>
+<line x1="31.00" y1="638.00" x2="31.00" y2="656.00" stroke="#006c5f" stroke-width="4"/>
+<text x="43.00" y="654.00" fill="#006c5f" font-size="18" font-weight="700" text-anchor="start">New loop, after asking</text>
+<line x1="360.00" y1="224.00" x2="360.00" y2="326.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="360.00" y1="360.00" x2="360.00" y2="462.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="360.00" y1="496.00" x2="360.00" y2="632.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="360.00" y1="666.00" x2="360.00" y2="802.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="440.00" y1="224.00" x2="440.00" y2="326.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="440.00" y1="360.00" x2="440.00" y2="462.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="440.00" y1="496.00" x2="440.00" y2="632.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="440.00" y1="666.00" x2="440.00" y2="802.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="600.00" y1="224.00" x2="600.00" y2="326.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="600.00" y1="360.00" x2="600.00" y2="462.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="600.00" y1="496.00" x2="600.00" y2="632.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="600.00" y1="666.00" x2="600.00" y2="802.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="760.00" y1="224.00" x2="760.00" y2="326.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="760.00" y1="360.00" x2="760.00" y2="462.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="760.00" y1="496.00" x2="760.00" y2="632.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="760.00" y1="666.00" x2="760.00" y2="802.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="520.00" y1="224.00" x2="520.00" y2="326.00" stroke="#4b6071" stroke-width="1"/>
+<line x1="520.00" y1="360.00" x2="520.00" y2="462.00" stroke="#4b6071" stroke-width="1"/>
+<line x1="520.00" y1="496.00" x2="520.00" y2="632.00" stroke="#4b6071" stroke-width="1"/>
+<line x1="520.00" y1="666.00" x2="520.00" y2="802.00" stroke="#4b6071" stroke-width="1"/>
+<line x1="680.00" y1="224.00" x2="680.00" y2="326.00" stroke="#4b6071" stroke-width="1"/>
+<line x1="680.00" y1="360.00" x2="680.00" y2="462.00" stroke="#4b6071" stroke-width="1"/>
+<line x1="680.00" y1="496.00" x2="680.00" y2="632.00" stroke="#4b6071" stroke-width="1"/>
+<line x1="680.00" y1="666.00" x2="680.00" y2="802.00" stroke="#4b6071" stroke-width="1"/>
+<text x="360.00" y="822.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">-100%</text>
+<text x="440.00" y="822.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">-50%</text>
+<text x="520.00" y="822.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">0%</text>
+<text x="600.00" y="822.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">50%</text>
+<text x="680.00" y="822.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">100%</text>
+<text x="760.00" y="822.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">150%</text>
+<text x="43.00" y="246.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">TimesFM, history only</text>
+<circle cx="520.00" cy="241.00" r="5" fill="white" stroke="#4b6071" stroke-width="2"/>
+<circle cx="520.00" cy="241.00" r="6" fill="#4b6071" stroke="white"/>
+<text x="905.00" y="246.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">0.0% [0, 0]</text>
+<text x="1048.00" y="246.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">0.0%</text>
+<text x="43.00" y="280.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">Supplied evidence · stack</text>
+<circle cx="680.00" cy="275.00" r="5" fill="white" stroke="#4b6071" stroke-width="2"/>
+<circle cx="680.00" cy="275.00" r="6" fill="#4b6071" stroke="white"/>
+<text x="905.00" y="280.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">100.0% [100, 100]</text>
+<text x="1048.00" y="280.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">100.0%</text>
+<text x="43.00" y="314.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">Supplied evidence · reader</text>
+<line x1="681.28" y1="309.00" x2="742.99" y2="309.00" stroke="#4b6071" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="692.39" cy="309.00" r="5" fill="white" stroke="#4b6071" stroke-width="2"/>
+<circle cx="701.47" cy="309.00" r="6" fill="#4b6071" stroke="white"/>
+<text x="905.00" y="314.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">113.4% [101, 139]</text>
+<text x="1048.00" y="314.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">107.7%</text>
+<text x="43.00" y="382.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">Open search, stopped by its own rule</text>
+<line x1="360.00" y1="377.00" x2="560.45" y2="377.00" stroke="#74488b" stroke-width="3" stroke-opacity="0.45"/>
+<polygon points="360.00,377.00 369.00,371.00 369.00,383.00" fill="#74488b" fill-opacity="0.45"/>
+<circle cx="544.96" cy="377.00" r="5" fill="white" stroke="#74488b" stroke-width="2"/>
+<circle cx="404.91" cy="377.00" r="6" fill="#74488b" stroke="white"/>
+<text x="905.00" y="382.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">-71.9% [-452, 25]</text>
+<text x="1048.00" y="382.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">15.6%</text>
+<text x="43.00" y="416.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">Listener on the pooled search</text>
+<line x1="526.10" y1="411.00" x2="625.79" y2="411.00" stroke="#74488b" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="562.86" cy="411.00" r="5" fill="white" stroke="#74488b" stroke-width="2"/>
+<circle cx="586.23" cy="411.00" r="6" fill="#74488b" stroke="white"/>
+<text x="905.00" y="416.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">41.4% [4, 66]</text>
+<text x="1048.00" y="416.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">26.8%</text>
+<text x="43.00" y="450.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">Reader given only the true texts</text>
+<line x1="524.54" y1="445.00" x2="646.79" y2="445.00" stroke="#74488b" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="556.48" cy="445.00" r="5" fill="white" stroke="#74488b" stroke-width="2"/>
+<circle cx="598.86" cy="445.00" r="6" fill="#74488b" stroke="white"/>
+<text x="905.00" y="450.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">49.3% [3, 79]</text>
+<text x="1048.00" y="450.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">22.8%</text>
+<text x="43.00" y="518.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">True texts only (fair ceiling)</text>
+<line x1="574.13" y1="513.00" x2="690.23" y2="513.00" stroke="#235a98" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="663.84" cy="513.00" r="5" fill="white" stroke="#235a98" stroke-width="2"/>
+<circle cx="637.38" cy="513.00" r="6" fill="#235a98" stroke="white"/>
+<text x="905.00" y="518.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">73.4% [34, 106]</text>
+<text x="1048.00" y="518.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">89.9%</text>
+<text x="43.00" y="552.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">Own texts as a pile</text>
+<line x1="462.82" y1="547.00" x2="667.42" y2="547.00" stroke="#235a98" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="650.67" cy="547.00" r="5" fill="white" stroke="#235a98" stroke-width="2"/>
+<circle cx="600.77" cy="547.00" r="6" fill="#235a98" stroke="white"/>
+<text x="905.00" y="552.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">50.5% [-36, 92]</text>
+<text x="1048.00" y="552.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">81.7%</text>
+<text x="43.00" y="586.00" fill="#152e42" font-size="16" font-weight="700" text-anchor="start">Strict stream (primary)</text>
+<line x1="436.79" y1="581.00" x2="654.96" y2="581.00" stroke="#235a98" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="648.67" cy="581.00" r="5" fill="white" stroke="#235a98" stroke-width="2"/>
+<circle cx="586.53" cy="581.00" r="6" fill="#235a98" stroke="white"/>
+<text x="905.00" y="586.00" fill="#152e42" font-size="15" font-weight="700" text-anchor="end">41.6% [-52, 84]</text>
+<text x="1048.00" y="586.00" fill="#152e42" font-size="15" font-weight="700" text-anchor="end">80.4%</text>
+<text x="43.00" y="620.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">Pooled search</text>
+<line x1="549.90" y1="615.00" x2="684.19" y2="615.00" stroke="#235a98" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="639.92" cy="615.00" r="5" fill="white" stroke="#235a98" stroke-width="2"/>
+<circle cx="622.29" cy="615.00" r="6" fill="#235a98" stroke="white"/>
+<text x="905.00" y="620.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">63.9% [19, 103]</text>
+<text x="1048.00" y="620.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">74.9%</text>
+<text x="43.00" y="688.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">True texts only</text>
+<line x1="541.41" y1="683.00" x2="715.43" y2="683.00" stroke="#006c5f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="686.26" cy="683.00" r="5" fill="white" stroke="#006c5f" stroke-width="2"/>
+<circle cx="650.27" cy="683.00" r="6" fill="#006c5f" stroke="white"/>
+<text x="905.00" y="688.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">81.4% [13, 122]</text>
+<text x="1048.00" y="688.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">103.9%</text>
+<text x="43.00" y="722.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">Own texts as a pile</text>
+<line x1="540.72" y1="717.00" x2="696.62" y2="717.00" stroke="#006c5f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="699.59" cy="717.00" r="5" fill="white" stroke="#006c5f" stroke-width="2"/>
+<circle cx="655.73" cy="717.00" r="6" fill="#006c5f" stroke="white"/>
+<text x="905.00" y="722.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">84.8% [13, 110]</text>
+<text x="1048.00" y="722.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">112.2%</text>
+<text x="43.00" y="756.00" fill="#152e42" font-size="16" font-weight="700" text-anchor="start">Strict stream (primary)</text>
+<line x1="596.13" y1="751.00" x2="692.26" y2="751.00" stroke="#006c5f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="686.09" cy="751.00" r="5" fill="white" stroke="#006c5f" stroke-width="2"/>
+<circle cx="659.39" cy="751.00" r="6" fill="#006c5f" stroke="white"/>
+<text x="905.00" y="756.00" fill="#152e42" font-size="15" font-weight="700" text-anchor="end">87.1% [48, 108]</text>
+<text x="1048.00" y="756.00" fill="#152e42" font-size="15" font-weight="700" text-anchor="end">103.8%</text>
+<text x="43.00" y="790.00" fill="#152e42" font-size="16" font-weight="400" text-anchor="start">Pooled search</text>
+<line x1="634.56" y1="785.00" x2="712.81" y2="785.00" stroke="#006c5f" stroke-width="3" stroke-opacity="0.45"/>
+<circle cx="685.93" cy="785.00" r="5" fill="white" stroke="#006c5f" stroke-width="2"/>
+<circle cx="673.91" cy="785.00" r="6" fill="#006c5f" stroke="white"/>
+<text x="905.00" y="790.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">96.2% [72, 121]</text>
+<text x="1048.00" y="790.00" fill="#152e42" font-size="15" font-weight="400" text-anchor="end">103.7%</text>
+<text x="30.00" y="854.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">Open search on the locked set: -71.9% with an interval reaching far below the axis; it is clipped.</text>
+<text x="30.00" y="877.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">The development listener figure is PWD3&#x27;s cross-validated one.</text>
+<text x="30.00" y="900.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">Development numbers are fitted: seven rounds of rules were written after reading those tasks.</text>
+</g></svg>

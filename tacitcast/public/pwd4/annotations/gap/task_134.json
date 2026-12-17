@@ -1,0 +1,23 @@
+{"task": "task_134", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_5002", "quote": "triggered an immediate and sharp spike in cooling equipment utilization across the grid"},
+     {"doc": "doc_5003", "quote": "the surge in Kilowatt (kW) consumption"},
+     {"doc": "doc_4998", "quote": "supporting the high 4x HVAC load demands recorded throughout the district during the current heat wave"}
+   ],
+   "start": [
+     {"doc": "doc_5002", "quote": "The event initiated at exactly 12:00:00 on October 3, 2013.", "form": "calendar"},
+     {"doc": "doc_5001", "quote": "initiated at 12:00:00 on October 3, 2013", "form": "calendar"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_5000", "quote": "remained stable and consistent for a continuous sixty-minute interval", "form": "length"},
+     {"doc": "doc_5001", "quote": "remain consistent for a sixty-minute interval following this onset", "form": "length"}
+   ],
+   "size": [
+     {"doc": "doc_5003", "quote": "a level four times higher than the typical volume recorded during periods of moderate weather", "form": "literal"},
+     {"doc": "doc_4998", "quote": "supporting the high 4x HVAC load demands recorded throughout the district during the current heat wave", "form": "literal"}
+   ],
+   "start_needs": "none",
+   "notes": "Start and 60-minute length come from heat docs 5000-5002, the 4x from undated doc_5003 and doc_4998; no document states an end moment for the surge, and collapse docs 4994 and 4996 describe a drop and were excluded."
+  }
+]}

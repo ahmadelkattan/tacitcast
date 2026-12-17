@@ -1,0 +1,113 @@
+{
+ "sha256": "efb38d4d4208dbfa4ae0df5e21c69109e3855b1c892ab04793e75ca21a4ed7cd",
+ "tasks": 80,
+ "tasks_changed": 2,
+ "texts_read": 728,
+ "notes_filed": 374,
+ "notes_kept": 114,
+ "notes_set_aside": {
+  "about another subject": 159,
+  "about another period, or its time cannot be read": 64,
+  "not stated as happening": 35
+ },
+ "notes_set_aside_for_time": 64,
+ "claims_on_record_that_feed_no_event": {
+  "names only a day, away from every claim with a time": 1,
+  "began before the forecast and states no end": 1
+ },
+ "events": {
+  "applied": 2,
+  "capped": 1,
+  "contested": 1,
+  "not unusual in the history": 6,
+  "open": 8,
+  "unconfirmed": 4
+ },
+ "open_questions_nobody_can_answer": {
+  "choice": 1,
+  "confirmation": 2,
+  "kind": 2,
+  "size": 6
+ },
+ "by_clock": {
+  "1 day": {
+   "tasks": 12,
+   "changed": 0,
+   "notes": 16,
+   "kept": 4,
+   "set_aside_for_time": 4
+  },
+  "1 hour": {
+   "tasks": 22,
+   "changed": 2,
+   "notes": 185,
+   "kept": 80,
+   "set_aside_for_time": 29
+  },
+  "13 minutes": {
+   "tasks": 3,
+   "changed": 0,
+   "notes": 19,
+   "kept": 8,
+   "set_aside_for_time": 1
+  },
+  "26 hours": {
+   "tasks": 2,
+   "changed": 0,
+   "notes": 7,
+   "kept": 0,
+   "set_aside_for_time": 1
+  },
+  "28 days": {
+   "tasks": 5,
+   "changed": 0,
+   "notes": 25,
+   "kept": 2,
+   "set_aside_for_time": 6
+  },
+  "31 days": {
+   "tasks": 10,
+   "changed": 0,
+   "notes": 44,
+   "kept": 4,
+   "set_aside_for_time": 13
+  },
+  "365 days": {
+   "tasks": 3,
+   "changed": 0,
+   "notes": 0,
+   "kept": 0,
+   "set_aside_for_time": 0
+  },
+  "366 days": {
+   "tasks": 2,
+   "changed": 0,
+   "notes": 9,
+   "kept": 0,
+   "set_aside_for_time": 0
+  },
+  "6 hours": {
+   "tasks": 2,
+   "changed": 0,
+   "notes": 1,
+   "kept": 0,
+   "set_aside_for_time": 0
+  },
+  "7 days": {
+   "tasks": 13,
+   "changed": 0,
+   "notes": 68,
+   "kept": 16,
+   "set_aside_for_time": 10
+  },
+  "90 days": {
+   "tasks": 6,
+   "changed": 0,
+   "notes": 0,
+   "kept": 0,
+   "set_aside_for_time": 0
+  }
+ },
+ "series_the_record_refused": 0,
+ "sent": false
+}

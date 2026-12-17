@@ -1,0 +1,28 @@
+{
+ "task": "task_138",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_5159", "quote": "the energy utilized is exactly 5 times the amount normally recorded"},
+    {"doc": "doc_5160", "quote": "the energy utilized during the draw was exactly five times the normally recorded amount"},
+    {"doc": "doc_5166", "quote": "actual electricity utilization during the window was exactly five times the standard amount"}
+   ],
+   "start": [
+    {"doc": "doc_5154", "quote": "a specific three-hour block starting at 18:00:00 on 2012-10-09", "form": "calendar"},
+    {"doc": "doc_5153", "quote": "during a three-hour block starting at 18:00:00", "form": "partial"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_5165", "quote": "a designated 3-hour observation window", "form": "length"},
+    {"doc": "doc_5154", "quote": "a specific three-hour block", "form": "length"}
+   ],
+   "size": [
+    {"doc": "doc_5159", "quote": "exactly 5 times the amount normally recorded", "form": "literal"},
+    {"doc": "doc_5160", "quote": "exactly five times the normally recorded amount", "form": "reworded"},
+    {"doc": "doc_5166", "quote": "exactly five times the standard amount", "form": "reworded"}
+   ],
+   "start_needs": "none",
+   "notes": "Several documents state the 5x level and the three-hour window starting at 18:00:00 on 2012-10-09; doc_5154 gives the date and clock time in one sentence. doc_5165 says the window concluded at 21:00, which matches the reference, but no document gives a machine-format timestamp. doc_5159 and doc_5160 also mention a 9x expectation, which is not the reference value and was not used."
+  }
+ ]
+}

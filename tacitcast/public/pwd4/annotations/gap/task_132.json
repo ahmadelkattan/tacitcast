@@ -1,0 +1,9 @@
+{"task": "task_132", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_4918", "quote": "a high-demand event recorded within the Port Solas municipal grid on 2013-05-28"}, {"doc": "doc_4924", "quote": "critical shift in the operational profile of the municipal load"}],
+   "start": [{"doc": "doc_4924", "quote": "TIME WINDOW: 2013-05-28 12:00:00", "form": "iso"}, {"doc": "doc_4918", "quote": "specifically between 12:00 and 14:00", "form": "partial"}],
+   "end_or_length": [{"doc": "doc_4918", "quote": "maintained for a total duration of 120 minutes", "form": "length"}, {"doc": "doc_4920", "quote": "the high thermal intensity surge occurring between 12:00 and 14:00 hours", "form": "end"}, {"doc": "doc_4924", "quote": "Analysis of the interval from 12:00 to 14:00 on 2013-05-28", "form": "end"}],
+   "size": [{"doc": "doc_4918", "quote": "approximately four times (4x) the standard electricity consumption", "form": "literal"}, {"doc": "doc_4919", "quote": "a measured load approximately 4x the known baseline", "form": "literal"}, {"doc": "doc_4925", "quote": "exactly 4x the established baseline for Port Solas", "form": "literal"}],
+   "start_needs": "none",
+   "notes": "Start 12:00 on 2013-05-28 and the 120-minute length to 14:00 are in doc_4924 and doc_4918; 4x is literal in docs 4918, 4919 and 4925; the 10x festival surge in docs 4915 to 4917 is for cities B and C and was not used, and doc_4930 says no Port Solas shift (conflicts with the other docs)."}
+]}

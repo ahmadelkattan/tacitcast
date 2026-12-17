@@ -1,0 +1,5 @@
+# Historical DLinear imputer
+
+The array archive contains the fitted float32 matrices for the [retail protocol](../../acquisition/retail-protocol.md). The [result file](../../acquisition/release/retail.json) pins its SHA-256. These weights were learned locally from historical sales and training covariates using sales-only inferred masks. They were not published by the authors.
+
+[Wang et al.](https://arxiv.org/abs/2505.16319), [Dingdong-Inc FreshRetailNet-50K](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Adaptations include panel alignment, inferred stockout masks, one-question decisions, learned weights and rescoring. The [public implementation](https://github.com/Dingdong-Inc/frn-50k-baseline/tree/8af694a09a5a427d1d50648d348c022565a781f2/latent_demand_recovery) is separately downloaded for fitting. The repository has an Apache 2.0 licence. The PyPOTS files from Wenjie Du identify BSD-3-Clause. No upstream source is redistributed in this folder.

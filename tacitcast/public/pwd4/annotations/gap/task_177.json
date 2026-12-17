@@ -1,0 +1,19 @@
+{"task": "task_177", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_6548", "quote": "The inability to receive signals results in zero readings for the affected infrastructure within the central database"},
+   {"doc": "doc_6549", "quote": "data ingestion ceased entirely during the specified deactivation window"},
+   {"doc": "doc_6544", "quote": "SN-XJ-990-Alpha will be taken offline for maintenance under the isolation protocol on the 15th"}
+  ],
+  "start": [
+   {"doc": "doc_6543", "quote": "For the date of January 15, 2024, the command has established a three-hour technical window commencing at 19:00:00", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_6549", "quote": "for the period ending at 22:00:00", "form": "end"},
+   {"doc": "doc_6543", "quote": "the command has established a three-hour technical window", "form": "length"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Start and three-hour length come from doc_6543 alone; the 22:00:00 end is stated only in doc_6549; value is null so size is empty."
+ }
+]}

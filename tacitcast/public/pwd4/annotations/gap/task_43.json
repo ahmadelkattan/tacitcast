@@ -1,0 +1,20 @@
+{"task": "task_43", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_1587", "quote": "the unfiltered noise corrupted the first active data stream interval"},
+   {"doc": "doc_1589", "quote": "the processing buffer became saturated with conflicting signals, preventing signal stabilization"}
+  ],
+  "start": [
+   {"doc": "doc_1587", "quote": "On October 8th, a primary logging window opened at 00:00:41", "form": "calendar"},
+   {"doc": "doc_1588", "quote": "TIMESTAMP: October 8th, 00:00:41", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_1588", "quote": "[00:01:20] LOGGING WINDOW CLOSED.", "form": "end"},
+   {"doc": "doc_1587", "quote": "closing at 00:01:20", "form": "end"},
+   {"doc": "doc_1587", "quote": "persisted for exactly 39 seconds", "form": "length"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Window 00:00:41 to 00:01:20 on October 8, inclusive. value is null, so size is empty."
+ }
+]}

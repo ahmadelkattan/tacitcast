@@ -1,0 +1,24 @@
+{
+  "task": "task_103",
+  "changes": [
+    {
+      "k": 0,
+      "event": [
+        {"doc": "doc_3785", "quote": "rendering it unable to facilitate cash withdrawals for authorized clients"},
+        {"doc": "doc_3784", "quote": "This depletion has resulted in a complete cessation of cash delivery functionality"},
+        {"doc": "doc_3786", "quote": "all incoming debit requests remain unfulfilled by the system"}
+      ],
+      "start": [
+        {"doc": "doc_3784", "quote": "At the recorded timestamp of 1998-01-30 00:00:00", "form": "iso"},
+        {"doc": "doc_3785", "quote": "began on 1998-01-30 00:00:00", "form": "iso"}
+      ],
+      "end_or_length": [
+        {"doc": "doc_3788", "quote": "this 216-hour duration is converted into a measurement of 9 days", "form": "length"},
+        {"doc": "doc_3788", "quote": "the period of zero outward financial flow concludes exactly after these 9 days have elapsed", "form": "length"}
+      ],
+      "size": [],
+      "start_needs": "none",
+      "notes": "The start timestamp 1998-01-30 00:00:00 and the nine-day length (216 hours) are both stated. No end timestamp is given; the documents say outward flow resumes once the nine days have elapsed."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="680" viewBox="0 0 1080 680" role="img" aria-labelledby="title description">
+<title id="title">What each round changed</title>
+<desc id="description">Share of the supplied stack&#x27;s gain over TimesFM · the task&#x27;s own texts as a pile · higher is better. Two panels give the share of the supplied stack&#x27;s gain for rounds 1 to 7, without a question and after asking, for the development tasks and for the locked check set.</desc>
+<rect width="1080" height="680" fill="white"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="30.00" y="42.00" fill="#152e42" font-size="30" font-weight="700" text-anchor="start">What each round changed</text>
+<text x="30.00" y="71.00" fill="#4b6071" font-size="18" font-weight="400" text-anchor="start">Share of the supplied stack&#x27;s gain over TimesFM · the task&#x27;s own texts as a pile · higher is better</text>
+<line x1="30.00" y1="91.00" x2="1050.00" y2="91.00" stroke="#cdd9e0" stroke-width="1"/>
+<circle cx="40.00" cy="116.00" r="5" fill="#235a98" stroke="white"/>
+<text x="52.00" y="121.00" fill="#4b6071" font-size="15" font-weight="400" text-anchor="start">No question</text>
+<circle cx="160.00" cy="116.00" r="5" fill="#006c5f" stroke="white"/>
+<text x="172.00" y="121.00" fill="#4b6071" font-size="15" font-weight="400" text-anchor="start">After asking</text>
+<line x1="290.00" y1="106.00" x2="290.00" y2="126.00" stroke="#152e42" stroke-width="2" stroke-opacity="0.45"/>
+<text x="300.00" y="121.00" fill="#4b6071" font-size="15" font-weight="400" text-anchor="start">95% interval, paired block bootstrap</text>
+<text x="30.00" y="156.00" fill="#152e42" font-size="16" font-weight="700" text-anchor="start">Development · 133 tasks · the rules were written on these</text>
+<line x1="115.00" y1="485.00" x2="525.00" y2="485.00" stroke="#cdd9e0" stroke-width="1"/>
+<text x="107.00" y="490.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="end">-50%</text>
+<line x1="115.00" y1="401.67" x2="525.00" y2="401.67" stroke="#4b6071" stroke-width="1"/>
+<text x="107.00" y="406.67" fill="#4b6071" font-size="14" font-weight="400" text-anchor="end">0%</text>
+<line x1="115.00" y1="318.33" x2="525.00" y2="318.33" stroke="#cdd9e0" stroke-width="1"/>
+<text x="107.00" y="323.33" fill="#4b6071" font-size="14" font-weight="400" text-anchor="end">50%</text>
+<line x1="115.00" y1="235.00" x2="525.00" y2="235.00" stroke="#4b6071" stroke-width="1"/>
+<text x="107.00" y="240.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="end">100%</text>
+<text x="119.00" y="229.00" fill="#4b6071" font-size="12" font-weight="400" text-anchor="start" stroke="white" stroke-width="4" paint-order="stroke">supplied stack</text>
+<text x="119.00" y="395.67" fill="#4b6071" font-size="12" font-weight="400" text-anchor="start" stroke="white" stroke-width="4" paint-order="stroke">TimesFM</text>
+<text x="145.00" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="203.33" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">2</text>
+<text x="261.67" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">3</text>
+<text x="320.00" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">4</text>
+<text x="378.33" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">5</text>
+<text x="436.67" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">6</text>
+<text x="495.00" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">7</text>
+<text x="320.00" y="529.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">Round</text>
+<line x1="115.00" y1="357.02" x2="525.00" y2="357.02" stroke="#74488b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="119.00" y="374.02" fill="#74488b" font-size="14" font-weight="400" text-anchor="start" stroke="white" stroke-width="4" paint-order="stroke">PWD3 listener (cross-validated)</text>
+<text x="109.00" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="end">No question</text>
+<line x1="139.00" y1="309.47" x2="139.00" y2="246.65" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="145.00" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">78.3%</text>
+<line x1="197.33" y1="309.47" x2="197.33" y2="246.65" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="203.33" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">78.3%</text>
+<line x1="255.67" y1="309.51" x2="255.67" y2="246.65" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="261.67" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">78.3%</text>
+<line x1="314.00" y1="309.51" x2="314.00" y2="246.65" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="320.00" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">78.3%</text>
+<line x1="372.33" y1="309.51" x2="372.33" y2="246.65" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="378.33" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">78.3%</text>
+<line x1="430.67" y1="300.21" x2="430.67" y2="242.34" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="436.67" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">81.7%</text>
+<line x1="489.00" y1="300.21" x2="489.00" y2="242.34" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="495.00" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">81.7%</text>
+<polyline points="139.00,271.12 197.33,271.12 255.67,271.14 314.00,271.14 372.33,271.14 430.67,265.55 489.00,265.55" fill="none" stroke="#235a98" stroke-width="2.5"/>
+<circle cx="139.00" cy="271.12" r="5" fill="#235a98" stroke="white"/>
+<circle cx="197.33" cy="271.12" r="5" fill="#235a98" stroke="white"/>
+<circle cx="255.67" cy="271.14" r="5" fill="#235a98" stroke="white"/>
+<circle cx="314.00" cy="271.14" r="5" fill="#235a98" stroke="white"/>
+<circle cx="372.33" cy="271.14" r="5" fill="#235a98" stroke="white"/>
+<circle cx="430.67" cy="265.55" r="5" fill="#235a98" stroke="white"/>
+<circle cx="489.00" cy="265.55" r="5" fill="#235a98" stroke="white"/>
+<text x="109.00" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="end">After asking</text>
+<line x1="209.33" y1="251.15" x2="209.33" y2="205.56" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="203.33" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">105.4%</text>
+<line x1="267.67" y1="249.48" x2="267.67" y2="202.41" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="261.67" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">106.4%</text>
+<line x1="326.00" y1="264.43" x2="326.00" y2="206.09" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="320.00" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">102.5%</text>
+<line x1="384.33" y1="264.43" x2="384.33" y2="206.09" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="378.33" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">102.5%</text>
+<line x1="442.67" y1="229.02" x2="442.67" y2="195.78" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="436.67" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">112.2%</text>
+<line x1="501.00" y1="229.02" x2="501.00" y2="195.78" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="495.00" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">112.2%</text>
+<polyline points="209.33,225.93 267.67,224.39 326.00,230.77 384.33,230.77 442.67,214.59 501.00,214.59" fill="none" stroke="#006c5f" stroke-width="2.5"/>
+<circle cx="209.33" cy="225.93" r="5" fill="#006c5f" stroke="white"/>
+<circle cx="267.67" cy="224.39" r="5" fill="#006c5f" stroke="white"/>
+<circle cx="326.00" cy="230.77" r="5" fill="#006c5f" stroke="white"/>
+<circle cx="384.33" cy="230.77" r="5" fill="#006c5f" stroke="white"/>
+<circle cx="442.67" cy="214.59" r="5" fill="#006c5f" stroke="white"/>
+<circle cx="501.00" cy="214.59" r="5" fill="#006c5f" stroke="white"/>
+<text x="540.00" y="156.00" fill="#152e42" font-size="16" font-weight="700" text-anchor="start">Locked check set · 66 tasks · scored once</text>
+<line x1="625.00" y1="485.00" x2="1035.00" y2="485.00" stroke="#cdd9e0" stroke-width="1"/>
+<text x="617.00" y="490.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="end">-50%</text>
+<line x1="625.00" y1="401.67" x2="1035.00" y2="401.67" stroke="#4b6071" stroke-width="1"/>
+<text x="617.00" y="406.67" fill="#4b6071" font-size="14" font-weight="400" text-anchor="end">0%</text>
+<line x1="625.00" y1="318.33" x2="1035.00" y2="318.33" stroke="#cdd9e0" stroke-width="1"/>
+<text x="617.00" y="323.33" fill="#4b6071" font-size="14" font-weight="400" text-anchor="end">50%</text>
+<line x1="625.00" y1="235.00" x2="1035.00" y2="235.00" stroke="#4b6071" stroke-width="1"/>
+<text x="617.00" y="240.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="end">100%</text>
+<text x="629.00" y="229.00" fill="#4b6071" font-size="12" font-weight="400" text-anchor="start" stroke="white" stroke-width="4" paint-order="stroke">supplied stack</text>
+<text x="629.00" y="395.67" fill="#4b6071" font-size="12" font-weight="400" text-anchor="start" stroke="white" stroke-width="4" paint-order="stroke">TimesFM</text>
+<text x="655.00" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">1</text>
+<text x="713.33" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">2</text>
+<text x="771.67" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">3</text>
+<text x="830.00" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">4</text>
+<text x="888.33" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">5</text>
+<text x="946.67" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">6</text>
+<text x="1005.00" y="507.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">7</text>
+<text x="830.00" y="529.00" fill="#4b6071" font-size="14" font-weight="400" text-anchor="middle">Round</text>
+<line x1="625.00" y1="332.68" x2="1035.00" y2="332.68" stroke="#74488b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="629.00" y="349.68" fill="#74488b" font-size="14" font-weight="400" text-anchor="start" stroke="white" stroke-width="4" paint-order="stroke">PWD3 listener (refitted on unlocked tasks)</text>
+<text x="619.00" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="end">No question</text>
+<line x1="649.00" y1="461.23" x2="649.00" y2="248.10" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="655.00" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">50.5%</text>
+<line x1="707.33" y1="461.23" x2="707.33" y2="248.10" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="713.33" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">50.5%</text>
+<line x1="765.67" y1="461.23" x2="765.67" y2="248.10" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="771.67" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">50.5%</text>
+<line x1="824.00" y1="461.23" x2="824.00" y2="248.10" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="830.00" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">50.5%</text>
+<line x1="882.33" y1="461.23" x2="882.33" y2="248.10" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="888.33" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">50.5%</text>
+<line x1="940.67" y1="461.23" x2="940.67" y2="248.10" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="946.67" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">50.5%</text>
+<line x1="999.00" y1="461.23" x2="999.00" y2="248.10" stroke="#235a98" stroke-width="2" stroke-opacity="0.45"/>
+<text x="1005.00" y="565.00" fill="#235a98" font-size="14" font-weight="400" text-anchor="middle">50.5%</text>
+<polyline points="649.00,317.53 707.33,317.53 765.67,317.53 824.00,317.53 882.33,317.53 940.67,317.53 999.00,317.53" fill="none" stroke="#235a98" stroke-width="2.5"/>
+<circle cx="649.00" cy="317.53" r="5" fill="#235a98" stroke="white"/>
+<circle cx="707.33" cy="317.53" r="5" fill="#235a98" stroke="white"/>
+<circle cx="765.67" cy="317.53" r="5" fill="#235a98" stroke="white"/>
+<circle cx="824.00" cy="317.53" r="5" fill="#235a98" stroke="white"/>
+<circle cx="882.33" cy="317.53" r="5" fill="#235a98" stroke="white"/>
+<circle cx="940.67" cy="317.53" r="5" fill="#235a98" stroke="white"/>
+<circle cx="999.00" cy="317.53" r="5" fill="#235a98" stroke="white"/>
+<text x="619.00" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="end">After asking</text>
+<line x1="719.33" y1="318.98" x2="719.33" y2="214.76" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="713.33" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">97.9%</text>
+<line x1="777.67" y1="318.98" x2="777.67" y2="214.76" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="771.67" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">97.9%</text>
+<line x1="836.00" y1="382.69" x2="836.00" y2="217.28" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="830.00" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">91.2%</text>
+<line x1="894.33" y1="382.69" x2="894.33" y2="217.28" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="888.33" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">91.2%</text>
+<line x1="952.67" y1="380.08" x2="952.67" y2="217.69" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="946.67" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">84.8%</text>
+<line x1="1011.00" y1="380.08" x2="1011.00" y2="217.69" stroke="#006c5f" stroke-width="2" stroke-opacity="0.45"/>
+<text x="1005.00" y="587.00" fill="#006c5f" font-size="14" font-weight="400" text-anchor="middle">84.8%</text>
+<polyline points="719.33,238.45 777.67,238.45 836.00,249.69 894.33,249.69 952.67,260.28 1011.00,260.28" fill="none" stroke="#006c5f" stroke-width="2.5"/>
+<circle cx="719.33" cy="238.45" r="5" fill="#006c5f" stroke="white"/>
+<circle cx="777.67" cy="238.45" r="5" fill="#006c5f" stroke="white"/>
+<circle cx="836.00" cy="249.69" r="5" fill="#006c5f" stroke="white"/>
+<circle cx="894.33" cy="249.69" r="5" fill="#006c5f" stroke="white"/>
+<circle cx="952.67" cy="260.28" r="5" fill="#006c5f" stroke="white"/>
+<circle cx="1011.00" cy="260.28" r="5" fill="#006c5f" stroke="white"/>
+<text x="30.00" y="635.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">Each round is the final code run with that round&#x27;s switches, on each task&#x27;s own texts as a pile.</text>
+<text x="30.00" y="658.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">Later reading fixes moved five development figures from what the rounds first published. Intervals are clipped.</text>
+</g></svg>

@@ -1,0 +1,20 @@
+{"task": "task_176", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_6515", "quote": "the core processing unit is toggled to a non-functional state during the service window"},
+   {"doc": "doc_6517", "quote": "the monitoring dashboard records zero readings for the SN-XJ-990-Alpha occupancy rate during the data gap"},
+   {"doc": "doc_6514", "quote": "the core processing unit is toggled to a non-functional state"}
+  ],
+  "start": [
+   {"doc": "doc_6513", "quote": "Activities will commence at 17:00:00 on March 18, 2024", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_6513", "quote": "Activities will commence at 17:00:00 on March 18, 2024, and conclude at 20:00:00", "form": "end"},
+   {"doc": "doc_6512", "quote": "The scheduled maintenance block has a duration of three hours", "form": "length"},
+   {"doc": "doc_6513", "quote": "The diagnostic routine is scheduled for a three-hour window", "form": "length"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Start, end and three-hour length are all stated in doc_6513 (and length also in doc_6512); value is null so size is empty."
+ }
+]}

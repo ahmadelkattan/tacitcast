@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Should we order 30 more? · PW2e</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e28;--green:#00644d;--rust:#aa3e1b;--rule:#d2d9d4;--dim:#4d625b;--paper:#fbfaf6}
+body{margin:0 auto;padding:30px 24px 60px;max-width:1020px;background:var(--paper);color:var(--ink);
+  font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+header,.pair,.line{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+header{border-bottom:2px solid;padding-bottom:12px}
+header,small,h2{font-size:12px;letter-spacing:.085em;text-transform:uppercase;font-weight:650}
+h1{font:normal clamp(36px,6vw,68px)/1.08 Georgia,serif;letter-spacing:-.04em;margin:26px 0 12px}
+p{margin:6px 0 14px;max-width:78ch}
+h2{margin:0 0 12px}
+#intro,footer,#why,.sub{color:var(--dim);font-size:14px}
+#intro{max-width:95ch}
+.selector{display:flex;gap:10px 24px;flex-wrap:wrap;margin:24px 0}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{font-size:13px;font-weight:650;padding:0 0 6px}
+button{color:var(--ink);font:inherit;font-size:14px;line-height:1.2;background:white;min-height:44px;
+  padding:10px 12px;border:1px solid #aebcb4;cursor:pointer;margin:0 -1px 3px 0}
+button:first-of-type{border-radius:7px 0 0 7px}
+button:last-of-type{border-radius:0 7px 7px 0}
+button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+button:focus-visible{outline:3px solid #b6591a;outline-offset:3px;position:relative}
+@media(hover:hover) and (pointer:fine){button[aria-pressed=false]:hover{background:#e2eee8}}
+@media(prefers-reduced-motion:no-preference){button:active{transform:scale(.97)}}
+article{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--rule)}
+section,aside{padding:24px 28px 20px 0;min-width:0}
+aside{padding-left:28px;background:#edf2eb}
+blockquote{margin:14px 0;padding-left:14px;border-left:3px solid var(--green)}
+strong{font-weight:650}
+#net{font:normal 52px/1.15 Georgia,serif;letter-spacing:-.04em}
+.up{color:var(--green)} .down{color:var(--rust)}
+.line{font-size:14px;margin:9px 0 4px}
+.track{height:12px;display:flex;gap:2px}
+.track i{flex:1;background:#d6ded9}
+.track .sold{background:var(--green)}
+.track .over{background:repeating-linear-gradient(45deg,#aebbb2 0 2px,transparent 2px 4px)}
+.track .lost{background:#b94f2b}
+.sub{margin:9px 0}
+#loss{font-weight:600;margin-top:12px;font-size:14px}
+details{margin-top:20px;border-bottom:1px solid var(--rule);padding:0 0 14px}
+summary{cursor:pointer;font-weight:600;min-height:34px}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:right;border-top:1px solid var(--rule);padding:8px 10px;white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:2px}
+tr[aria-current=true]{background:#e6ede7}
+footer{padding-top:16px}
+@media(max-width:720px){
+  body{padding:20px 16px 40px}header{font-size:10px}.selector{margin:16px 0}
+  button{font-size:13px;padding:8px}article{display:block}section{padding:16px 0}
+  aside{padding:16px}#net{font-size:42px}
+}
+</style>
+<header><span>Vellorusk Foods &nbsp; / &nbsp; PW2e</span><span>Fictional decision</span></header>
+<h1>Should we order 30 more?</h1>
+<p id="intro"></p>
+<p>The South depot needs 100 cases of orange juice. We have 110 planned. A customer may want
+40 more for Thursday. The supplier needs three days, so Monday at 16:00 UTC is our last chance.</p>
+<div class="selector" id="controls"></div>
+<article aria-live="polite">
+  <section>
+    <h2>Monday · 3 November 2025</h2>
+    <div id="brief"></div>
+    <p id="why"></p>
+    <strong id="action"></strong>
+  </section>
+  <aside>
+    <h2>Thursday · 6 November 2025</h2>
+    <div class="pair"><span>Net vs no call</span><span id="net"></span></div>
+    <div id="math"></div>
+    <div id="bars"></div>
+    <div class="sub">Each block is 10 cases. Green sold, striped left over, orange missed.</div>
+    <div id="loss"></div>
+  </aside>
+</article>
+<details open>
+  <summary>All ten cases · one unit is the price of one case</summary>
+  <div class="scroll"><table>
+    <thead><tr><th>Case</th><th>Demand</th><th>Without call</th><th>With option</th><th>Expected before fee</th><th>Realised net</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+</details>
+<details>
+  <summary>What makes a call worth it?</summary>
+  <p>Both planners see the same orders and disclosures. Either can ask Torin.
+  Unless Torin volunteers the result, he leaves it for the next morning’s order feed.
+  The hint puts the chance of winning at 50%. The extra lot pays only above 74%.
+  A timely yes raises the chance to 78%. Each extra sale saves 0.26 and each
+  unsold case costs 0.74. We assume 80% of calls get a timely reply, 8% get a late reply
+  and 12% of calls go unanswered. Calling costs 0.20 even if nobody answers.</p>
+  <p>For each possible reply, take the better of ordering and holding. Average those
+  returns and subtract the best return without a call. A perfect answer would add
+  3.90 at the half prior. The fallible call adds 0.48 before its fee. The examples below
+  vary one term or show a boundary. Payoffs assume the lot is ordered.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Terms</th><th>Award</th><th>No award</th><th>Best now</th><th>Perfect info</th><th>Call value</th><th>Ask?</th></tr></thead>
+    <tbody id="map"></tbody>
+  </table></div>
+</details>
+<footer>These selected examples price an inquiry. A planner making the same call gets the same result.
+The three earlier annual trials missed their targets (+0.33%, −0.24%, −0.11%).</footer>
+<script>
+const data = /*DATA*/;
+const el = id => document.getElementById(id);
+const clock = r => r.received.slice(11,16);
+const signed = n => (n>0?"+":"") + n.toFixed(2);
+const color = n => n>0?"up":n<0?"down":"";
+el("intro").textContent = data.selection;
+const groups = [
+  ["Order won", {timely:"On time",late:"Late",wrong:"Wrong",silent:"Silent"}],
+  ["Order cancelled", {stale:"Stale yes",correction:"Corrected",declined:"No"}],
+  ["Routine information", {booked:"Booked",volunteered:"Volunteered","late-hint":"Late hint"}]
+];
+for (const [label,variants] of groups) {
+  const box = document.createElement("fieldset");
+  box.innerHTML = "<legend>"+label+"</legend>";
+  for (const [key,title] of Object.entries(variants)) {
+    const button = document.createElement("button");
+    button.textContent = title;
+    button.value = key;
+    button.onclick = () => show(key);
+    box.append(button);
+  }
+  el("controls").append(box);
+}
+function stock(label,order) {
+  const sold = order.available - order.leftover;
+  const summary = order.missed ? order.missed+" missed" : order.leftover+" left";
+  const blocks = Array.from({length:14},(_,i) => {
+    const type = i*10<sold?"sold":i*10<order.available?"over":i*10<sold+order.missed?"lost":"";
+    return '<i class="'+type+'"></i>';
+  }).join("");
+  return '<div class="line"><strong>'+label+' · '+order.available+'</strong>'+summary+
+    '</div><div class="track" aria-hidden="true">'+blocks+'</div>';
+}
+function show(key) {
+  const c = data.cases.find(x => x.case===key);
+  document.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.value===key));
+  const lead = c.routine.find(r=>r.source==="rep_se");
+  const offered = c.routine.find(r=>r.source==="rep_se" && r.allocation);
+  const booked = c.routine.find(r=>r.source==="erp" && c.common_at_lock.includes(r.id));
+  const brief = el("brief");
+  brief.replaceChildren();
+  function note(tag,text) {
+    const line = document.createElement(tag);
+    line.textContent = text;
+    brief.append(line);
+  }
+  if (booked) note("p",clock(booked)+" · "+booked.text);
+  note("p",clock(lead)+" · Torin, regional rep — “"+lead.text+"”");
+  if (offered) note("blockquote",clock(offered)+" · Torin follows up unprompted. "+offered.text);
+  if (c.sent) {
+    note("strong","10:15 · "+c.question);
+    for (const r of c.replies) note("blockquote",clock(r)+" · "+r.text);
+    if (!c.replies.length) note("blockquote","No reply by close.");
+  }
+  el("why").textContent = (c.sent ?
+    "Expected value before the fee was "+c.estimate.question.toFixed(2)+". " :
+    "No call. "+(booked?"The order was already in the system. ":offered?"Torin already shared the answer. ":"The hint missed the cutoff. "))+
+    "At close the planner puts the chance of the extra order at "+Math.round(c.with_inquiry.probability*100)+"%.";
+  el("action").textContent = c.with_inquiry.commit?"16:00 · Commit 30 more cases.":"16:00 · Keep the original 110.";
+  el("net").textContent = signed(c.net);
+  el("net").className = color(c.net);
+  el("math").textContent = signed(c.gross)+" from the decision, less "+c.fee.toFixed(2)+" to ask.";
+  el("bars").innerHTML = stock("Without call",c.without)+stock("With option",c.with_inquiry);
+  el("loss").textContent = c.sent ?
+    "Loss versus a timely, correct reply · "+c.loss_vs_timely_correct.toFixed(2) : "Both planners took the same action.";
+  document.querySelectorAll("#rows tr").forEach(row=>row.setAttribute("aria-current",row.id===key));
+}
+for (const c of data.cases) {
+  const row=el("rows").insertRow();
+  row.id=c.case;
+  for (const value of [c.case,c.demand,c.without.available,c.with_inquiry.available,c.estimate.question.toFixed(2),signed(c.net)])
+    row.insertCell().textContent=value;
+  row.lastChild.className=color(c.net);
+}
+for (const c of data.contrasts) {
+  const row=el("map").insertRow();
+  for (const value of [c.contrast,c.if_awarded,c.otherwise,c.best_now,c.perfect,c.question,c.ask?"Yes":"No"])
+    row.insertCell().textContent=value;
+}
+show("timely");
+</script>
+</html>

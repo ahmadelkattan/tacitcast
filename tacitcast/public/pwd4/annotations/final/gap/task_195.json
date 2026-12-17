@@ -1,0 +1,30 @@
+{
+ "task": "task_195",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_7181", "quote": "registered a volumetric flow of energy 500% higher than the standard seasonal baseline (representing a 5x increase in typical load)"},
+    {"doc": "doc_7180", "quote": "forced the total energy throughput to scale up to five times the usual volume"},
+    {"doc": "doc_7179", "quote": "the cumulative demand for refrigeration and air conditioning reached peak thresholds far exceeding standard operational baselines"}
+   ],
+   "start": [
+    {"doc": "doc_7177", "quote": "On October 9, 2012, meteorological sensors recorded a sharp thermal deviation starting at 6:00 PM", "form": "calendar"},
+    {"doc": "doc_7181", "quote": "During the peak interval from 18:00 to 21:00", "form": "partial"},
+    {"doc": "doc_7177", "quote": "Date: October 9, 2012", "form": "partial"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_7177", "quote": "persisted for a duration of approximately 3 hours", "form": "length"},
+    {"doc": "doc_7181", "quote": "approximately 3-hour peak demand period", "form": "length"},
+    {"doc": "doc_7182", "quote": "the thermal event receded at 21:00:00", "form": "end"}
+   ],
+   "size": [
+    {"doc": "doc_7181", "quote": "representing a 5x increase in typical load", "form": "literal"},
+    {"doc": "doc_7180", "quote": "scale up to five times the usual volume", "form": "reworded"},
+    {"doc": "doc_7180", "quote": "Energy flow reached 500% of the standard seasonal baseline", "form": "reworded"}
+   ],
+   "start_needs": "none",
+   "notes": "doc_7177 gives the October 9, 2012 date and the 6:00 PM onset in one sentence, and the 3-hour duration and 21:00 end are stated in doc_7177, doc_7181 and doc_7182. Several documents express the 5x level as 500% of baseline, which matches the reference. doc_7180 says the 500% applies during the peak hour rather than the full window, and doc_7178 and doc_7182 redact or omit the date, so the date rests on doc_7177 alone. The packet's start is not stated in 24-hour machine format in any document."
+  }
+ ]
+}

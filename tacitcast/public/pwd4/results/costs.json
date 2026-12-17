@@ -1,0 +1,50 @@
+{
+ "total": {
+  "calls": 33861,
+  "cost": 8.28115177,
+  "prompt_tokens": 52182910,
+  "completion_tokens": 4627876
+ },
+ "card": {
+  "calls": 897,
+  "cost": 0.0732043041,
+  "prompt_tokens": 1046093,
+  "completion_tokens": 153911
+ },
+ "deepseek/deepseek-v4-flash": {
+  "calls": 23757,
+  "cost": 2.1499038383,
+  "prompt_tokens": 35197914,
+  "completion_tokens": 3274064
+ },
+ "chain": {
+  "calls": 880,
+  "cost": 0.7048237327,
+  "prompt_tokens": 1398796,
+  "completion_tokens": 36429
+ },
+ "deepseek/deepseek-v4-pro-0813": {
+  "calls": 3716,
+  "cost": 4.4813239363,
+  "prompt_tokens": 7962768,
+  "completion_tokens": 436549
+ },
+ "fill": {
+  "calls": 31038,
+  "cost": 5.4111552139,
+  "prompt_tokens": 45007469,
+  "completion_tokens": 4366878
+ },
+ "qwen/qwen3.8-flash": {
+  "calls": 6388,
+  "cost": 1.6499239954,
+  "prompt_tokens": 9022228,
+  "completion_tokens": 917263
+ },
+ "reply": {
+  "calls": 1046,
+  "cost": 2.0919685194,
+  "prompt_tokens": 4730552,
+  "completion_tokens": 70658
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "folder": "eager-cheap",
+ "world": "own",
+ "tasks": 45,
+ "texts": {
+  "true": 487,
+  "look_alike": 1125
+ },
+ "texts_with_a_note": {
+  "true": 378,
+  "look_alike": 605
+ },
+ "notes": {
+  "true": 430,
+  "look_alike": 724
+ },
+ "share_of_texts_with_a_note": {
+  "true": 0.7761806981519507,
+  "look_alike": 0.5377777777777778
+ },
+ "fields": {
+  "subject_words": {
+   "filled": 1154,
+   "copied": 1100,
+   "copied_loose": 1111,
+   "share_copied": 0.9532062391681109,
+   "share_copied_loose": 0.962738301559792
+  },
+  "claim_words": {
+   "filled": 1154,
+   "copied": 1113,
+   "copied_loose": 1129,
+   "share_copied": 0.9644714038128249,
+   "share_copied_loose": 0.9783362218370883
+  },
+  "topic_words": {
+   "filled": 1154,
+   "copied": 559,
+   "copied_loose": 677,
+   "share_copied": 0.48440207972270366,
+   "share_copied_loose": 0.5866551126516465
+  },
+  "start_words": {
+   "filled": 790,
+   "copied": 719,
+   "copied_loose": 721,
+   "share_copied": 0.910126582278481,
+   "share_copied_loose": 0.9126582278481012
+  },
+  "end_words": {
+   "filled": 433,
+   "copied": 398,
+   "copied_loose": 399,
+   "share_copied": 0.9191685912240185,
+   "share_copied_loose": 0.9214780600461894
+  },
+  "length_words": {
+   "filled": 336,
+   "copied": 335,
+   "copied_loose": 335,
+   "share_copied": 0.9970238095238095,
+   "share_copied_loose": 0.9970238095238095
+  },
+  "size_words": {
+   "filled": 201,
+   "copied": 199,
+   "copied_loose": 199,
+   "share_copied": 0.9900497512437811,
+   "share_copied_loose": 0.9900497512437811
+  },
+  "text_date_words": {
+   "filled": 563,
+   "copied": 557,
+   "copied_loose": 561,
+   "share_copied": 0.9893428063943162,
+   "share_copied_loose": 0.9964476021314387
+  }
+ },
+ "what": {
+  "stops": 204,
+  "higher": 320,
+  "lower": 223,
+  "readings_wrong": 189,
+  "readings_drift_up": 32,
+  "level": 38,
+  "event": 120,
+  "limit": 17,
+  "readings_drift_down": 11
+ },
+ "status": {
+  "scheduled": 220,
+  "happened": 830,
+  "possible": 94,
+  "cancelled": 10
+ },
+ "subject_named": {
+  "true": 414,
+  "look_alike": 559
+ },
+ "subject_not_in_text": {
+  "true": 5,
+  "look_alike": 17
+ }
+}

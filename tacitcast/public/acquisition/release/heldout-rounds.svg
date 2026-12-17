@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="736" viewBox="0 0 1180 736" role="img">
+<title>Does another round help?   /   Held-out · 99 tasks</title><desc>Up means lower error. Each panel has the same scale. Numbers under the plot are mean scaled CRPS.</desc>
+<rect width="1180" height="736" fill="#f7faf9"/>
+<g font-family="Helvetica,Arial,sans-serif">
+<text x="28.00" y="38.00" font-size="26" fill="#142e37" font-weight="650" text-anchor="start">Does another round help?   /   Held-out · 99 tasks</text>
+<text x="28.00" y="66.00" font-size="17" fill="#516970" font-weight="400" text-anchor="start">Up means lower error. Each panel has the same scale. Numbers under the plot are mean scaled CRPS.</text>
+<line x1="30.00" x2="54.00" y1="99.00" y2="99.00" stroke="#607982" stroke-width="2"/>
+<text x="62.00" y="104.00" font-size="16" fill="#607982" font-weight="500" text-anchor="start">TimesFM   0.29489</text>
+<line x1="345.00" x2="369.00" y1="99.00" y2="99.00" stroke="#006858" stroke-width="2"/>
+<text x="377.00" y="104.00" font-size="16" fill="#006858" font-weight="500" text-anchor="start">Stack with supplied evidence   0.21394</text>
+<line x1="770.00" x2="794.00" y1="99.00" y2="99.00" stroke="#775696" stroke-width="2"/>
+<text x="802.00" y="104.00" font-size="16" fill="#775696" font-weight="500" text-anchor="start">New reader with supplied evidence   0.20152</text>
+<text x="28.00" y="145.00" font-size="20" fill="#142e37" font-weight="600" text-anchor="start">Pooled listener</text>
+<line x1="30.00" x2="376.00" y1="172.00" y2="172.00" stroke="#775696" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="30.00" x2="376.00" y1="186.92" y2="186.92" stroke="#006858" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="30.00" x2="376.00" y1="284.18" y2="284.18" stroke="#607982" stroke-dasharray="5 4" stroke-width="1.5"/>
+<polyline points="68.00,284.18 158.00,270.28 248.00,282.26 338.00,268.83" stroke="#142e37" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="68" cy="284.18" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2948945</title></circle>
+<circle cx="158" cy="270.28" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2833203</title></circle>
+<circle cx="248" cy="282.26" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2932974</title></circle>
+<circle cx="338" cy="268.83" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2821166</title></circle>
+<text x="68.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.29489</text>
+<text x="68.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R0</text>
+<text x="158.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.28332</text>
+<text x="158.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R1</text>
+<text x="248.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.29330</text>
+<text x="248.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R2</text>
+<text x="338.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.28212</text>
+<text x="338.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R3</text>
+<text x="412.00" y="145.00" font-size="20" fill="#142e37" font-weight="600" text-anchor="start">Open search</text>
+<line x1="414.00" x2="760.00" y1="172.00" y2="172.00" stroke="#775696" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="414.00" x2="760.00" y1="186.92" y2="186.92" stroke="#006858" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="414.00" x2="760.00" y1="284.18" y2="284.18" stroke="#607982" stroke-dasharray="5 4" stroke-width="1.5"/>
+<polyline points="452.00,284.18 542.00,261.33 632.00,290.89 722.00,327.00" stroke="#ad481a" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="452" cy="284.18" r="5" fill="#ad481a" stroke="white" stroke-width="1.5"><title>0.2948945</title></circle>
+<circle cx="542" cy="261.33" r="5" fill="#ad481a" stroke="white" stroke-width="1.5"><title>0.2758749</title></circle>
+<circle cx="632" cy="290.89" r="5" fill="#ad481a" stroke="white" stroke-width="1.5"><title>0.3004822</title></circle>
+<circle cx="722" cy="327.00" r="5" fill="#ad481a" stroke="white" stroke-width="1.5"><title>0.3305336</title></circle>
+<text x="452.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.29489</text>
+<text x="452.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R0</text>
+<text x="542.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.27587</text>
+<text x="542.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R1</text>
+<text x="632.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.30048</text>
+<text x="632.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R2</text>
+<text x="722.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.33053</text>
+<text x="722.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R3</text>
+<text x="796.00" y="145.00" font-size="20" fill="#142e37" font-weight="600" text-anchor="start">Local documents</text>
+<line x1="798.00" x2="1144.00" y1="172.00" y2="172.00" stroke="#775696" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="798.00" x2="1144.00" y1="186.92" y2="186.92" stroke="#006858" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="798.00" x2="1144.00" y1="284.18" y2="284.18" stroke="#607982" stroke-dasharray="5 4" stroke-width="1.5"/>
+<polyline points="836.00,284.18 926.00,275.43 1016.00,276.48 1106.00,278.87" stroke="#142e37" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="836" cy="284.18" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2948945</title></circle>
+<circle cx="926" cy="275.43" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2876069</title></circle>
+<circle cx="1016" cy="276.48" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2884819</title></circle>
+<circle cx="1106" cy="278.87" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2904760</title></circle>
+<text x="836.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.29489</text>
+<text x="836.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R0</text>
+<text x="926.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.28761</text>
+<text x="926.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R1</text>
+<text x="1016.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.28848</text>
+<text x="1016.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R2</text>
+<text x="1106.00" y="356.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.29048</text>
+<text x="1106.00" y="377.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R3</text>
+<text x="28.00" y="430.00" font-size="20" fill="#142e37" font-weight="600" text-anchor="start">Local chat</text>
+<line x1="30.00" x2="376.00" y1="457.00" y2="457.00" stroke="#775696" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="30.00" x2="376.00" y1="471.92" y2="471.92" stroke="#006858" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="30.00" x2="376.00" y1="569.18" y2="569.18" stroke="#607982" stroke-dasharray="5 4" stroke-width="1.5"/>
+<polyline points="68.00,569.18 158.00,566.31 248.00,564.34 338.00,566.15" stroke="#142e37" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="68" cy="569.18" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2948945</title></circle>
+<circle cx="158" cy="566.31" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2925026</title></circle>
+<circle cx="248" cy="564.34" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2908635</title></circle>
+<circle cx="338" cy="566.15" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2923689</title></circle>
+<text x="68.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.29489</text>
+<text x="68.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R0</text>
+<text x="158.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.29250</text>
+<text x="158.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R1</text>
+<text x="248.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.29086</text>
+<text x="248.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R2</text>
+<text x="338.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.29237</text>
+<text x="338.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R3</text>
+<text x="412.00" y="430.00" font-size="20" fill="#142e37" font-weight="600" text-anchor="start">Local + bandit</text>
+<text x="764.00" y="430.00" font-size="15" fill="#516970" font-weight="500" text-anchor="end">1.62 taps/task</text>
+<line x1="414.00" x2="760.00" y1="457.00" y2="457.00" stroke="#775696" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="414.00" x2="760.00" y1="471.92" y2="471.92" stroke="#006858" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="414.00" x2="760.00" y1="569.18" y2="569.18" stroke="#607982" stroke-dasharray="5 4" stroke-width="1.5"/>
+<polyline points="452.00,569.18 542.00,560.43 632.00,556.90 722.00,556.90" stroke="#142e37" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="452" cy="569.18" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2948945</title></circle>
+<circle cx="542" cy="560.43" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2876069</title></circle>
+<circle cx="632" cy="556.90" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2846741</title></circle>
+<circle cx="722" cy="556.90" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2846741</title></circle>
+<text x="452.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.29489</text>
+<text x="452.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R0</text>
+<text x="542.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.28761</text>
+<text x="542.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R1</text>
+<text x="632.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.28467</text>
+<text x="632.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R2</text>
+<text x="722.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.28467</text>
+<text x="722.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R3</text>
+<text x="796.00" y="430.00" font-size="20" fill="#142e37" font-weight="600" text-anchor="start">Local + fixed rule</text>
+<text x="1148.00" y="430.00" font-size="15" fill="#516970" font-weight="500" text-anchor="end">1.97 taps/task</text>
+<line x1="798.00" x2="1144.00" y1="457.00" y2="457.00" stroke="#775696" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="798.00" x2="1144.00" y1="471.92" y2="471.92" stroke="#006858" stroke-dasharray="5 4" stroke-width="1.5"/>
+<line x1="798.00" x2="1144.00" y1="569.18" y2="569.18" stroke="#607982" stroke-dasharray="5 4" stroke-width="1.5"/>
+<polyline points="836.00,569.18 926.00,560.43 1016.00,556.90 1106.00,556.90" stroke="#142e37" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="836" cy="569.18" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2948945</title></circle>
+<circle cx="926" cy="560.43" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2876069</title></circle>
+<circle cx="1016" cy="556.90" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2846741</title></circle>
+<circle cx="1106" cy="556.90" r="5" fill="#142e37" stroke="white" stroke-width="1.5"><title>0.2846741</title></circle>
+<text x="836.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.29489</text>
+<text x="836.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R0</text>
+<text x="926.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.28761</text>
+<text x="926.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R1</text>
+<text x="1016.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.28467</text>
+<text x="1016.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R2</text>
+<text x="1106.00" y="641.00" font-size="16" fill="#142e37" font-weight="550" text-anchor="middle">0.28467</text>
+<text x="1106.00" y="662.00" font-size="14" fill="#516970" font-weight="450" text-anchor="middle">R3</text>
+<text x="28.00" y="714.00" font-size="16" fill="#516970" font-weight="400" text-anchor="start">R0 uses history alone. A local search precedes the first tap. The two supplied-evidence references can coincide.</text>
+</g></svg>

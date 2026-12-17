@@ -1,0 +1,24 @@
+{
+ "task": "task_210",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_7733", "quote": "The unit experienced systemic technical failures during the specified reporting interval from 2025-08-01 00:00:00 to 2025-08-04 17:00:00."},
+    {"doc": "doc_7731", "quote": "Telemetry produced prior to repair is considered unreliable"},
+    {"doc": "doc_7735", "quote": "Logged telemetry from this specific period was found to be statistically inconsistent and functionally untrustworthy."}
+   ],
+   "start": [
+    {"doc": "doc_7733", "quote": "from 2025-08-01 00:00:00 to 2025-08-04 17:00:00", "form": "iso"},
+    {"doc": "doc_7734", "quote": "Start Window: 2025-08-01 (Early Hours)", "form": "partial"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_7733", "quote": "from 2025-08-01 00:00:00 to 2025-08-04 17:00:00", "form": "end"},
+    {"doc": "doc_7736", "quote": "All readings recorded from 18:00:00 on August 4, 2025, onwards are confirmed as reliable", "form": "relative"}
+   ],
+   "size": [],
+   "start_needs": "none",
+   "notes": "The unreliable window 2025-08-01 00:00:00 to 2025-08-04 17:00:00 is stated in doc_7733 as a single quote. doc_7736 says readings from 18:00:00 on August 4 onward are reliable, which is consistent with the end but is only a relative statement. doc_7733 also gives 90 affected readings, which is not a reference value and is not used."
+  }
+ ]
+}

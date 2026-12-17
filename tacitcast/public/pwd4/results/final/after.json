@@ -1,0 +1,745 @@
+{
+ "note": "Read after the one locked scoring. Not frozen comparisons: they describe the result and test nothing.",
+ "unit": "points: 100 is the supplied stack's whole gain over TimesFM on that set",
+ "predictions": {
+  "written": "in the session log, before the freeze commit; the log is not in this repository",
+  "rows": [
+   {
+    "what": "own texts, no question",
+    "arm": "own-r7:zero",
+    "predicted": 55,
+    "range": [
+     40,
+     70
+    ],
+    "locked": 50.48,
+    "inside": true
+   },
+   {
+    "what": "own texts, after asking",
+    "arm": "own-r7:asked2",
+    "predicted": 85,
+    "range": [
+     65,
+     100
+    ],
+    "locked": 84.83,
+    "inside": true
+   },
+   {
+    "what": "strict stream, no question",
+    "arm": "strict-r7:zero",
+    "predicted": 53,
+    "range": [
+     38,
+     68
+    ],
+    "locked": 41.58,
+    "inside": true
+   },
+   {
+    "what": "strict stream, after asking",
+    "arm": "strict-r7:asked2",
+    "predicted": 78,
+    "range": [
+     60,
+     95
+    ],
+    "locked": 87.12,
+    "inside": true
+   },
+   {
+    "what": "true texts, no question",
+    "arm": "true-r7:zero",
+    "predicted": 65,
+    "range": [
+     50,
+     80
+    ],
+    "locked": 73.36,
+    "inside": true
+   },
+   {
+    "what": "PWD3's listener, refitted",
+    "arm": "pwd3_listener_refit:stopped",
+    "predicted": 22,
+    "range": [
+     10,
+     32
+    ],
+    "locked": 41.39,
+    "inside": false
+   },
+   {
+    "what": "questions a task",
+    "arm": "strict-r7",
+    "predicted": null,
+    "range": [
+     1.0,
+     1.3
+    ],
+    "locked": 1.09,
+    "inside": true
+   }
+  ]
+ },
+ "spread": {
+  "development": {
+   "strict-r7:zero": {
+    "share": 80.42,
+    "without_any_one_task": [
+     76.95,
+     83.05
+    ],
+    "without_any_one_block": [
+     76.26,
+     83.82
+    ],
+    "gains": 85.06,
+    "losses": -4.65,
+    "tasks_changed": 52,
+    "tasks_better": 35,
+    "tasks_worse": 17,
+    "tasks_worse_by_a_point_or_more": 3,
+    "largest_task_as_share_of_net_gain": 0.187,
+    "largest_three_tasks_as_share_of_net_gain": 0.427
+   },
+   "strict-r7:asked2": {
+    "share": 103.81,
+    "without_any_one_task": [
+     99.76,
+     106.04
+    ],
+    "without_any_one_block": [
+     100.8,
+     107.26
+    ],
+    "gains": 106.24,
+    "losses": -2.44,
+    "tasks_changed": 57,
+    "tasks_better": 46,
+    "tasks_worse": 11,
+    "tasks_worse_by_a_point_or_more": 1,
+    "largest_task_as_share_of_net_gain": 0.145,
+    "largest_three_tasks_as_share_of_net_gain": 0.331
+   },
+   "own-r7:zero": {
+    "share": 81.67,
+    "without_any_one_task": [
+     78.43,
+     84.34
+    ],
+    "without_any_one_block": [
+     77.71,
+     85.51
+    ],
+    "gains": 88.79,
+    "losses": -7.12,
+    "tasks_changed": 56,
+    "tasks_better": 36,
+    "tasks_worse": 20,
+    "tasks_worse_by_a_point_or_more": 5,
+    "largest_task_as_share_of_net_gain": 0.184,
+    "largest_three_tasks_as_share_of_net_gain": 0.42
+   },
+   "own-r7:asked2": {
+    "share": 112.25,
+    "without_any_one_task": [
+     108.21,
+     114.41
+    ],
+    "without_any_one_block": [
+     109.6,
+     113.66
+    ],
+    "gains": 114.48,
+    "losses": -2.23,
+    "tasks_changed": 63,
+    "tasks_better": 52,
+    "tasks_worse": 11,
+    "tasks_worse_by_a_point_or_more": 1,
+    "largest_task_as_share_of_net_gain": 0.134,
+    "largest_three_tasks_as_share_of_net_gain": 0.306
+   },
+   "true-r7:zero": {
+    "share": 89.9,
+    "without_any_one_task": [
+     87.8,
+     92.84
+    ],
+    "without_any_one_block": [
+     87.98,
+     92.16
+    ],
+    "gains": 91.51,
+    "losses": -1.61,
+    "tasks_changed": 45,
+    "tasks_better": 38,
+    "tasks_worse": 7,
+    "tasks_worse_by_a_point_or_more": 1,
+    "largest_task_as_share_of_net_gain": 0.167,
+    "largest_three_tasks_as_share_of_net_gain": 0.382
+   },
+   "pooled-r7:zero": {
+    "share": 74.95,
+    "without_any_one_task": [
+     70.52,
+     81.44
+    ],
+    "without_any_one_block": [
+     70.19,
+     80.95
+    ],
+    "gains": 81.43,
+    "losses": -6.48,
+    "tasks_changed": 50,
+    "tasks_better": 35,
+    "tasks_worse": 15,
+    "tasks_worse_by_a_point_or_more": 5,
+    "largest_task_as_share_of_net_gain": 0.201,
+    "largest_three_tasks_as_share_of_net_gain": 0.447
+   },
+   "pooled-r7:asked2": {
+    "share": 103.71,
+    "without_any_one_task": [
+     99.67,
+     107.47
+    ],
+    "without_any_one_block": [
+     100.69,
+     107.47
+    ],
+    "gains": 105.74,
+    "losses": -2.03,
+    "tasks_changed": 53,
+    "tasks_better": 46,
+    "tasks_worse": 7,
+    "tasks_worse_by_a_point_or_more": 1,
+    "largest_task_as_share_of_net_gain": 0.145,
+    "largest_three_tasks_as_share_of_net_gain": 0.331
+   }
+  },
+  "locked": {
+   "strict-r7:zero": {
+    "share": 41.58,
+    "without_any_one_task": [
+     25.92,
+     58.3
+    ],
+    "without_any_one_block": [
+     19.61,
+     58.3
+    ],
+    "gains": 66.61,
+    "losses": -25.03,
+    "tasks_changed": 28,
+    "tasks_better": 15,
+    "tasks_worse": 13,
+    "tasks_worse_by_a_point_or_more": 5,
+    "largest_task_as_share_of_net_gain": 0.508,
+    "largest_three_tasks_as_share_of_net_gain": 0.973
+   },
+   "strict-r7:asked2": {
+    "share": 87.12,
+    "without_any_one_task": [
+     81.15,
+     93.87
+    ],
+    "without_any_one_block": [
+     74.51,
+     91.12
+    ],
+    "gains": 96.48,
+    "losses": -9.36,
+    "tasks_changed": 31,
+    "tasks_better": 20,
+    "tasks_worse": 11,
+    "tasks_worse_by_a_point_or_more": 3,
+    "largest_task_as_share_of_net_gain": 0.243,
+    "largest_three_tasks_as_share_of_net_gain": 0.465
+   },
+   "own-r7:zero": {
+    "share": 50.48,
+    "without_any_one_task": [
+     37.21,
+     67.47
+    ],
+    "without_any_one_block": [
+     31.65,
+     67.47
+    ],
+    "gains": 75.65,
+    "losses": -25.17,
+    "tasks_changed": 32,
+    "tasks_better": 19,
+    "tasks_worse": 13,
+    "tasks_worse_by_a_point_or_more": 5,
+    "largest_task_as_share_of_net_gain": 0.419,
+    "largest_three_tasks_as_share_of_net_gain": 0.802
+   },
+   "own-r7:asked2": {
+    "share": 84.83,
+    "without_any_one_task": [
+     78.86,
+     91.58
+    ],
+    "without_any_one_block": [
+     71.41,
+     93.96
+    ],
+    "gains": 103.0,
+    "losses": -18.17,
+    "tasks_changed": 34,
+    "tasks_better": 22,
+    "tasks_worse": 12,
+    "tasks_worse_by_a_point_or_more": 5,
+    "largest_task_as_share_of_net_gain": 0.249,
+    "largest_three_tasks_as_share_of_net_gain": 0.477
+   },
+   "true-r7:zero": {
+    "share": 73.36,
+    "without_any_one_task": [
+     66.22,
+     83.49
+    ],
+    "without_any_one_block": [
+     62.6,
+     82.18
+    ],
+    "gains": 77.65,
+    "losses": -4.29,
+    "tasks_changed": 28,
+    "tasks_better": 19,
+    "tasks_worse": 9,
+    "tasks_worse_by_a_point_or_more": 2,
+    "largest_task_as_share_of_net_gain": 0.288,
+    "largest_three_tasks_as_share_of_net_gain": 0.484
+   },
+   "pooled-r7:zero": {
+    "share": 63.93,
+    "without_any_one_task": [
+     54.27,
+     68.89
+    ],
+    "without_any_one_block": [
+     49.85,
+     88.61
+    ],
+    "gains": 74.2,
+    "losses": -10.27,
+    "tasks_changed": 29,
+    "tasks_better": 18,
+    "tasks_worse": 11,
+    "tasks_worse_by_a_point_or_more": 4,
+    "largest_task_as_share_of_net_gain": 0.331,
+    "largest_three_tasks_as_share_of_net_gain": 0.633
+   },
+   "pooled-r7:asked2": {
+    "share": 96.19,
+    "without_any_one_task": [
+     90.23,
+     103.65
+    ],
+    "without_any_one_block": [
+     86.78,
+     105.29
+    ],
+    "gains": 102.38,
+    "losses": -6.18,
+    "tasks_changed": 29,
+    "tasks_better": 20,
+    "tasks_worse": 9,
+    "tasks_worse_by_a_point_or_more": 3,
+    "largest_task_as_share_of_net_gain": 0.22,
+    "largest_three_tasks_as_share_of_net_gain": 0.421
+   }
+  }
+ },
+ "rounds_own_texts": {
+  "development": {
+   "round 1 to round 2": {
+    "zero": {
+     "points": 0.0,
+     "tasks": []
+    }
+   },
+   "round 2 to round 3": {
+    "zero": {
+     "points": -0.01,
+     "tasks": [
+      [
+       "task_211",
+       -0.01
+      ],
+      [
+       "task_56",
+       -0.0
+      ],
+      [
+       "task_219",
+       -0.0
+      ]
+     ]
+    },
+    "asked2": {
+     "points": 0.93,
+     "tasks": [
+      [
+       "task_211",
+       -0.01
+      ],
+      [
+       "task_56",
+       -0.0
+      ],
+      [
+       "task_219",
+       -0.0
+      ],
+      [
+       "task_93",
+       0.94
+      ]
+     ]
+    }
+   },
+   "round 3 to round 4": {
+    "zero": {
+     "points": 0.0,
+     "tasks": []
+    },
+    "asked2": {
+     "points": -3.83,
+     "tasks": [
+      [
+       "task_156",
+       -3.85
+      ],
+      [
+       "task_171",
+       -0.36
+      ],
+      [
+       "task_110",
+       0.38
+      ]
+     ]
+    }
+   },
+   "round 4 to round 5": {
+    "zero": {
+     "points": 0.0,
+     "tasks": []
+    },
+    "asked2": {
+     "points": 0.0,
+     "tasks": []
+    }
+   },
+   "round 5 to round 6": {
+    "zero": {
+     "points": 3.35,
+     "tasks": [
+      [
+       "task_45",
+       3.35
+      ]
+     ]
+    },
+    "asked2": {
+     "points": 9.71,
+     "tasks": [
+      [
+       "task_49",
+       -0.53
+      ],
+      [
+       "task_85",
+       -0.16
+      ],
+      [
+       "task_162",
+       -0.11
+      ],
+      [
+       "task_127",
+       0.17
+      ],
+      [
+       "task_117",
+       0.23
+      ],
+      [
+       "task_171",
+       0.36
+      ],
+      [
+       "task_142",
+       1.22
+      ],
+      [
+       "task_134",
+       1.34
+      ],
+      [
+       "task_45",
+       3.35
+      ],
+      [
+       "task_156",
+       3.85
+      ]
+     ]
+    }
+   },
+   "round 6 to round 7": {
+    "zero": {
+     "points": 0.0,
+     "tasks": []
+    },
+    "asked2": {
+     "points": 0.0,
+     "tasks": []
+    }
+   }
+  },
+  "locked": {
+   "round 1 to round 2": {
+    "zero": {
+     "points": 0.0,
+     "tasks": []
+    }
+   },
+   "round 2 to round 3": {
+    "zero": {
+     "points": -0.0,
+     "tasks": [
+      [
+       "task_224",
+       -0.0
+      ]
+     ]
+    },
+    "asked2": {
+     "points": -0.0,
+     "tasks": [
+      [
+       "task_224",
+       -0.0
+      ]
+     ]
+    }
+   },
+   "round 3 to round 4": {
+    "zero": {
+     "points": 0.0,
+     "tasks": []
+    },
+    "asked2": {
+     "points": -6.75,
+     "tasks": [
+      [
+       "task_65",
+       -6.75
+      ]
+     ]
+    }
+   },
+   "round 4 to round 5": {
+    "zero": {
+     "points": 0.0,
+     "tasks": []
+    },
+    "asked2": {
+     "points": 0.0,
+     "tasks": []
+    }
+   },
+   "round 5 to round 6": {
+    "zero": {
+     "points": 0.0,
+     "tasks": []
+    },
+    "asked2": {
+     "points": -6.35,
+     "tasks": [
+      [
+       "task_138",
+       -7.19
+      ],
+      [
+       "task_59",
+       -0.58
+      ],
+      [
+       "task_168",
+       1.42
+      ]
+     ]
+    }
+   },
+   "round 6 to round 7": {
+    "zero": {
+     "points": 0.0,
+     "tasks": []
+    },
+    "asked2": {
+     "points": 0.0,
+     "tasks": []
+    }
+   }
+  }
+ },
+ "parts_primary_world_no_question": {
+  "development": {
+   "worth_of_each_part": {
+    "the vote among texts": 44.08,
+    "a second text before a single text's claim is applied": 17.98,
+    "the check that a text is about this series": 37.98,
+    "the check of a past claim against the readings": 19.12,
+    "the rule for events that happen once": 3.35,
+    "the readings as tie-breaker between past claims": 3.35,
+    "the assistant's own resolved date as a hint": 12.77
+   },
+   "gain_from_each_variant": {
+    "two texts needed before readings are called faulty": 2.27,
+    "a seasonal fill for mended readings": 0.21,
+    "a wider band for what counts as unusual": -1.22
+   }
+  },
+  "locked": {
+   "worth_of_each_part": {
+    "the vote among texts": 46.61,
+    "a second text before a single text's claim is applied": -0.33,
+    "the check that a text is about this series": 3.87,
+    "the check of a past claim against the readings": -1.09,
+    "the rule for events that happen once": -0.0,
+    "the readings as tie-breaker between past claims": 0.0,
+    "the assistant's own resolved date as a hint": 0.0
+   },
+   "gain_from_each_variant": {
+    "two texts needed before readings are called faulty": 1.92,
+    "a seasonal fill for mended readings": -0.23,
+    "a wider band for what counts as unusual": 4.07
+   }
+  }
+ },
+ "people_primary_world": {
+  "development": {
+   "careful": {
+    "no_question": 80.42,
+    "after_asking": 103.81
+   },
+   "silent on 30% of questions": {
+    "no_question": 80.42,
+    "after_asking": 97.45
+   },
+   "careless (the cheap model)": {
+    "no_question": 80.42,
+    "after_asking": 63.27
+   },
+   "confused (20% from look-alike papers)": {
+    "no_question": 80.42,
+    "after_asking": 27.79
+   }
+  },
+  "locked": {
+   "careful": {
+    "no_question": 41.58,
+    "after_asking": 87.12
+   },
+   "silent on 30% of questions": {
+    "no_question": 41.58,
+    "after_asking": 88.6
+   },
+   "careless (the cheap model)": {
+    "no_question": 41.58,
+    "after_asking": 85.03
+   },
+   "confused (20% from look-alike papers)": {
+    "no_question": 41.58,
+    "after_asking": 87.06
+   }
+  }
+ },
+ "assistants_primary_world_locked": {
+  "plain": {
+   "no_question": 41.58,
+   "after_asking": 87.12
+  },
+  "terse": {
+   "no_question": 23.92,
+   "after_asking": 71.35
+  },
+  "eager": {
+   "no_question": 40.7,
+   "after_asking": 92.64
+  },
+  "other model family": {
+   "no_question": 32.31,
+   "after_asking": 53.56
+  }
+ },
+ "largest_single_task_effects_locked": {
+  "worse_than_timesfm_with_no_question": [
+   {
+    "task": "task_57",
+    "points": -15.0,
+    "reading": "Two of the person's own texts describe a steady slowing that ends at rest. It was filed as a stop from the first forecast reading. A third text, which says the speed stays well above zero for the next 100 seconds, named no kind and no start, and the record took its length to complete the stop. A drop to zero was applied to every reading. The person denied it when asked."
+   },
+   {
+    "task": "task_108",
+    "points": -3.01,
+    "reading": "The texts say flow falls to forty percent, and one calls the road sealed off. The vote went to a stop. The person corrected it to forty percent, which is the reference change and is itself worse than TimesFM on this task."
+   },
+   {
+    "task": "task_46",
+    "points": -2.34,
+    "reading": "The person's own texts state a stretch of inflated readings, and the record mended 33 of 156 daily readings. The mended history forecasts worse than the raw one. The supplied reader changed nothing on this task."
+   },
+   {
+    "task": "task_131",
+    "points": -1.87,
+    "reading": "One text's claim that three days of readings were faulty was applied on that text's word alone. The person denied it when asked."
+   },
+   {
+    "task": "task_51",
+    "points": -1.44,
+    "reading": "Two stated stretches of faulty readings were mended, as the supplied stack does. For both, the mended history forecasts worse than the raw one."
+   }
+  ],
+  "worse_than_timesfm_after_asking": [
+   {
+    "task": "task_55",
+    "points": -4.12,
+    "reading": "Two texts gave different stretches of faulty readings and the person chose one: 120 of 264 hourly readings. The mended history forecasts worse than the raw one. The supplied stack is also worse than TimesFM on this task."
+   },
+   {
+    "task": "task_46",
+    "points": -2.38,
+    "reading": "The person's own texts state a stretch of inflated readings, and the record mended 33 of 156 daily readings. The mended history forecasts worse than the raw one. The supplied reader changed nothing on this task."
+   },
+   {
+    "task": "task_51",
+    "points": -1.44,
+    "reading": "Two stated stretches of faulty readings were mended, as the supplied stack does. For both, the mended history forecasts worse than the raw one."
+   }
+  ],
+  "asking_made_worse": [
+   {
+    "task": "task_138",
+    "points": -7.19,
+    "reading": "The record had applied five times the usual level for three hours. Asked to check, the person answered no and then restated the same claim in other words. The relayed answer changed the kind, and the record reopened the event as lacking a size."
+   },
+   {
+    "task": "task_55",
+    "points": -4.12,
+    "reading": "Two texts gave different stretches of faulty readings and the person chose one: 120 of 264 hourly readings. The mended history forecasts worse than the raw one. The supplied stack is also worse than TimesFM on this task."
+   }
+  ],
+  "asking_made_better": {
+   "tasks": 11,
+   "points": 56.65
+  }
+ }
+}

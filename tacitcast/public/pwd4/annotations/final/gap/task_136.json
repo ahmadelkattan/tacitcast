@@ -1,0 +1,32 @@
+{
+  "task": "task_136",
+  "changes": [
+    {
+      "k": 0,
+      "event": [
+        {"doc": "doc_5077", "quote": "electricity consumption reached approximately 3x the standard historical baseline"},
+        {"doc": "doc_5081", "quote": "load levels reaching approximately 3x (300%) of the standard baseline"},
+        {"doc": "doc_5085", "quote": "the grid reached triple its standard operating volume"}
+      ],
+      "start": [
+        {"doc": "doc_5082", "quote": "specifically within Port Solas between 16:00 and 18:00 on 2012-05-13", "form": "calendar"},
+        {"doc": "doc_5078", "quote": "on May 13, 2012, between 16:00 and 18:00", "form": "calendar"},
+        {"doc": "doc_5075", "quote": "demand fluctuations between 16:00 and 18:00 on May 13", "form": "calendar"},
+        {"doc": "doc_5080", "quote": "the localized spike recorded between 16:00 and 18:00", "form": "partial"}
+      ],
+      "end_or_length": [
+        {"doc": "doc_5077", "quote": "over a 120-minute operational window", "form": "length"},
+        {"doc": "doc_5078", "quote": "recorded energy throughput for a 120-minute duration", "form": "length"},
+        {"doc": "doc_5085", "quote": "During the evaluated two-hour window", "form": "length"},
+        {"doc": "doc_5087", "quote": "Restricted to a two-hour analysis period", "form": "length"}
+      ],
+      "size": [
+        {"doc": "doc_5076", "quote": "Port Solas experienced a sustained 3x increase in consumption levels", "form": "literal"},
+        {"doc": "doc_5082", "quote": "surges totaling approximately three times the standard operational load", "form": "reworded"},
+        {"doc": "doc_5089", "quote": "sustaining the expected three-fold increase in consumption", "form": "reworded"}
+      ],
+      "start_needs": "none",
+      "notes": "The 16:00 to 18:00 window on 2012-05-13 and the 120-minute length are stated, and the 3x level appears as 3x and as triple. Doc_5088 describes a flat trend line, doc_5079 and doc_5086 use 4:00 PM wording, and doc_5075 and doc_5080 tie the rise to other causes, so these conflict with or differ from the reference and were used only where the quote matches."
+    }
+  ]
+}

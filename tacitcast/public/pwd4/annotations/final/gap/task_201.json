@@ -1,0 +1,23 @@
+{
+ "task": "task_201",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_7385", "quote": "CPU usage was significantly higher than normal operating parameters"},
+    {"doc": "doc_7386", "quote": "This documentation serves as the confirmed report of abnormal metrics as identified by the IT Infrastructure Monitoring Department."}
+   ],
+   "start": [
+    {"doc": "doc_7385", "quote": "Performance tracking and active metric collection for Incident E3 began at 2025-10-07 07:45:00", "form": "iso"},
+    {"doc": "doc_7381", "quote": "A scheduled logging process was officially initiated on October 7, 2025, at 07:45:00", "form": "calendar"},
+    {"doc": "doc_7382", "quote": "On October 7, 2025, at 07:45:00, the system initiated a scheduled logging process", "form": "calendar"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_7385", "quote": "officially concluded at 2025-10-07 08:15:00", "form": "end"}
+   ],
+   "size": [],
+   "start_needs": "none",
+   "notes": "The window 2025-10-07 07:45:00 to 08:15:00 is stated in doc_7385, with the start also given in doc_7381 and doc_7382. The documents describe elevated CPU usage and abnormal metrics but never say the readings are to be ignored. doc_7387 gives a patch time of 08:20:00, which is outside the window and is not used."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"task": "task_127", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_4696", "quote": "a high-pressure system became stationary over the Oakhaven Basin"}, {"doc": "doc_4697", "quote": "A trapped air mass underwent rapid solar heating"}],
+   "start": [{"doc": "doc_4696", "quote": "At 12:00 PM on May 28, 2013", "form": "calendar"}, {"doc": "doc_4698", "quote": "during the period of 2013-05-28 12:00:00 to 14:00:00", "form": "iso"}],
+   "end_or_length": [{"doc": "doc_4699", "quote": "occurring on 2013-05-28 between 12:00:00 and 14:00:00", "form": "end"}, {"doc": "doc_4697", "quote": "persisted for exactly 120 minutes", "form": "length"}, {"doc": "doc_4696", "quote": "persisted for a 120-minute duration", "form": "length"}],
+   "size": [{"doc": "doc_4701", "quote": "transitioned from typical baseline levels to 4x the usual consumption", "form": "literal"}, {"doc": "doc_4701", "quote": "led to a quadruple scaling of energy consumption", "form": "reworded"}],
+   "start_needs": "none",
+   "notes": "Start is in doc_4696 (12 PM) and doc_4698 (iso); the 120-minute length is in docs 4696 and 4697; the end 14:00:00 is in doc_4699; size is 4x and quadruple in doc_4701 only."}
+]}

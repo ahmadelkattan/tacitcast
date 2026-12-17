@@ -1,0 +1,267 @@
+{
+ "seed": 20261213,
+ "out_hours": 12,
+ "groups": {
+  "one stockout day in 90": {
+   "pairs": 250,
+   "events": {
+    "rule": {
+     "not unusual in the history": 141,
+     "applied": 109
+    },
+    "rule, judged against unclaimed readings only": {
+     "not unusual in the history": 141,
+     "applied": 109
+    },
+    "every stated day left out": {
+     "applied": 250
+    }
+   },
+   "days in stock": {
+    "pair_days": 873,
+    "raw": {
+     "wape": 0.29102596056816915,
+     "scaled_crps": 0.2096349127386754,
+     "bias": -0.08831444170507273
+    },
+    "rule": {
+     "wape": 0.29099803477463704,
+     "scaled_crps": 0.20947502854764277,
+     "bias": -0.08599144703847127,
+     "pairs_changed": 109,
+     "wape_change": -9.595636580861377e-05,
+     "wape_change_interval": [
+      -0.011877355264023389,
+      0.013206124937339355
+     ],
+     "scaled_crps_change": -0.0007626792166625096,
+     "scaled_crps_change_interval": [
+      -0.010480700626886386,
+      0.009771499309389657
+     ]
+    },
+    "rule, judged against unclaimed readings only": {
+     "wape": 0.29099803477463704,
+     "scaled_crps": 0.20947502854764277,
+     "bias": -0.08599144703847127,
+     "pairs_changed": 109,
+     "wape_change": -9.595636580861377e-05,
+     "wape_change_interval": [
+      -0.011877355264023389,
+      0.013206124937339355
+     ],
+     "scaled_crps_change": -0.0007626792166625096,
+     "scaled_crps_change_interval": [
+      -0.010480700626886386,
+      0.009771499309389657
+     ]
+    },
+    "every stated day left out": {
+     "wape": 0.2904364861514453,
+     "scaled_crps": 0.2093133768223042,
+     "bias": -0.0842112175986134,
+     "pairs_changed": 243,
+     "wape_change": -0.0020255045823848183,
+     "wape_change_interval": [
+      -0.014611108587186445,
+      0.011566285512013701
+     ],
+     "scaled_crps_change": -0.0015337899215865924,
+     "scaled_crps_change_interval": [
+      -0.01193421470124103,
+      0.009683740264171684
+     ]
+    }
+   },
+   "all days": {
+    "pair_days": 1750,
+    "raw": {
+     "wape": 0.2940925555880493,
+     "scaled_crps": 0.2117574713451515,
+     "bias": -0.09398879700254381
+    },
+    "rule": {
+     "wape": 0.293730431820183,
+     "scaled_crps": 0.21159073312628257,
+     "bias": -0.09088637579779268,
+     "pairs_changed": 109,
+     "wape_change": -0.0012313258563860785,
+     "wape_change_interval": [
+      -0.00923734181153755,
+      0.008468481635703679
+     ],
+     "scaled_crps_change": -0.000787401822517908,
+     "scaled_crps_change_interval": [
+      -0.007920657034826483,
+      0.007789990221977405
+     ]
+    },
+    "rule, judged against unclaimed readings only": {
+     "wape": 0.293730431820183,
+     "scaled_crps": 0.21159073312628257,
+     "bias": -0.09088637579779268,
+     "pairs_changed": 109,
+     "wape_change": -0.0012313258563860785,
+     "wape_change_interval": [
+      -0.00923734181153755,
+      0.008468481635703679
+     ],
+     "scaled_crps_change": -0.000787401822517908,
+     "scaled_crps_change_interval": [
+      -0.007920657034826483,
+      0.007789990221977405
+     ]
+    },
+    "every stated day left out": {
+     "wape": 0.2933025852756526,
+     "scaled_crps": 0.21149274220463743,
+     "bias": -0.08894716644294656,
+     "pairs_changed": 243,
+     "wape_change": -0.0026861282184347246,
+     "wape_change_interval": [
+      -0.012056538902267294,
+      0.008033808699072869
+     ],
+     "scaled_crps_change": -0.0012501525392821788,
+     "scaled_crps_change_interval": [
+      -0.009397474361928143,
+      0.007954220484402695
+     ]
+    }
+   }
+  },
+  "ten or more stockout days in 90": {
+   "pairs": 250,
+   "events": {
+    "rule": {
+     "applied": 668,
+     "not unusual in the history": 1812,
+     "cannot be checked against the history": 59
+    },
+    "rule, judged against unclaimed readings only": {
+     "applied": 1575,
+     "cannot be checked against the history": 270,
+     "capped": 8,
+     "not unusual in the history": 686
+    },
+    "every stated day left out": {
+     "applied": 2256,
+     "cannot be checked against the history": 270,
+     "capped": 13
+    }
+   },
+   "days in stock": {
+    "pair_days": 930,
+    "raw": {
+     "wape": 0.3954544884317565,
+     "scaled_crps": 0.2868209315508035,
+     "bias": -0.1540088410050445
+    },
+    "rule": {
+     "wape": 0.38751781251570233,
+     "scaled_crps": 0.2793285928439353,
+     "bias": -0.13234727845981797,
+     "pairs_changed": 153,
+     "wape_change": -0.02006975808399214,
+     "wape_change_interval": [
+      -0.04005500127714315,
+      -0.0018860923529140318
+     ],
+     "scaled_crps_change": -0.02612200813363974,
+     "scaled_crps_change_interval": [
+      -0.04418543935896819,
+      -0.010381678435088857
+     ]
+    },
+    "rule, judged against unclaimed readings only": {
+     "wape": 0.3753242414482197,
+     "scaled_crps": 0.2733721754388327,
+     "bias": -0.10289311947488475,
+     "pairs_changed": 224,
+     "wape_change": -0.05090408017207437,
+     "wape_change_interval": [
+      -0.09039453180628076,
+      -0.01080021054989263
+     ],
+     "scaled_crps_change": -0.04688903295605096,
+     "scaled_crps_change_interval": [
+      -0.08304970293128582,
+      -0.008576415885543366
+     ]
+    },
+    "every stated day left out": {
+     "wape": 0.3743534179914169,
+     "scaled_crps": 0.2733110493584909,
+     "bias": -0.09744347980934671,
+     "pairs_changed": 250,
+     "wape_change": -0.05335903639384543,
+     "wape_change_interval": [
+      -0.09341049189295672,
+      -0.012606940031430498
+     ],
+     "scaled_crps_change": -0.04710214878414365,
+     "scaled_crps_change_interval": [
+      -0.0846895269245371,
+      -0.00709319149365102
+     ]
+    }
+   },
+   "all days": {
+    "pair_days": 1750,
+    "raw": {
+     "wape": 0.5122733188602568,
+     "scaled_crps": 0.36851085856084614,
+     "bias": -0.03702199198926734
+    },
+    "rule": {
+     "wape": 0.5106541432442739,
+     "scaled_crps": 0.3720515774356886,
+     "bias": -0.003729236777296206,
+     "pairs_changed": 153,
+     "wape_change": -0.0031607650767083717,
+     "wape_change_interval": [
+      -0.016285430263376293,
+      0.010060331311513047
+     ],
+     "scaled_crps_change": 0.0096081805802688,
+     "scaled_crps_change_interval": [
+      -0.0036395767873119407,
+      0.024274225917905186
+     ]
+    },
+    "rule, judged against unclaimed readings only": {
+     "wape": 0.5075938303617246,
+     "scaled_crps": 0.3767718786161809,
+     "bias": 0.039540382694650725,
+     "pairs_changed": 224,
+     "wape_change": -0.00913474960777505,
+     "wape_change_interval": [
+      -0.035329297083885186,
+      0.015242506605065096
+     ],
+     "scaled_crps_change": 0.02241730430304467,
+     "scaled_crps_change_interval": [
+      -0.004980824790544255,
+      0.0497805990342656
+     ]
+    },
+    "every stated day left out": {
+     "wape": 0.5067556263055907,
+     "scaled_crps": 0.3771461355479565,
+     "bias": 0.045716276697790874,
+     "pairs_changed": 250,
+     "wape_change": -0.010770993435579412,
+     "wape_change_interval": [
+      -0.037978071427906865,
+      0.014657775587371717
+     ],
+     "scaled_crps_change": 0.02343289698662865,
+     "scaled_crps_change_interval": [
+      -0.003902078821827029,
+      0.051305625066842074
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{"task": "task_197", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_7246", "quote": "grid monitoring equipment detected a massive escalation in energy flow within the Lumina Springs network"},
+     {"doc": "doc_7245", "quote": "an acute surge in cooling demand that persisted for a sixty-minute window"}
+   ],
+   "start": [
+     {"doc": "doc_7247", "quote": "beginning 2013-12-19 00:00:00", "form": "iso"},
+     {"doc": "doc_7246", "quote": "beginning at 2013-12-19 00:00:00", "form": "iso"},
+     {"doc": "doc_7245", "quote": "beginning at 2013-12-19 00:00:00", "form": "iso"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_7245", "quote": "This period of peak environmental stress concluded at exactly 01:00:00", "form": "end"},
+     {"doc": "doc_7246", "quote": "The period of peak demand concluded at exactly 01:00:00", "form": "end"},
+     {"doc": "doc_7247", "quote": "This peak was sustained over a 60-minute window", "form": "length"}
+   ],
+   "size": [
+     {"doc": "doc_7247", "quote": "reached approximately 3 times the typical usage for this time of year", "form": "literal"},
+     {"doc": "doc_7247", "quote": "the aggregate load spiked to triple the usual volume for the calendar period", "form": "reworded"}
+   ],
+   "start_needs": "none",
+   "notes": "Start and end are stated in docs 7245 to 7247; the factor of 3 appears only in doc_7247, which alone covers size."
+  }
+]}

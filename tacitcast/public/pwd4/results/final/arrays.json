@@ -1,0 +1,158 @@
+{
+ "what": "sha256 over the lines '<file> <sha256 of its bytes>' of each folder's arrays, in name order",
+ "arrays": 2420,
+ "folders": {
+  "old/ceiling": {
+   "arrays": 66,
+   "sha256": "d6658c783d735952c58ff6931c9cd3a7661289e7fe93dba8cc9d8383665226fa"
+  },
+  "old/documents": {
+   "arrays": 66,
+   "sha256": "1c138c86011f1858e4d722dab8d9de1abeca558ba3fe34d009895749f443787d"
+  },
+  "runs/own-r1": {
+   "arrays": 66,
+   "sha256": "d0aece055b978bcea7c98df67f35612b95f755addbf7ce214777cf3575abfe62"
+  },
+  "runs/own-r2": {
+   "arrays": 66,
+   "sha256": "6e8bf47d054d5bf3507eb2d275a90e4334f8dc8db4902d4b42d03642a3fef253"
+  },
+  "runs/own-r3": {
+   "arrays": 66,
+   "sha256": "264675c2697d8c448e03b2a7e9ff23a0c6ccad4186afe12a6b88ffee4482474f"
+  },
+  "runs/own-r4": {
+   "arrays": 66,
+   "sha256": "1a1f78dbd5cbad5c1e11943516379b556019dd6629a04ed74a474c523983dc9a"
+  },
+  "runs/own-r5": {
+   "arrays": 66,
+   "sha256": "1a1f78dbd5cbad5c1e11943516379b556019dd6629a04ed74a474c523983dc9a"
+  },
+  "runs/own-r6": {
+   "arrays": 66,
+   "sha256": "93d830f1e657d8f52ad7bdf6fc18b29e07377d2fc74ca2721ca12d0d6562cbdc"
+  },
+  "runs/own-r7": {
+   "arrays": 66,
+   "sha256": "93d830f1e657d8f52ad7bdf6fc18b29e07377d2fc74ca2721ca12d0d6562cbdc"
+  },
+  "runs/own-r7-half": {
+   "arrays": 66,
+   "sha256": "1cbe6ad345988fcef8678920f072cf675ab091aaa7505205e6a3eb7d3919f529"
+  },
+  "runs/own-r7-when": {
+   "arrays": 66,
+   "sha256": "93d830f1e657d8f52ad7bdf6fc18b29e07377d2fc74ca2721ca12d0d6562cbdc"
+  },
+  "runs/pooled-r7": {
+   "arrays": 66,
+   "sha256": "909cd2693ff8a52b91a5e2503e16913e856b179b1de702a07be1300472c63bea"
+  },
+  "runs/strict-r7": {
+   "arrays": 66,
+   "sha256": "532cd05cf452dcbee5891c40586f8a830318e3947cd73f578889f964140ad4dc"
+  },
+  "runs/strict-r7-careless": {
+   "arrays": 66,
+   "sha256": "57c69f02b517d0d37c599ca832318ee44884f5faf3754cc274cef7cb90fac125"
+  },
+  "runs/strict-r7-confused": {
+   "arrays": 66,
+   "sha256": "a88f1e1ab3a06ef9fe58643330d0720a4019a69773ec1525bd0f9799b6dafd55"
+  },
+  "runs/strict-r7-eager": {
+   "arrays": 66,
+   "sha256": "a3542f05ebacff52ff877ec0cb8a470e3286f2ba5b96095eb10f4d844f7505e0"
+  },
+  "runs/strict-r7-no-arbiter": {
+   "arrays": 66,
+   "sha256": "8930abf9fb152d8b02be2bddbd801383c6c5a7a9c608ce01793bd76b354a5ca5"
+  },
+  "runs/strict-r7-no-hint": {
+   "arrays": 66,
+   "sha256": "8930abf9fb152d8b02be2bddbd801383c6c5a7a9c608ce01793bd76b354a5ca5"
+  },
+  "runs/strict-r7-no-history": {
+   "arrays": 66,
+   "sha256": "83b64ba6d33ed272e06716ab7bb9ce83a08408e4274d40dd7c268caf69b1d61f"
+  },
+  "runs/strict-r7-no-one-off": {
+   "arrays": 66,
+   "sha256": "9b2300f4c56c4bfc3b09d4337671ec17d18ba5ffafb76282d9c70c235a8cadff"
+  },
+  "runs/strict-r7-no-subject": {
+   "arrays": 66,
+   "sha256": "4f5619bf6724aae31f0d13ad7b0dfcccaf6d1a4f5f8ed4ba7b4ebfe511275108"
+  },
+  "runs/strict-r7-no-votes": {
+   "arrays": 66,
+   "sha256": "b15e92d486ab60f621ca8d0c7fd9996765ecb164fcbf68176116196decb21581"
+  },
+  "runs/strict-r7-one-text": {
+   "arrays": 66,
+   "sha256": "9157d3c32c80c60e8eaa97c617bcb0467e38c797b0f455055e234ba9129b476a"
+  },
+  "runs/strict-r7-other": {
+   "arrays": 66,
+   "sha256": "e9941962a87f768bcad9238cb9021818fd2e6836ce1ac83102c5b1840bb79890"
+  },
+  "runs/strict-r7-plain-third": {
+   "arrays": 22,
+   "sha256": "652249ac3549e231906a4739e80b45d9a9771550e3f464d77fd6d12a13253b29"
+  },
+  "runs/strict-r7-rare20": {
+   "arrays": 66,
+   "sha256": "692431e82f8209bfe42bd04cf3cff812f9b846257fe20b33b4361822c69ce0dc"
+  },
+  "runs/strict-r7-season": {
+   "arrays": 66,
+   "sha256": "9e50b4cd9baccd460df447c478e80e4aa1834435f019c3840b8f18188624aaa0"
+  },
+  "runs/strict-r7-silent": {
+   "arrays": 66,
+   "sha256": "703bf8a8b5ea9d7cefe844c680c2e6140f65097ac6dc9418fa6b63c71fdd3b62"
+  },
+  "runs/strict-r7-strong": {
+   "arrays": 22,
+   "sha256": "9c18df94135043fbbb0fc0215d49db0ae9ebda6a15b07d8ebd1fb9c80ac1958a"
+  },
+  "runs/strict-r7-terse": {
+   "arrays": 66,
+   "sha256": "a441c759d9118f54eac9c439f6bda435738af959c87abaa8a83f169b4a55e7e7"
+  },
+  "runs/strict-r7-two-for-faults": {
+   "arrays": 66,
+   "sha256": "1e38b2555cbcf7ad5055403a45244c65b660cdec3df090bc17e1216a876d72c7"
+  },
+  "runs/strict-r8-settled": {
+   "arrays": 66,
+   "sha256": "cccf5a73b8cff84f1c59342b995349f5a9a32ca86a86f184c623c57f9fe88ba6"
+  },
+  "runs/strict-r8-settled-careless": {
+   "arrays": 66,
+   "sha256": "46a8ffa0f875e549fc0917c21be2b85e1dc1d3b42ca6be2f199f9d2c4898442f"
+  },
+  "runs/strict-r8-settled-confused": {
+   "arrays": 66,
+   "sha256": "825bf32bbd52e3dee26c57429e3ef6f7401c922e9dc5ef013adb0ecd5d7eb554"
+  },
+  "runs/strict-r8-weigh": {
+   "arrays": 66,
+   "sha256": "f291c60a19e7814847323d4f5199fc228de81d3bb5ba7ca3e094e0ac955aef4a"
+  },
+  "runs/strict-r8-weigh-careless": {
+   "arrays": 66,
+   "sha256": "e854c1eb56d8b3cf3e89547dd5ce862ae7d626b2397d210b8dc674006569863f"
+  },
+  "runs/strict-r8-weigh-confused": {
+   "arrays": 66,
+   "sha256": "e62984dd0c84d12e65defbd1b2b30b64e862e2a8deefe5957d24abf163ff4099"
+  },
+  "runs/true-r7": {
+   "arrays": 66,
+   "sha256": "a1cd9740108b13dbee2af5feb4d30df91359fbd712a8f944cc158a31034f6d8f"
+  }
+ }
+}

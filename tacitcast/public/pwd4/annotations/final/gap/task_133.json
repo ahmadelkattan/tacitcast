@@ -1,0 +1,31 @@
+{
+  "task": "task_133",
+  "changes": [
+    {
+      "k": 0,
+      "event": [
+        {"doc": "doc_4967", "quote": "has caused a massive escalation in total energy expenditure"},
+        {"doc": "doc_4965", "quote": "the local demand within the city experienced a massive surge due to thermal management needs"},
+        {"doc": "doc_4966", "quote": "Residents of residential complexes and operators of commercial structures have initiated large-scale activation of internal climate systems"}
+      ],
+      "start": [
+        {"doc": "doc_4964", "quote": "Event Start: 2012-10-09 18:00:00", "form": "iso"},
+        {"doc": "doc_4967", "quote": "Observation Start: 2012-10-09 18:00:00", "form": "iso"},
+        {"doc": "doc_4963", "quote": "This thermal deviation began at 18:00:00 on 2012-10-09", "form": "calendar"},
+        {"doc": "doc_4966", "quote": "Data streams recorded starting at 18:00:00", "form": "partial"}
+      ],
+      "end_or_length": [
+        {"doc": "doc_4964", "quote": "persisted with high intensity for a continuous 180-minute window", "form": "length"},
+        {"doc": "doc_4965", "quote": "a continuous 180-minute window of high-intensity extreme outdoor heat", "form": "length"},
+        {"doc": "doc_4967", "quote": "Observation End: 2012-10-09 21:00:00", "form": "end"},
+        {"doc": "doc_4966", "quote": "operational window ending at 21:00:00", "form": "end"}
+      ],
+      "size": [
+        {"doc": "doc_4967", "quote": "reached exactly fivefold the standard operational requirement", "form": "reworded"},
+        {"doc": "doc_4967", "quote": "This quintuple increase represents the peak instantaneous demand", "form": "reworded"}
+      ],
+      "start_needs": "none",
+      "notes": "The 18:00:00 start appears as timestamps in doc_4964 and doc_4967, and the 3-hour window appears as 180 minutes. The fivefold level appears only as fivefold and quintuple in doc_4967; the 85 percent grid dip in neighboring regions is a different measure and was not used."
+    }
+  ]
+}

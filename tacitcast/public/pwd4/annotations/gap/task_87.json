@@ -1,0 +1,9 @@
+{"task": "task_87", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_3224", "quote": "the inclusion of the Terminal-Veridian site has triggered the automated activation of physical lockdown barriers across all associated sub-sectors."}, {"doc": "doc_3225", "quote": "business activity across the entire complex has completely ceased."}],
+   "start": [{"doc": "doc_3232", "quote": "Start Marker: 1997-03-22 00:00:00", "form": "iso"}, {"doc": "doc_3229", "quote": "series of full diurnal cycles beginning at 1997-03-22 00:00:00", "form": "iso"}, {"doc": "doc_3221", "quote": "Commencing at 00:00 hours on March 22, 1997, all non-essential mechanical systems will be powered down", "form": "calendar"}],
+   "end_or_length": [{"doc": "doc_3232", "quote": "Elapsed Quantity: 4 Days (96.00 Hours)", "form": "length"}, {"doc": "doc_3221", "quote": "This four-day duration is mandatory and cannot be truncated by local supervisors.", "form": "length"}, {"doc": "doc_3229", "quote": "terminating the cycle at 1997-03-26 00:00:00", "form": "end"}],
+   "size": [],
+   "start_needs": "none",
+   "notes": "Start 1997-03-22 00:00:00 and a 4-day length appear in several documents; the 1997-03-26 00:00:00 end is consistent with that. Size is empty because value is null."}
+]}

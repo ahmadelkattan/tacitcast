@@ -1,0 +1,21 @@
+{"task": "task_194", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_7151", "quote": "total energy throughput reached a magnitude quadruple the expected baseline"},
+   {"doc": "doc_7150", "quote": "the center identified a significant deviation from typical seasonal requirements"},
+   {"doc": "doc_7149", "quote": "This spike in consumption and the resulting increased infrastructure load necessitated immediate tracking"}
+  ],
+  "start": [
+   {"doc": "doc_7146", "quote": "Atmospheric conditions shifted abruptly on May 28, 2013, at 12:00 PM", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_7146", "quote": "the duration of the extreme weather event lasted approximately 120 minutes", "form": "length"},
+   {"doc": "doc_7147", "quote": "persisted across the metropolitan area for a continuous duration of approximately 120 minutes", "form": "length"}
+  ],
+  "size": [
+   {"doc": "doc_7151", "quote": "total energy throughput reached a magnitude quadruple the expected baseline", "form": "reworded"}
+  ],
+  "start_needs": "none",
+  "notes": "Start and 120-minute length come only from weather documents (doc_7146, doc_7147), not electricity documents; fourfold size is stated only in doc_7151."
+ }
+]}

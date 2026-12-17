@@ -1,0 +1,45 @@
+{
+  "as_of": "2025-11-03T16:00:00+00:00",
+  "entries": [
+    {
+      "issued": "2025-11-03T09:30:00+00:00",
+      "reading": {
+        "amount": "",
+        "kind": "lead",
+        "quote": "breakfast run"
+      },
+      "record": {
+        "id": "S01-J01-20251106/hint",
+        "key": "1ce6f910711fdedda6fc",
+        "reason": "lead",
+        "received": "2025-11-03T10:00:00+00:00",
+        "replaces": null,
+        "status": "lead"
+      },
+      "source": "rep_se",
+      "superseded": false,
+      "text": "S01 may add a breakfast run. I’m checking who gets the juice."
+    },
+    {
+      "issued": "2025-11-03T11:10:00+00:00",
+      "reading": {
+        "amount": "40",
+        "kind": "yes",
+        "quote": "All 40 extra J01 cases are firm and ours alone."
+      },
+      "record": {
+        "id": "S01-J01-20251106/release/ask/1",
+        "key": "b281bf0a61f9c2a6052c",
+        "reason": "evidence",
+        "received": "2025-11-03T11:15:00+00:00",
+        "replaces": null,
+        "status": "yes"
+      },
+      "source": "rep_se",
+      "superseded": false,
+      "text": "Yes, S01 has confirmed the extra J01 for 6 November. All 40 extra J01 cases are firm and ours alone."
+    }
+  ],
+  "event": "S01-J01-20251106",
+  "scope": "Fictional demonstration on 48 chosen pairs of Mondays only"
+}

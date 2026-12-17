@@ -1,0 +1,9 @@
+{"task": "task_102", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_3751", "quote": "the inventory of legal tender at Point-Omega-01 has reached a state of total exhaustion."}, {"doc": "doc_3752", "quote": "the inventory of legal tender at this location has undergone a total exhaustion of its available supply."}],
+   "start": [{"doc": "doc_3753", "quote": "1996-11-24 00:00:00: Initial documentation of total cash depletion.", "form": "iso"}, {"doc": "doc_3752", "quote": "Initial Documentation Timestamp: 1996-11-24 00:00:00", "form": "iso"}],
+   "end_or_length": [{"doc": "doc_3754", "quote": "Treasury records indicate that the absence of funds persisted for a total duration of exactly 10 days.", "form": "length"}, {"doc": "doc_3755", "quote": "has been in a state of zero funds for exactly 10 consecutive days", "form": "length"}],
+   "size": [],
+   "start_needs": "none",
+   "notes": "Start 1996-11-24 00:00:00 and a 10-day duration are each stated in two documents. Size is empty because value is null."}
+]}

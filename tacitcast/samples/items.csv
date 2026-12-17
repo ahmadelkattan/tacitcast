@@ -1,0 +1,11 @@
+sku,warehouse_code,item,storage,units_per_case,stockout_cost,leftover_cost
+J01,CX-37,Orange press,chilled,12,9.4,4.2
+J02,CX-18,Apple press,chilled,12,8.9,3.8
+J03,CX-51,Berry blend,chilled,8,10.5,5.1
+J04,CX-26,Pear and ginger,chilled,8,10.1,4.9
+J05,DS-40,Mango juice,ambient,24,8.5,1.4
+J06,DS-93,Apple juice,ambient,24,8.1,1.35
+S01,DR-54,Oat bites,ambient,16,5.4,0.8
+S02,DR-28,Crisp squares,ambient,20,5.1,0.75
+S03,DR-66,Seed crackers,ambient,20,5.6,0.9
+S04,DR-12,Fruit strips,ambient,16,5.8,0.95

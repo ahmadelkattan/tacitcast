@@ -1,0 +1,37 @@
+{"task": "task_47", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_1734", "quote": "Measurement activities conducted on October 10, beginning at 00:39:00 and concluding at 01:17:00, recorded heavy interference across the monitored spectrum"},
+   {"doc": "doc_1733", "quote": "faulty instruction execution results in a first period of distorted readings during the aforementioned timeframe"}
+  ],
+  "start": [
+   {"doc": "doc_1733", "quote": "Detailed measurement activities occurring on October 10 from 00:39:00 until 01:17:00", "form": "calendar"},
+   {"doc": "doc_1734", "quote": "Measurement activities conducted on October 10, beginning at 00:39:00", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_1733", "quote": "from 00:39:00 until 01:17:00", "form": "end"},
+   {"doc": "doc_1734", "quote": "concluding at 01:17:00", "form": "end"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Window 00:39:00 to 01:17:00 on 2025-10-10, inclusive. Date and clock time are in one quote. No document states the length. value is null, so size is empty."
+ },
+ {"k": 1,
+  "event": [
+   {"doc": "doc_1737", "quote": "All data points within the 02:44:00–03:09:00 duration remain marked for further review"},
+   {"doc": "doc_1738", "quote": "This state of operational instability persisted throughout the interval until 03:09:00"}
+  ],
+  "start": [
+   {"doc": "doc_1737", "quote": "a separate timeframe starting at 02:44:00", "form": "partial"},
+   {"doc": "doc_1738", "quote": "initiating at 02:44:00", "form": "partial"},
+   {"doc": "doc_1734", "quote": "Measurement activities conducted on October 10", "form": "partial"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_1737", "quote": "This period of disruption continues until 03:09:00", "form": "end"},
+   {"doc": "doc_1738", "quote": "persisted throughout the interval until 03:09:00", "form": "end"}
+  ],
+  "size": [],
+  "start_needs": "join",
+  "notes": "Window 02:44:00 to 03:09:00 on 2025-10-10, inclusive. The date comes from doc_1734 and the clock times from doc_1737 and doc_1738. No document states the length. value is null, so size is empty."
+ }
+]}

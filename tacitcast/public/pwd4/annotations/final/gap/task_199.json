@@ -1,0 +1,22 @@
+{
+ "task": "task_199",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_7307", "quote": "Beginning precisely at the onset of October 2025 (2025-10-01 00:00:00), the internal processing unit of the node generated intermittent signal noise."},
+    {"doc": "doc_7308", "quote": "A post-incident audit identified 132 individual telemetry packets that were successfully recorded but compromised."},
+    {"doc": "doc_7309", "quote": "The identifying of these 132 corrupted readings was the direct cause for invalidating the entire data series to ensure system reliability."}
+   ],
+   "start": [
+    {"doc": "doc_7307", "quote": "Beginning precisely at the onset of October 2025 (2025-10-01 00:00:00)", "form": "iso"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_7309", "quote": "This flagged sequence covers the specific duration ending on 2025-10-06 at 11:00:00.", "form": "end"}
+   ],
+   "size": [],
+   "start_needs": "none",
+   "notes": "The unreliable window 2025-10-01 00:00:00 to 2025-10-06 11:00:00 is stated in doc_7307 (start) and doc_7309 (end). doc_7311 and doc_7312 mark the 11:00 reading on 2025-10-06 as reliable, which conflicts with the inclusive end; that conflict is not quoted as a witness. Size is null, so no size witnesses."
+  }
+ ]
+}

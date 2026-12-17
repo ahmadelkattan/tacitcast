@@ -1,0 +1,9 @@
+{"task": "task_130", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_4829", "quote": "experienced a sustained period of abnormal temperature elevation"}, {"doc": "doc_4831", "quote": "a concentrated thermal surge event observed within the Oakhaven Basin jurisdiction"}],
+   "start": [{"doc": "doc_4829", "quote": "The heat event began exactly at 00:00:00 on December 19, 2013", "form": "calendar"}, {"doc": "doc_4831", "quote": "beginning at 2013-12-19 00:00:00 and concluding at 2013-12-19 01:00:00", "form": "iso"}, {"doc": "doc_4834", "quote": "From 2013-12-19 00:00:00 to 2013-12-19 01:00:00", "form": "iso"}],
+   "end_or_length": [{"doc": "doc_4830", "quote": "persisted for a duration of sixty minutes", "form": "length"}, {"doc": "doc_4831", "quote": "concluding at 2013-12-19 01:00:00", "form": "end"}],
+   "size": [{"doc": "doc_4832", "quote": "appearing at approximately three times the baseline consumption rates for this period", "form": "literal"}, {"doc": "doc_4834", "quote": "reached a magnitude exactly triple the standard baseline for this specific timeframe", "form": "reworded"}, {"doc": "doc_4835", "quote": "is currently triple the standard baseline for this timeframe", "form": "reworded"}],
+   "start_needs": "none",
+   "notes": "Start (00:00:00 on December 19, 2013) and the sixty-minute length ending 01:00:00 are stated in docs 4829 to 4834; size is three times or triple in docs 4832, 4834 and 4835."}
+]}

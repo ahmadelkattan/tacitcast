@@ -1,0 +1,31 @@
+{
+  "task": "task_131",
+  "changes": [
+    {
+      "k": 0,
+      "event": [
+        {"doc": "doc_4877", "quote": "rose to a level exactly three times (3x) the recorded standard load profiles"},
+        {"doc": "doc_4878", "quote": "Utility telemetry confirms a tripling of standard energy load profiles compared to the baseline"},
+        {"doc": "doc_4889", "quote": "recorded a 3x increase over the usual baseline during this specific window"}
+      ],
+      "start": [
+        {"doc": "doc_4877", "quote": "starting at 16:00 on May 13, 2012", "form": "calendar"},
+        {"doc": "doc_4886", "quote": "During the two-hour window beginning at 16:00 on May 13, 2012", "form": "calendar"},
+        {"doc": "doc_4878", "quote": "during a peak thermal event starting at 16:00", "form": "partial"},
+        {"doc": "doc_4872", "quote": "On May 13th, 2012, regional meteorology reports identified", "form": "partial"}
+      ],
+      "end_or_length": [
+        {"doc": "doc_4872", "quote": "peaking during a specific two-hour window", "form": "length"},
+        {"doc": "doc_4877", "quote": "(2-hour duration)", "form": "length"},
+        {"doc": "doc_4887", "quote": "occurred earlier today, May 13, 2012, between 16:00 and 18:00", "form": "end"}
+      ],
+      "size": [
+        {"doc": "doc_4877", "quote": "rose to a level exactly three times (3x) the recorded standard load profiles", "form": "literal"},
+        {"doc": "doc_4889", "quote": "recorded a 3x increase over the usual baseline", "form": "literal"},
+        {"doc": "doc_4878", "quote": "a tripling of standard energy load profiles compared to the baseline", "form": "reworded"}
+      ],
+      "start_needs": "none",
+      "notes": "The 16:00 start on May 13, 2012 and the two-hour window are stated in several documents, and 3x is stated directly in doc_4877 and doc_4889. Documents doc_4886 to doc_4888 describe Oakhaven consumption as flat or unaffected, which conflicts with the excursion, so they were not used as witnesses."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{"task": "task_203", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_7464", "quote": "Individual entries flagged during the auditing process for this period demonstrated a failure to meet required telemetry standards"},
+     {"doc": "doc_7461", "quote": "the persistence of the logging function resulted in the archival of corrupted signal noise as valid telemetry"},
+     {"doc": "doc_7462", "quote": "the continuous operation during the error state resulted in the accumulation of 105 erroneous records within the permanent ledger"}
+   ],
+   "start": [
+     {"doc": "doc_7464", "quote": "Start: 2025-10-01 00:00:00", "form": "iso"},
+     {"doc": "doc_7463", "quote": "chronological window of 2025-10-01 00:00:00 through 2025-10-05 08:00:00", "form": "iso"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_7464", "quote": "End: 2025-10-05 08:00:00", "form": "end"},
+     {"doc": "doc_7463", "quote": "through 2025-10-05 08:00:00", "form": "end"}
+   ],
+   "size": [],
+   "start_needs": "none",
+   "notes": "Window bounds are stated only in docs 7463 and 7464 (end is inclusive in 7463); size is empty because value is null."
+  }
+]}

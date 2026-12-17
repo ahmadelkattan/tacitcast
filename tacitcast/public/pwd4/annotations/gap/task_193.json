@@ -1,0 +1,24 @@
+{"task": "task_193", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_7112", "quote": "A compromised zero-point adjustment occurred, which caused all subsequent readings to accumulate a fixed margin of error"},
+   {"doc": "doc_7111", "quote": "subsequent readings began to accumulate a fixed margin of error relative to the previous observation"},
+   {"doc": "doc_7113", "quote": "cumulative errors have resulted in a significant linear skew within the temporal data"}
+  ],
+  "start": [
+   {"doc": "doc_7110", "quote": "The telemetry anomaly first manifested exactly at 5:00 PM on April 6, 2024", "form": "calendar"},
+   {"doc": "doc_7111", "quote": "the telemetry anomaly first manifested exactly at 5:00 PM on April 6, 2024", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_7116", "quote": "The system clock registered this event during the 04:00:00 cycle on April 11, 2024", "form": "end"},
+   {"doc": "doc_7117", "quote": "TIMESTAMP: 2024-04-11 04:00:00", "form": "end"},
+   {"doc": "doc_7114", "quote": "Conclusion of Observed Drift: Early morning hours of April 11, 2024", "form": "end"}
+  ],
+  "size": [
+   {"doc": "doc_7113", "quote": "the distortion magnitude increases by precisely 0.0866 every sixty minutes", "form": "reworded"},
+   {"doc": "doc_7114", "quote": "the 0.0866 per hour coefficient", "form": "literal"}
+  ],
+  "start_needs": "none",
+  "notes": "Start 5:00 PM on April 6 is in doc_7110 and doc_7111; the only drift end clock time is 04:00:00 on April 11 from restoration logs (doc_7116, doc_7117), while doc_7114 gives only 'early morning hours'; the change itself has no end."
+ }
+]}

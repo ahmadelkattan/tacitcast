@@ -1,0 +1,31 @@
+{
+ "task": "task_198",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_7277", "quote": "showed that electricity usage was three times the typical seasonal average"},
+    {"doc": "doc_7278", "quote": "Total load recorded in Kilowatt (kW) reached three times the typical seasonal average for this jurisdiction."},
+    {"doc": "doc_7279", "quote": "The recorded electricity consumption levels strictly tripled during the observed period."}
+   ],
+   "start": [
+    {"doc": "doc_7275", "quote": "INCIDENT START: 2012-05-13 16:00:00", "form": "iso"},
+    {"doc": "doc_7276", "quote": "Incident Start Time: 2012-05-13 16:00:00", "form": "iso"},
+    {"doc": "doc_7278", "quote": "Incident Start Time: 2012-05-13 16:00:00", "form": "iso"},
+    {"doc": "doc_7277", "quote": "starting at 16:00:00 on 2012-05-13", "form": "calendar"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_7275", "quote": "DURATION: 120 MINUTES", "form": "length"},
+    {"doc": "doc_7278", "quote": "Duration: ~120 minutes", "form": "length"},
+    {"doc": "doc_7274", "quote": "lasting for the subsequent 120 minutes", "form": "length"}
+   ],
+   "size": [
+    {"doc": "doc_7277", "quote": "showed that electricity usage was three times the typical seasonal average", "form": "reworded"},
+    {"doc": "doc_7278", "quote": "Total load recorded in Kilowatt (kW) reached three times the typical seasonal average for this jurisdiction.", "form": "reworded"},
+    {"doc": "doc_7279", "quote": "The recorded electricity consumption levels strictly tripled during the observed period.", "form": "reworded"}
+   ],
+   "start_needs": "none",
+   "notes": "The 3x excursion starting 2012-05-13 16:00:00 and lasting 120 minutes (2 hours) is stated across the electricity documents; no document gives an end moment, only the length. doc_7277 also says a 300% increase, which conflicts with a factor of 3, so it is not used as a size witness."
+  }
+ ]
+}

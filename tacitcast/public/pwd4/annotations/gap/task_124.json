@@ -1,0 +1,9 @@
+{"task": "task_124", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_4593", "quote": "a localized meteorological phenomenon involving extreme thermal elevation is currently affecting the residents of Ardentia City"}, {"doc": "doc_4594", "quote": "A localized event involving extreme thermal elevation has settled over Ardentia City"}],
+   "start": [{"doc": "doc_4593", "quote": "stabilized starting at 12:00:00 on October 3, 2013", "form": "calendar"}, {"doc": "doc_4600", "quote": "The official start time of the observation period was 12:00:00 on October 3, 2013", "form": "calendar"}],
+   "end_or_length": [{"doc": "doc_4604", "quote": "The measurement phase concluded at exactly 13:00:00", "form": "end"}, {"doc": "doc_4604", "quote": "During this designated one-hour observation window", "form": "length"}],
+   "size": [{"doc": "doc_4604", "quote": "The power usage volume reached a four-fold increase compared to typical metrics", "form": "reworded"}, {"doc": "doc_4603", "quote": "the volume of power usage reached a four-fold increase over typical metrics", "form": "reworded"}],
+   "start_needs": "none",
+   "notes": "Start is in docs 4593 and 4600 (calendar form); the one-hour window ending 13:00:00 is only in doc_4604; size is a four-fold increase (no literal 4x) in docs 4603 and 4604."}
+]}

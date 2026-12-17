@@ -1,0 +1,37 @@
+{"task": "task_54", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_2001", "quote": "caused a period of inaccurate records during this 01:47:00 to 02:38:00 time interval"},
+   {"doc": "doc_2002", "quote": "the specific 51-minute window (01:47–02:38) of erratic data behavior"}
+  ],
+  "start": [
+   {"doc": "doc_2001", "quote": "The system experienced a primary phase of erratic data collection from 01:47:00 to 02:38:00 on 2025-10-10", "form": "calendar"},
+   {"doc": "doc_2002", "quote": "A primary phase of erratic data collection occurred between 01:47:00 and 02:38:00 on 2025-10-10", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_2002", "quote": "between 01:47:00 and 02:38:00", "form": "end"},
+   {"doc": "doc_2001", "quote": "from 01:47:00 to 02:38:00", "form": "end"},
+   {"doc": "doc_2002", "quote": "This 51-minute window of instability", "form": "length"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Window 01:47:00 to 02:38:00 on 2025-10-10, inclusive. Date and clock time are in one quote. value is null, so size is empty."
+ },
+ {"k": 1,
+  "event": [
+   {"doc": "doc_2005", "quote": "During the 03:54:00 to 04:13:00 window, the cumulative effect of a software error drove CPU readings into a state of logical impossibility"},
+   {"doc": "doc_2001", "quote": "A second interval of erratic data collection was observed from 03:54:00 to 04:13:00"}
+  ],
+  "start": [
+   {"doc": "doc_2004", "quote": "A second phase of instability occurs later on October 10th, starting at 03:54:00", "form": "calendar"},
+   {"doc": "doc_2005", "quote": "on October 10th, occurring from 03:54:00 to 04:13:00", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_2004", "quote": "concluding at 04:13:00", "form": "end"},
+   {"doc": "doc_2005", "quote": "occurring from 03:54:00 to 04:13:00", "form": "end"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Window 03:54:00 to 04:13:00 on 2025-10-10, inclusive. Date and clock time are in one quote. No document states the length. value is null, so size is empty."
+ }
+]}

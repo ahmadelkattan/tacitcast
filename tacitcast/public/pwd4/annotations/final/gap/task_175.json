@@ -1,0 +1,27 @@
+{
+ "task": "task_175",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_6485", "quote": "Recorded occupancy rate (%) values are stored as a sequence of zeros"},
+    {"doc": "doc_6486", "quote": "System logs for the reporting units record a mathematical value of zero for the entire duration of the offline status"},
+    {"doc": "doc_6484", "quote": "transmissions contain zero detected increments and are stored as a sequence of zeros"}
+   ],
+   "start": [
+    {"doc": "doc_6481", "quote": "Commencement: 2024-04-25 00:00:00", "form": "iso"},
+    {"doc": "doc_6482", "quote": "Commencement: 2024-04-25 00:00:00", "form": "iso"},
+    {"doc": "doc_6483", "quote": "for the cycle beginning 2024-04-25 00:00:00", "form": "iso"},
+    {"doc": "doc_6486", "quote": "maintenance window scheduled from 2024-04-25 00:00:00", "form": "iso"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_6481", "quote": "Conclusion: 2024-04-25 02:00:00", "form": "end"},
+    {"doc": "doc_6483", "quote": "concluding at 2024-04-25 02:00:00", "form": "end"},
+    {"doc": "doc_6484", "quote": "Reporting Period: 2024-04-25 00:00:00 to 2024-04-25 02:00:00", "form": "end"}
+   ],
+   "size": [],
+   "start_needs": "none",
+   "notes": "Several documents give the window as machine-format timestamps from 2024-04-25 00:00:00 to 2024-04-25 02:00:00, and the packet values match. The documents say the window concludes at 02:00:00 but do not say the 02:00:00 reading itself is included, which the reference treats as inclusive. The zero values are described as stored for each reporting period in the window. Value is null, so no size witnesses were given."
+  }
+ ]
+}

@@ -1,0 +1,8585 @@
+[
+  {
+    "counts": {
+      "aside": 37,
+      "ask": 11,
+      "available": 11,
+      "empty": 1,
+      "filed": 31,
+      "hits": 11,
+      "notes": 48,
+      "relevant_kept": 0,
+      "relevant_notes": 15,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 43,
+    "name": "base",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 12,
+      "available": 11,
+      "empty": 1,
+      "filed": 31,
+      "hits": 11,
+      "notes": 45,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 43,
+    "name": "base",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 13,
+      "available": 11,
+      "empty": 1,
+      "filed": 29,
+      "hits": 11,
+      "notes": 45,
+      "relevant_kept": 0,
+      "relevant_notes": 16,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 43,
+    "name": "base",
+    "scores": {
+      "previous": 0.29319606149513855,
+      "review": 0.39755039488344357
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "ask": 12,
+      "available": 11,
+      "empty": 0,
+      "filed": 30,
+      "hits": 11,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 43,
+    "name": "base",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 24,
+      "ask": 10,
+      "available": 11,
+      "empty": 0,
+      "filed": 27,
+      "hits": 11,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 43,
+    "name": "base",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 23,
+      "ask": 15,
+      "available": 11,
+      "empty": 0,
+      "filed": 28,
+      "hits": 11,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 15,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 43,
+    "name": "base",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 13,
+      "available": 11,
+      "empty": 0,
+      "filed": 33,
+      "hits": 11,
+      "notes": 51,
+      "relevant_kept": 0,
+      "relevant_notes": 19,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 43,
+    "name": "better",
+    "scores": {
+      "previous": 0.2819367333397602,
+      "review": 0.39755039488344357
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 12,
+      "available": 11,
+      "empty": 0,
+      "filed": 31,
+      "hits": 11,
+      "notes": 44,
+      "relevant_kept": 0,
+      "relevant_notes": 17,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 43,
+    "name": "better",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 13,
+      "available": 11,
+      "empty": 0,
+      "filed": 30,
+      "hits": 11,
+      "notes": 45,
+      "relevant_kept": 0,
+      "relevant_notes": 16,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 43,
+    "name": "better",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 12,
+      "available": 11,
+      "empty": 0,
+      "filed": 31,
+      "hits": 11,
+      "notes": 45,
+      "relevant_kept": 0,
+      "relevant_notes": 16,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 43,
+    "name": "better",
+    "scores": {
+      "previous": 0.29319606149513855,
+      "review": 0.39755039488344357
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "ask": 11,
+      "available": 11,
+      "empty": 0,
+      "filed": 29,
+      "hits": 11,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 43,
+    "name": "better",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 13,
+      "available": 11,
+      "empty": 0,
+      "filed": 26,
+      "hits": 11,
+      "notes": 43,
+      "relevant_kept": 0,
+      "relevant_notes": 18,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 43,
+    "name": "better",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 12,
+      "available": 11,
+      "empty": 0,
+      "filed": 31,
+      "hits": 11,
+      "notes": 48,
+      "relevant_kept": 0,
+      "relevant_notes": 20,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 43,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 12,
+      "available": 11,
+      "empty": 0,
+      "filed": 32,
+      "hits": 11,
+      "notes": 45,
+      "relevant_kept": 0,
+      "relevant_notes": 17,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 43,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.29319606149513855,
+      "review": 0.39755039488344357
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "ask": 12,
+      "available": 11,
+      "empty": 1,
+      "filed": 32,
+      "hits": 11,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 43,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 10,
+      "available": 11,
+      "empty": 0,
+      "filed": 29,
+      "hits": 11,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 43,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "ask": 11,
+      "available": 11,
+      "empty": 0,
+      "filed": 29,
+      "hits": 11,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 16,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 43,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 21,
+      "ask": 11,
+      "available": 11,
+      "empty": 1,
+      "filed": 26,
+      "hits": 11,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 43,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.39755039488344357,
+      "review": 0.39755039488344357
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 2,
+      "available": 12,
+      "empty": 0,
+      "filed": 29,
+      "hits": 11,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 37,
+    "name": "base",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 45,
+      "ask": 1,
+      "available": 12,
+      "empty": 0,
+      "filed": 31,
+      "hits": 12,
+      "notes": 46,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 37,
+    "name": "base",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 1,
+      "available": 12,
+      "empty": 1,
+      "filed": 30,
+      "hits": 12,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 16,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 37,
+    "name": "base",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "ask": 3,
+      "available": 12,
+      "empty": 1,
+      "filed": 27,
+      "hits": 12,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 37,
+    "name": "base",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 3,
+      "available": 12,
+      "empty": 0,
+      "filed": 29,
+      "hits": 12,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 37,
+    "name": "base",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 2,
+      "available": 12,
+      "empty": 1,
+      "filed": 27,
+      "hits": 12,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 37,
+    "name": "base",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 1,
+      "available": 12,
+      "empty": 0,
+      "filed": 29,
+      "hits": 12,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 37,
+    "name": "better",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 2,
+      "available": 12,
+      "empty": 0,
+      "filed": 28,
+      "hits": 12,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 37,
+    "name": "better",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 42,
+      "ask": 3,
+      "available": 12,
+      "empty": 0,
+      "filed": 32,
+      "hits": 12,
+      "notes": 45,
+      "relevant_kept": 0,
+      "relevant_notes": 15,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 37,
+    "name": "better",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 2,
+      "available": 12,
+      "empty": 0,
+      "filed": 26,
+      "hits": 12,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 37,
+    "name": "better",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 4,
+      "available": 12,
+      "empty": 0,
+      "filed": 28,
+      "hits": 12,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 37,
+    "name": "better",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "ask": 4,
+      "available": 12,
+      "empty": 0,
+      "filed": 30,
+      "hits": 12,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 37,
+    "name": "better",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 2,
+      "available": 12,
+      "empty": 0,
+      "filed": 31,
+      "hits": 12,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 37,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 1,
+      "available": 12,
+      "empty": 0,
+      "filed": 29,
+      "hits": 12,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 37,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 41,
+      "ask": 2,
+      "available": 12,
+      "empty": 1,
+      "filed": 29,
+      "hits": 12,
+      "notes": 43,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 37,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 1,
+      "available": 12,
+      "empty": 1,
+      "filed": 25,
+      "hits": 12,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 37,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 2,
+      "available": 12,
+      "empty": 0,
+      "filed": 28,
+      "hits": 12,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 37,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 2,
+      "available": 12,
+      "empty": 1,
+      "filed": 26,
+      "hits": 12,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 37,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2993294142069009,
+      "review": 0.2993294142069009
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 46,
+      "ask": 8,
+      "available": 18,
+      "empty": 1,
+      "filed": 37,
+      "hits": 18,
+      "notes": 54,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 114,
+    "name": "base",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 51,
+      "ask": 9,
+      "available": 18,
+      "empty": 3,
+      "filed": 36,
+      "hits": 17,
+      "notes": 60,
+      "relevant_kept": 0,
+      "relevant_notes": 21,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 114,
+    "name": "base",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 53,
+      "ask": 5,
+      "available": 18,
+      "empty": 1,
+      "filed": 38,
+      "hits": 18,
+      "notes": 58,
+      "relevant_kept": 0,
+      "relevant_notes": 23,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 114,
+    "name": "base",
+    "scores": {
+      "previous": 0.05209875901649559,
+      "review": 0.002740585688680802
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 43,
+      "ask": 7,
+      "available": 18,
+      "empty": 1,
+      "filed": 35,
+      "hits": 16,
+      "notes": 50,
+      "relevant_kept": 0,
+      "relevant_notes": 21,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 114,
+    "name": "base",
+    "scores": {
+      "previous": 0.002740585688680802,
+      "review": 0.002740585688680802
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 51,
+      "ask": 7,
+      "available": 18,
+      "empty": 0,
+      "filed": 38,
+      "hits": 17,
+      "notes": 58,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 114,
+    "name": "base",
+    "scores": {
+      "previous": 0.01282280183261008,
+      "review": 0.002740585688680802
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 47,
+      "ask": 7,
+      "available": 18,
+      "empty": 2,
+      "filed": 34,
+      "hits": 17,
+      "notes": 54,
+      "relevant_kept": 0,
+      "relevant_notes": 26,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 114,
+    "name": "base",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 48,
+      "ask": 7,
+      "available": 18,
+      "empty": 2,
+      "filed": 35,
+      "hits": 17,
+      "notes": 55,
+      "relevant_kept": 0,
+      "relevant_notes": 23,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 114,
+    "name": "better",
+    "scores": {
+      "previous": 0.05209875901649559,
+      "review": 0.002740585688680802
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 53,
+      "ask": 9,
+      "available": 18,
+      "empty": 0,
+      "filed": 38,
+      "hits": 17,
+      "notes": 62,
+      "relevant_kept": 0,
+      "relevant_notes": 23,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 114,
+    "name": "better",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 57,
+      "ask": 4,
+      "available": 18,
+      "empty": 2,
+      "filed": 36,
+      "hits": 16,
+      "notes": 61,
+      "relevant_kept": 0,
+      "relevant_notes": 22,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 114,
+    "name": "better",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 50,
+      "ask": 8,
+      "available": 18,
+      "empty": 1,
+      "filed": 33,
+      "hits": 15,
+      "notes": 58,
+      "relevant_kept": 0,
+      "relevant_notes": 23,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 114,
+    "name": "better",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 63,
+      "ask": 6,
+      "available": 18,
+      "empty": 1,
+      "filed": 39,
+      "hits": 17,
+      "notes": 69,
+      "relevant_kept": 0,
+      "relevant_notes": 20,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 114,
+    "name": "better",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 54,
+      "ask": 10,
+      "available": 18,
+      "empty": 0,
+      "filed": 37,
+      "hits": 17,
+      "notes": 64,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 114,
+    "name": "better",
+    "scores": {
+      "previous": 0.05209875901649559,
+      "review": 0.002740585688680802
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 48,
+      "ask": 5,
+      "available": 18,
+      "empty": 2,
+      "filed": 36,
+      "hits": 16,
+      "notes": 53,
+      "relevant_kept": 0,
+      "relevant_notes": 22,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 114,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 52,
+      "ask": 7,
+      "available": 18,
+      "empty": 0,
+      "filed": 40,
+      "hits": 18,
+      "notes": 59,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 114,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.021903459343860815,
+      "review": 0.002740585688680802
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 59,
+      "ask": 8,
+      "available": 18,
+      "empty": 0,
+      "filed": 38,
+      "hits": 17,
+      "notes": 67,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 114,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 55,
+      "ask": 8,
+      "available": 18,
+      "empty": 0,
+      "filed": 34,
+      "hits": 17,
+      "notes": 63,
+      "relevant_kept": 0,
+      "relevant_notes": 25,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 114,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 42,
+      "ask": 9,
+      "available": 18,
+      "empty": 0,
+      "filed": 35,
+      "hits": 15,
+      "notes": 51,
+      "relevant_kept": 0,
+      "relevant_notes": 16,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 114,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 55,
+      "ask": 2,
+      "available": 18,
+      "empty": 1,
+      "filed": 34,
+      "hits": 16,
+      "notes": 57,
+      "relevant_kept": 0,
+      "relevant_notes": 20,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 114,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.013309317059477152,
+      "review": 0.002740585688680802
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 4,
+      "available": 11,
+      "empty": 0,
+      "filed": 26,
+      "hits": 9,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 22,
+    "name": "base",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 5,
+      "available": 11,
+      "empty": 0,
+      "filed": 25,
+      "hits": 11,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 22,
+    "name": "base",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 6,
+      "available": 11,
+      "empty": 0,
+      "filed": 27,
+      "hits": 9,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 22,
+    "name": "base",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 4,
+      "available": 11,
+      "empty": 0,
+      "filed": 23,
+      "hits": 9,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 22,
+    "name": "base",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 5,
+      "available": 11,
+      "empty": 0,
+      "filed": 24,
+      "hits": 9,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 22,
+    "name": "base",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "ask": 7,
+      "available": 11,
+      "empty": 0,
+      "filed": 22,
+      "hits": 8,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 22,
+    "name": "base",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 4,
+      "available": 11,
+      "empty": 0,
+      "filed": 23,
+      "hits": 10,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 22,
+    "name": "better",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 3,
+      "available": 11,
+      "empty": 0,
+      "filed": 25,
+      "hits": 9,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 22,
+    "name": "better",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "ask": 4,
+      "available": 11,
+      "empty": 1,
+      "filed": 25,
+      "hits": 11,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 22,
+    "name": "better",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 27,
+      "ask": 5,
+      "available": 11,
+      "empty": 0,
+      "filed": 23,
+      "hits": 10,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 22,
+    "name": "better",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 5,
+      "available": 11,
+      "empty": 1,
+      "filed": 22,
+      "hits": 9,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 22,
+    "name": "better",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 6,
+      "available": 11,
+      "empty": 0,
+      "filed": 23,
+      "hits": 9,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 22,
+    "name": "better",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 3,
+      "available": 11,
+      "empty": 0,
+      "filed": 24,
+      "hits": 10,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 22,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "ask": 6,
+      "available": 11,
+      "empty": 0,
+      "filed": 23,
+      "hits": 8,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 22,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 25,
+      "ask": 4,
+      "available": 11,
+      "empty": 0,
+      "filed": 24,
+      "hits": 10,
+      "notes": 29,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 22,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 25,
+      "ask": 3,
+      "available": 11,
+      "empty": 0,
+      "filed": 22,
+      "hits": 7,
+      "notes": 28,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 22,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 6,
+      "available": 11,
+      "empty": 0,
+      "filed": 24,
+      "hits": 10,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 22,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 5,
+      "available": 11,
+      "empty": 0,
+      "filed": 23,
+      "hits": 8,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 32,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 22,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.21169320268810854,
+      "review": 0.21169320268810854
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "available": 11,
+      "empty": 2,
+      "filed": 24,
+      "hits": 10,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 59,
+    "name": "base",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "available": 11,
+      "empty": 0,
+      "filed": 26,
+      "hits": 11,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 59,
+    "name": "base",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "available": 11,
+      "empty": 1,
+      "filed": 27,
+      "hits": 11,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 16,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 59,
+    "name": "base",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "available": 11,
+      "empty": 1,
+      "filed": 21,
+      "hits": 9,
+      "notes": 29,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 59,
+    "name": "base",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "available": 11,
+      "empty": 0,
+      "filed": 25,
+      "hits": 9,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 59,
+    "name": "base",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "available": 11,
+      "empty": 1,
+      "filed": 21,
+      "hits": 10,
+      "notes": 28,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 59,
+    "name": "base",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "available": 11,
+      "empty": 0,
+      "filed": 24,
+      "hits": 9,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 59,
+    "name": "better",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "available": 11,
+      "empty": 1,
+      "filed": 22,
+      "hits": 9,
+      "notes": 29,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 59,
+    "name": "better",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "available": 11,
+      "empty": 0,
+      "filed": 23,
+      "hits": 10,
+      "notes": 31,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 59,
+    "name": "better",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "available": 11,
+      "empty": 1,
+      "filed": 24,
+      "hits": 10,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 59,
+    "name": "better",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "available": 11,
+      "empty": 2,
+      "filed": 24,
+      "hits": 10,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 59,
+    "name": "better",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "available": 11,
+      "empty": 0,
+      "filed": 24,
+      "hits": 11,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 59,
+    "name": "better",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 42,
+      "available": 11,
+      "empty": 0,
+      "filed": 27,
+      "hits": 10,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 59,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "available": 11,
+      "empty": 1,
+      "filed": 23,
+      "hits": 9,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 59,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "available": 11,
+      "empty": 0,
+      "filed": 27,
+      "hits": 11,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 59,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "available": 11,
+      "empty": 1,
+      "filed": 22,
+      "hits": 10,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 59,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "available": 11,
+      "empty": 1,
+      "filed": 22,
+      "hits": 9,
+      "notes": 30,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 59,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "available": 11,
+      "empty": 1,
+      "filed": 23,
+      "hits": 9,
+      "notes": 29,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 59,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.1742696308816206,
+      "review": 0.1742696308816206
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 42,
+      "ask": 9,
+      "available": 19,
+      "empty": 0,
+      "filed": 36,
+      "hits": 19,
+      "notes": 51,
+      "relevant_kept": 0,
+      "relevant_notes": 29,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 26,
+    "name": "base",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 41,
+      "ask": 6,
+      "available": 19,
+      "empty": 0,
+      "filed": 35,
+      "hits": 19,
+      "notes": 47,
+      "relevant_kept": 0,
+      "relevant_notes": 27,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 26,
+    "name": "base",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 11,
+      "available": 19,
+      "empty": 0,
+      "filed": 36,
+      "hits": 19,
+      "notes": 51,
+      "relevant_kept": 0,
+      "relevant_notes": 27,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 26,
+    "name": "base",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 41,
+      "ask": 7,
+      "available": 19,
+      "empty": 0,
+      "filed": 34,
+      "hits": 17,
+      "notes": 48,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 26,
+    "name": "base",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 11,
+      "available": 19,
+      "empty": 0,
+      "filed": 34,
+      "hits": 16,
+      "notes": 50,
+      "relevant_kept": 0,
+      "relevant_notes": 25,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 26,
+    "name": "base",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 41,
+      "ask": 8,
+      "available": 19,
+      "empty": 0,
+      "filed": 36,
+      "hits": 18,
+      "notes": 49,
+      "relevant_kept": 0,
+      "relevant_notes": 25,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 26,
+    "name": "base",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 44,
+      "ask": 9,
+      "available": 19,
+      "empty": 0,
+      "filed": 36,
+      "hits": 18,
+      "notes": 53,
+      "relevant_kept": 0,
+      "relevant_notes": 28,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 26,
+    "name": "better",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 6,
+      "available": 19,
+      "empty": 0,
+      "filed": 32,
+      "hits": 18,
+      "notes": 46,
+      "relevant_kept": 0,
+      "relevant_notes": 27,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 26,
+    "name": "better",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 7,
+      "available": 19,
+      "empty": 0,
+      "filed": 35,
+      "hits": 19,
+      "notes": 45,
+      "relevant_kept": 0,
+      "relevant_notes": 25,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 26,
+    "name": "better",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 8,
+      "available": 19,
+      "empty": 0,
+      "filed": 33,
+      "hits": 17,
+      "notes": 48,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 26,
+    "name": "better",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 8,
+      "available": 19,
+      "empty": 0,
+      "filed": 37,
+      "hits": 19,
+      "notes": 47,
+      "relevant_kept": 0,
+      "relevant_notes": 26,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 26,
+    "name": "better",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 8,
+      "available": 19,
+      "empty": 0,
+      "filed": 35,
+      "hits": 18,
+      "notes": 44,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 26,
+    "name": "better",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 8,
+      "available": 19,
+      "empty": 0,
+      "filed": 35,
+      "hits": 18,
+      "notes": 47,
+      "relevant_kept": 0,
+      "relevant_notes": 26,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 26,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 44,
+      "ask": 11,
+      "available": 19,
+      "empty": 0,
+      "filed": 35,
+      "hits": 18,
+      "notes": 55,
+      "relevant_kept": 0,
+      "relevant_notes": 28,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 26,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 45,
+      "ask": 6,
+      "available": 19,
+      "empty": 0,
+      "filed": 34,
+      "hits": 18,
+      "notes": 51,
+      "relevant_kept": 0,
+      "relevant_notes": 27,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 26,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 10,
+      "available": 19,
+      "empty": 0,
+      "filed": 29,
+      "hits": 17,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 26,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 5,
+      "available": 19,
+      "empty": 0,
+      "filed": 33,
+      "hits": 16,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 22,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 26,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 6,
+      "available": 19,
+      "empty": 1,
+      "filed": 33,
+      "hits": 16,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 23,
+      "texts": 41,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 26,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03694346948117,
+      "review": 0.03694346948117
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 23,
+      "ask": 4,
+      "available": 6,
+      "empty": 3,
+      "filed": 21,
+      "hits": 5,
+      "notes": 27,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 21,
+    "name": "base",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 2,
+      "available": 6,
+      "empty": 2,
+      "filed": 25,
+      "hits": 5,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 21,
+    "name": "base",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "ask": 2,
+      "available": 6,
+      "empty": 4,
+      "filed": 18,
+      "hits": 5,
+      "notes": 28,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 21,
+    "name": "base",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 3,
+      "available": 6,
+      "empty": 2,
+      "filed": 22,
+      "hits": 5,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 21,
+    "name": "base",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 24,
+      "ask": 7,
+      "available": 6,
+      "empty": 2,
+      "filed": 21,
+      "hits": 6,
+      "notes": 31,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 21,
+    "name": "base",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 27,
+      "ask": 1,
+      "available": 6,
+      "empty": 1,
+      "filed": 20,
+      "hits": 5,
+      "notes": 28,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 21,
+    "name": "base",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 25,
+      "ask": 9,
+      "available": 6,
+      "empty": 3,
+      "filed": 22,
+      "hits": 5,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 21,
+    "name": "better",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 3,
+      "available": 6,
+      "empty": 2,
+      "filed": 22,
+      "hits": 6,
+      "notes": 31,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 21,
+    "name": "better",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "ask": 5,
+      "available": 6,
+      "empty": 2,
+      "filed": 20,
+      "hits": 6,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 21,
+    "name": "better",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 24,
+      "ask": 4,
+      "available": 6,
+      "empty": 1,
+      "filed": 22,
+      "hits": 6,
+      "notes": 28,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 21,
+    "name": "better",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 3,
+      "available": 6,
+      "empty": 3,
+      "filed": 21,
+      "hits": 5,
+      "notes": 31,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 21,
+    "name": "better",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 27,
+      "ask": 4,
+      "available": 6,
+      "empty": 2,
+      "filed": 20,
+      "hits": 6,
+      "notes": 31,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 21,
+    "name": "better",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 7,
+      "available": 6,
+      "empty": 1,
+      "filed": 25,
+      "hits": 6,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 16,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 21,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 27,
+      "ask": 8,
+      "available": 6,
+      "empty": 2,
+      "filed": 24,
+      "hits": 6,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 21,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 7,
+      "available": 6,
+      "empty": 1,
+      "filed": 24,
+      "hits": 6,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 21,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "ask": 3,
+      "available": 6,
+      "empty": 1,
+      "filed": 21,
+      "hits": 5,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 21,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "ask": 3,
+      "available": 6,
+      "empty": 2,
+      "filed": 21,
+      "hits": 6,
+      "notes": 29,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 21,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 2,
+      "available": 6,
+      "empty": 2,
+      "filed": 22,
+      "hits": 6,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 21,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09032888602579066,
+      "review": 0.09032888602579066
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 4,
+      "available": 8,
+      "empty": 1,
+      "filed": 27,
+      "hits": 8,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 58,
+    "name": "base",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 6,
+      "available": 8,
+      "empty": 0,
+      "filed": 28,
+      "hits": 8,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 58,
+    "name": "base",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 4,
+      "available": 8,
+      "empty": 2,
+      "filed": 27,
+      "hits": 8,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 58,
+    "name": "base",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 3,
+      "available": 8,
+      "empty": 1,
+      "filed": 27,
+      "hits": 8,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 58,
+    "name": "base",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "ask": 5,
+      "available": 8,
+      "empty": 0,
+      "filed": 27,
+      "hits": 8,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 58,
+    "name": "base",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 6,
+      "available": 8,
+      "empty": 1,
+      "filed": 28,
+      "hits": 8,
+      "notes": 46,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 58,
+    "name": "base",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 6,
+      "available": 8,
+      "empty": 0,
+      "filed": 28,
+      "hits": 8,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 58,
+    "name": "better",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 6,
+      "available": 8,
+      "empty": 1,
+      "filed": 25,
+      "hits": 7,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 58,
+    "name": "better",
+    "scores": {
+      "previous": 0.30637454155514304,
+      "review": 0.30637454155514304
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 6,
+      "available": 8,
+      "empty": 1,
+      "filed": 28,
+      "hits": 8,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 58,
+    "name": "better",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 4,
+      "available": 8,
+      "empty": 1,
+      "filed": 28,
+      "hits": 8,
+      "notes": 44,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 58,
+    "name": "better",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 4,
+      "available": 8,
+      "empty": 0,
+      "filed": 27,
+      "hits": 8,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 58,
+    "name": "better",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 7,
+      "available": 8,
+      "empty": 0,
+      "filed": 27,
+      "hits": 8,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 58,
+    "name": "better",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 6,
+      "available": 8,
+      "empty": 1,
+      "filed": 27,
+      "hits": 8,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 58,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.30637454155514304,
+      "review": 0.30637454155514304
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "ask": 5,
+      "available": 8,
+      "empty": 0,
+      "filed": 29,
+      "hits": 8,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 58,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 8,
+      "available": 8,
+      "empty": 0,
+      "filed": 28,
+      "hits": 8,
+      "notes": 44,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 58,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 4,
+      "available": 8,
+      "empty": 2,
+      "filed": 26,
+      "hits": 8,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 58,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 6,
+      "available": 8,
+      "empty": 0,
+      "filed": 27,
+      "hits": 8,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 58,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.23281615732964206,
+      "review": 0.30637454155514304
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 6,
+      "available": 8,
+      "empty": 1,
+      "filed": 25,
+      "hits": 7,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 58,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.06782014531607888,
+      "review": 0.30637454155514304
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "ask": 4,
+      "available": 5,
+      "empty": 1,
+      "filed": 26,
+      "hits": 5,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 119,
+    "name": "base",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 6,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 119,
+    "name": "base",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 7,
+      "available": 5,
+      "empty": 1,
+      "filed": 26,
+      "hits": 5,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 119,
+    "name": "base",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 6,
+      "available": 5,
+      "empty": 0,
+      "filed": 25,
+      "hits": 4,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 4,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 119,
+    "name": "base",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 3,
+      "available": 5,
+      "empty": 1,
+      "filed": 24,
+      "hits": 5,
+      "notes": 31,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 119,
+    "name": "base",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 6,
+      "available": 5,
+      "empty": 0,
+      "filed": 25,
+      "hits": 5,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 119,
+    "name": "base",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 4,
+      "available": 5,
+      "empty": 1,
+      "filed": 27,
+      "hits": 5,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 119,
+    "name": "better",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 6,
+      "available": 5,
+      "empty": 0,
+      "filed": 28,
+      "hits": 5,
+      "notes": 46,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 119,
+    "name": "better",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 5,
+      "available": 5,
+      "empty": 0,
+      "filed": 26,
+      "hits": 5,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 119,
+    "name": "better",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 4,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 119,
+    "name": "better",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 24,
+      "ask": 4,
+      "available": 5,
+      "empty": 1,
+      "filed": 23,
+      "hits": 5,
+      "notes": 28,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 119,
+    "name": "better",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 6,
+      "available": 5,
+      "empty": 0,
+      "filed": 26,
+      "hits": 5,
+      "notes": 44,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 119,
+    "name": "better",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 25,
+      "ask": 5,
+      "available": 5,
+      "empty": 2,
+      "filed": 22,
+      "hits": 5,
+      "notes": 30,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 119,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 6,
+      "available": 5,
+      "empty": 0,
+      "filed": 28,
+      "hits": 5,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 119,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 5,
+      "available": 5,
+      "empty": 0,
+      "filed": 26,
+      "hits": 5,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 119,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 6,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 119,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "ask": 4,
+      "available": 5,
+      "empty": 1,
+      "filed": 23,
+      "hits": 5,
+      "notes": 30,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 119,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "ask": 6,
+      "available": 5,
+      "empty": 0,
+      "filed": 26,
+      "hits": 5,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 119,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.04638192709581927,
+      "review": 0.04638192709581927
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 3,
+      "available": 10,
+      "empty": 0,
+      "filed": 23,
+      "hits": 8,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 14,
+    "name": "base",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 2,
+      "available": 10,
+      "empty": 0,
+      "filed": 24,
+      "hits": 9,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 14,
+    "name": "base",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 1,
+      "available": 10,
+      "empty": 1,
+      "filed": 25,
+      "hits": 9,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 14,
+    "name": "base",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 3,
+      "available": 10,
+      "empty": 0,
+      "filed": 24,
+      "hits": 9,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 14,
+    "name": "base",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "ask": 3,
+      "available": 10,
+      "empty": 0,
+      "filed": 23,
+      "hits": 8,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 14,
+    "name": "base",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 2,
+      "available": 10,
+      "empty": 0,
+      "filed": 25,
+      "hits": 9,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 14,
+    "name": "base",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 3,
+      "available": 10,
+      "empty": 0,
+      "filed": 23,
+      "hits": 10,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 14,
+    "name": "better",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 2,
+      "available": 10,
+      "empty": 0,
+      "filed": 24,
+      "hits": 10,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 14,
+    "name": "better",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 2,
+      "available": 10,
+      "empty": 0,
+      "filed": 22,
+      "hits": 9,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 14,
+    "name": "better",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 4,
+      "available": 10,
+      "empty": 0,
+      "filed": 24,
+      "hits": 9,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 14,
+    "name": "better",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 2,
+      "available": 10,
+      "empty": 0,
+      "filed": 24,
+      "hits": 10,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 14,
+    "name": "better",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 2,
+      "available": 10,
+      "empty": 0,
+      "filed": 22,
+      "hits": 9,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 14,
+    "name": "better",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 3,
+      "available": 10,
+      "empty": 0,
+      "filed": 26,
+      "hits": 9,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 15,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 14,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 2,
+      "available": 10,
+      "empty": 0,
+      "filed": 25,
+      "hits": 10,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 14,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 3,
+      "available": 10,
+      "empty": 0,
+      "filed": 25,
+      "hits": 10,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 14,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 1,
+      "available": 10,
+      "empty": 0,
+      "filed": 21,
+      "hits": 8,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 14,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 27,
+      "ask": 3,
+      "available": 10,
+      "empty": 0,
+      "filed": 20,
+      "hits": 7,
+      "notes": 30,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 14,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 2,
+      "available": 10,
+      "empty": 0,
+      "filed": 21,
+      "hits": 8,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 14,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.4219730699737172,
+      "review": 0.4219730699737172
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 42,
+      "available": 11,
+      "empty": 1,
+      "filed": 26,
+      "hits": 6,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 83,
+    "name": "base",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 43,
+      "available": 11,
+      "empty": 4,
+      "filed": 23,
+      "hits": 6,
+      "notes": 43,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 83,
+    "name": "base",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "available": 11,
+      "empty": 4,
+      "filed": 21,
+      "hits": 6,
+      "notes": 30,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 83,
+    "name": "base",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 27,
+      "available": 11,
+      "empty": 3,
+      "filed": 19,
+      "hits": 3,
+      "notes": 27,
+      "relevant_kept": 0,
+      "relevant_notes": 4,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 83,
+    "name": "base",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "available": 11,
+      "empty": 1,
+      "filed": 20,
+      "hits": 4,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 83,
+    "name": "base",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "available": 11,
+      "empty": 3,
+      "filed": 23,
+      "hits": 7,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 83,
+    "name": "base",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "available": 11,
+      "empty": 2,
+      "filed": 21,
+      "hits": 3,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 3,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 83,
+    "name": "better",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 46,
+      "available": 11,
+      "empty": 2,
+      "filed": 27,
+      "hits": 8,
+      "notes": 46,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 83,
+    "name": "better",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "available": 11,
+      "empty": 2,
+      "filed": 21,
+      "hits": 3,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 83,
+    "name": "better",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "available": 11,
+      "empty": 4,
+      "filed": 22,
+      "hits": 3,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 3,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 83,
+    "name": "better",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 42,
+      "available": 11,
+      "empty": 3,
+      "filed": 21,
+      "hits": 4,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 83,
+    "name": "better",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "available": 11,
+      "empty": 1,
+      "filed": 20,
+      "hits": 4,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 83,
+    "name": "better",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "available": 11,
+      "empty": 2,
+      "filed": 25,
+      "hits": 7,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 83,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "available": 11,
+      "empty": 3,
+      "filed": 24,
+      "hits": 7,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 83,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 49,
+      "available": 11,
+      "empty": 1,
+      "filed": 28,
+      "hits": 7,
+      "notes": 49,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 83,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "available": 11,
+      "empty": 3,
+      "filed": 18,
+      "hits": 4,
+      "notes": 28,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 83,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 1,
+      "available": 11,
+      "empty": 3,
+      "filed": 20,
+      "hits": 4,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 83,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "available": 11,
+      "empty": 2,
+      "filed": 20,
+      "hits": 4,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 35,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 83,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.062134253365535665,
+      "review": 0.062134253365535665
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 27,
+      "hits": 6,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 36,
+    "name": "base",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 6,
+      "available": 6,
+      "empty": 0,
+      "filed": 27,
+      "hits": 6,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 36,
+    "name": "base",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 29,
+      "hits": 6,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 36,
+    "name": "base",
+    "scores": {
+      "previous": 0.3245160808501154,
+      "review": 0.37546597205629184
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 29,
+      "hits": 6,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 36,
+    "name": "base",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "ask": 4,
+      "available": 6,
+      "empty": 0,
+      "filed": 27,
+      "hits": 6,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 36,
+    "name": "base",
+    "scores": {
+      "previous": 0.28520697482935553,
+      "review": 0.37546597205629184
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 43,
+      "ask": 2,
+      "available": 6,
+      "empty": 0,
+      "filed": 29,
+      "hits": 6,
+      "notes": 45,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 36,
+    "name": "base",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 29,
+      "hits": 6,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 36,
+    "name": "better",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 2,
+      "available": 6,
+      "empty": 0,
+      "filed": 31,
+      "hits": 6,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 36,
+    "name": "better",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 44,
+      "ask": 2,
+      "available": 6,
+      "empty": 0,
+      "filed": 30,
+      "hits": 6,
+      "notes": 46,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 36,
+    "name": "better",
+    "scores": {
+      "previous": 0.28520697482935553,
+      "review": 0.37546597205629184
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 5,
+      "available": 6,
+      "empty": 0,
+      "filed": 28,
+      "hits": 6,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 36,
+    "name": "better",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 4,
+      "available": 6,
+      "empty": 0,
+      "filed": 28,
+      "hits": 6,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 36,
+    "name": "better",
+    "scores": {
+      "previous": 0.3245160808501154,
+      "review": 0.37546597205629184
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 5,
+      "available": 6,
+      "empty": 0,
+      "filed": 28,
+      "hits": 6,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 36,
+    "name": "better",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 6,
+      "available": 6,
+      "empty": 0,
+      "filed": 28,
+      "hits": 6,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 36,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 6,
+      "available": 6,
+      "empty": 0,
+      "filed": 29,
+      "hits": 6,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 36,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 5,
+      "available": 6,
+      "empty": 0,
+      "filed": 28,
+      "hits": 6,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 36,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 4,
+      "available": 6,
+      "empty": 0,
+      "filed": 28,
+      "hits": 5,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 36,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 6,
+      "available": 6,
+      "empty": 0,
+      "filed": 30,
+      "hits": 6,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 36,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 4,
+      "available": 6,
+      "empty": 0,
+      "filed": 29,
+      "hits": 6,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 36,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.28674716590283306,
+      "review": 0.37546597205629184
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 2,
+      "available": 14,
+      "empty": 1,
+      "filed": 27,
+      "hits": 13,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 20,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 106,
+    "name": "base",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 8,
+      "available": 14,
+      "empty": 1,
+      "filed": 26,
+      "hits": 13,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 22,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 106,
+    "name": "base",
+    "scores": {
+      "previous": 0.027228071516636348,
+      "review": 0.027208480246195786
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 48,
+      "ask": 2,
+      "available": 14,
+      "empty": 1,
+      "filed": 27,
+      "hits": 14,
+      "notes": 50,
+      "relevant_kept": 0,
+      "relevant_notes": 25,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 106,
+    "name": "base",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 3,
+      "available": 14,
+      "empty": 0,
+      "filed": 26,
+      "hits": 13,
+      "notes": 43,
+      "relevant_kept": 0,
+      "relevant_notes": 21,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 106,
+    "name": "base",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 3,
+      "available": 14,
+      "empty": 1,
+      "filed": 26,
+      "hits": 13,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 21,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 106,
+    "name": "base",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 43,
+      "ask": 4,
+      "available": 14,
+      "empty": 1,
+      "filed": 28,
+      "hits": 14,
+      "notes": 47,
+      "relevant_kept": 0,
+      "relevant_notes": 25,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 106,
+    "name": "base",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 44,
+      "ask": 2,
+      "available": 14,
+      "empty": 3,
+      "filed": 24,
+      "hits": 12,
+      "notes": 46,
+      "relevant_kept": 0,
+      "relevant_notes": 22,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 106,
+    "name": "better",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 45,
+      "ask": 2,
+      "available": 14,
+      "empty": 3,
+      "filed": 25,
+      "hits": 12,
+      "notes": 47,
+      "relevant_kept": 0,
+      "relevant_notes": 20,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 106,
+    "name": "better",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 2,
+      "available": 14,
+      "empty": 3,
+      "filed": 25,
+      "hits": 13,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 21,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 106,
+    "name": "better",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 48,
+      "ask": 2,
+      "available": 14,
+      "empty": 1,
+      "filed": 27,
+      "hits": 13,
+      "notes": 50,
+      "relevant_kept": 0,
+      "relevant_notes": 27,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 106,
+    "name": "better",
+    "scores": {
+      "previous": 0.03691848876845097,
+      "review": 0.027208480246195786
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 48,
+      "ask": 3,
+      "available": 14,
+      "empty": 2,
+      "filed": 25,
+      "hits": 14,
+      "notes": 51,
+      "relevant_kept": 0,
+      "relevant_notes": 29,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 106,
+    "name": "better",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 51,
+      "available": 14,
+      "empty": 1,
+      "filed": 26,
+      "hits": 13,
+      "notes": 51,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 106,
+    "name": "better",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 2,
+      "available": 14,
+      "empty": 2,
+      "filed": 25,
+      "hits": 13,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 23,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 106,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.027228071516636348,
+      "review": 0.027208480246195786
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 45,
+      "ask": 4,
+      "available": 14,
+      "empty": 0,
+      "filed": 28,
+      "hits": 13,
+      "notes": 49,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 106,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 44,
+      "ask": 4,
+      "available": 14,
+      "empty": 2,
+      "filed": 25,
+      "hits": 14,
+      "notes": 48,
+      "relevant_kept": 0,
+      "relevant_notes": 25,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 106,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 4,
+      "available": 14,
+      "empty": 1,
+      "filed": 28,
+      "hits": 13,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 21,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 106,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 45,
+      "ask": 4,
+      "available": 14,
+      "empty": 0,
+      "filed": 29,
+      "hits": 14,
+      "notes": 49,
+      "relevant_kept": 0,
+      "relevant_notes": 28,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 106,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.027208480246195786,
+      "review": 0.027208480246195786
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 44,
+      "ask": 4,
+      "available": 14,
+      "empty": 1,
+      "filed": 26,
+      "hits": 14,
+      "notes": 48,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 29,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 106,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.030134809732957873,
+      "review": 0.027208480246195786
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 4,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 129,
+    "name": "base",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "ask": 7,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 44,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 129,
+    "name": "base",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 8,
+      "available": 5,
+      "empty": 0,
+      "filed": 26,
+      "hits": 5,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 129,
+    "name": "base",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "ask": 11,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 129,
+    "name": "base",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 5,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 129,
+    "name": "base",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 7,
+      "available": 5,
+      "empty": 0,
+      "filed": 26,
+      "hits": 5,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 129,
+    "name": "base",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 6,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 129,
+    "name": "better",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 6,
+      "available": 5,
+      "empty": 0,
+      "filed": 28,
+      "hits": 5,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 129,
+    "name": "better",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 5,
+      "available": 5,
+      "empty": 0,
+      "filed": 28,
+      "hits": 5,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 129,
+    "name": "better",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "ask": 7,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 129,
+    "name": "better",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 23,
+      "ask": 10,
+      "available": 5,
+      "empty": 0,
+      "filed": 25,
+      "hits": 5,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 129,
+    "name": "better",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "ask": 5,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 129,
+    "name": "better",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 8,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 44,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 129,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 6,
+      "available": 5,
+      "empty": 1,
+      "filed": 26,
+      "hits": 5,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 129,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 9,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 45,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 129,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "ask": 4,
+      "available": 5,
+      "empty": 0,
+      "filed": 23,
+      "hits": 5,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 129,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 9,
+      "available": 5,
+      "empty": 0,
+      "filed": 28,
+      "hits": 5,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 129,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 6,
+      "available": 5,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 30,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 129,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.0394060784977795,
+      "review": 0.0394060784977795
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "ask": 2,
+      "available": 15,
+      "empty": 0,
+      "filed": 32,
+      "hits": 14,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 66,
+    "name": "base",
+    "scores": {
+      "previous": 0.09879467484675156,
+      "review": 0.09879046341334342
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 45,
+      "ask": 3,
+      "available": 15,
+      "empty": 0,
+      "filed": 32,
+      "hits": 13,
+      "notes": 48,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 66,
+    "name": "base",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 3,
+      "available": 15,
+      "empty": 0,
+      "filed": 31,
+      "hits": 13,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 15,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 66,
+    "name": "base",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 4,
+      "available": 15,
+      "empty": 0,
+      "filed": 26,
+      "hits": 11,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 66,
+    "name": "base",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 2,
+      "available": 15,
+      "empty": 0,
+      "filed": 29,
+      "hits": 11,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 66,
+    "name": "base",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 4,
+      "available": 15,
+      "empty": 0,
+      "filed": 28,
+      "hits": 12,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 66,
+    "name": "base",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 1,
+      "available": 15,
+      "empty": 0,
+      "filed": 31,
+      "hits": 13,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 15,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 66,
+    "name": "better",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 4,
+      "available": 15,
+      "empty": 1,
+      "filed": 30,
+      "hits": 12,
+      "notes": 43,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 66,
+    "name": "better",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 1,
+      "available": 15,
+      "empty": 1,
+      "filed": 28,
+      "hits": 12,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 66,
+    "name": "better",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 4,
+      "available": 15,
+      "empty": 0,
+      "filed": 28,
+      "hits": 12,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 66,
+    "name": "better",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 41,
+      "ask": 3,
+      "available": 15,
+      "empty": 0,
+      "filed": 30,
+      "hits": 11,
+      "notes": 44,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 66,
+    "name": "better",
+    "scores": {
+      "previous": 0.02140013767496746,
+      "review": 0.09879046341334342
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 4,
+      "available": 15,
+      "empty": 0,
+      "filed": 30,
+      "hits": 13,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 66,
+    "name": "better",
+    "scores": {
+      "previous": 0.02140013767496746,
+      "review": 0.09879046341334342
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 3,
+      "available": 15,
+      "empty": 0,
+      "filed": 32,
+      "hits": 13,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 66,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.02140013767496746,
+      "review": 0.09879046341334342
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 46,
+      "ask": 2,
+      "available": 15,
+      "empty": 0,
+      "filed": 31,
+      "hits": 14,
+      "notes": 48,
+      "relevant_kept": 0,
+      "relevant_notes": 16,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 66,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 4,
+      "available": 15,
+      "empty": 0,
+      "filed": 31,
+      "hits": 13,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 16,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 66,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 1,
+      "available": 15,
+      "empty": 0,
+      "filed": 30,
+      "hits": 12,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 66,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 2,
+      "available": 15,
+      "empty": 0,
+      "filed": 28,
+      "hits": 10,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 66,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.02140013767496746,
+      "review": 0.09879046341334342
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 3,
+      "available": 15,
+      "empty": 0,
+      "filed": 25,
+      "hits": 10,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 66,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.021447010412195825,
+      "review": 0.09879046341334342
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "ask": 3,
+      "available": 6,
+      "empty": 1,
+      "filed": 27,
+      "hits": 6,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 91,
+    "name": "base",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 3,
+      "available": 6,
+      "empty": 2,
+      "filed": 24,
+      "hits": 6,
+      "notes": 31,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 91,
+    "name": "base",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 27,
+      "ask": 3,
+      "available": 6,
+      "empty": 0,
+      "filed": 26,
+      "hits": 6,
+      "notes": 30,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 91,
+    "name": "base",
+    "scores": {
+      "previous": 0.31473508433058933,
+      "review": 0.31473508433058933
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 3,
+      "available": 6,
+      "empty": 0,
+      "filed": 24,
+      "hits": 6,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 91,
+    "name": "base",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 3,
+      "available": 6,
+      "empty": 0,
+      "filed": 24,
+      "hits": 6,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 91,
+    "name": "base",
+    "scores": {
+      "previous": 0.31473508433058933,
+      "review": 0.31473508433058933
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 21,
+      "hits": 6,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 91,
+    "name": "base",
+    "scores": {
+      "previous": 0.31473508433058933,
+      "review": 0.31473508433058933
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 3,
+      "available": 6,
+      "empty": 0,
+      "filed": 26,
+      "hits": 6,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 91,
+    "name": "better",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 3,
+      "available": 6,
+      "empty": 1,
+      "filed": 23,
+      "hits": 5,
+      "notes": 31,
+      "relevant_kept": 0,
+      "relevant_notes": 5,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 91,
+    "name": "better",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "ask": 2,
+      "available": 6,
+      "empty": 0,
+      "filed": 22,
+      "hits": 6,
+      "notes": 31,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 91,
+    "name": "better",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "ask": 4,
+      "available": 6,
+      "empty": 1,
+      "filed": 23,
+      "hits": 6,
+      "notes": 30,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 91,
+    "name": "better",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "ask": 3,
+      "available": 6,
+      "empty": 2,
+      "filed": 22,
+      "hits": 6,
+      "notes": 29,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 91,
+    "name": "better",
+    "scores": {
+      "previous": 0.31473508433058933,
+      "review": 0.31473508433058933
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 3,
+      "available": 6,
+      "empty": 0,
+      "filed": 22,
+      "hits": 6,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 91,
+    "name": "better",
+    "scores": {
+      "previous": 0.31473508433058933,
+      "review": 0.31473508433058933
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 2,
+      "available": 6,
+      "empty": 2,
+      "filed": 26,
+      "hits": 6,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 91,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 4,
+      "available": 6,
+      "empty": 1,
+      "filed": 26,
+      "hits": 6,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 91,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 3,
+      "available": 6,
+      "empty": 1,
+      "filed": 24,
+      "hits": 6,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 91,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 3,
+      "available": 6,
+      "empty": 0,
+      "filed": 23,
+      "hits": 6,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 0,
+    "index": 91,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 29,
+      "ask": 4,
+      "available": 6,
+      "empty": 0,
+      "filed": 22,
+      "hits": 6,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 0,
+    "index": 91,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 3,
+      "available": 6,
+      "empty": 1,
+      "filed": 26,
+      "hits": 6,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 0,
+    "index": 91,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.16987257607218062,
+      "review": 0.31473508433058933
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "ask": 1,
+      "available": 12,
+      "empty": 3,
+      "filed": 22,
+      "hits": 8,
+      "notes": 41,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 53,
+    "name": "base",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 2,
+      "available": 12,
+      "empty": 3,
+      "filed": 23,
+      "hits": 7,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 53,
+    "name": "base",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 1,
+      "available": 12,
+      "empty": 2,
+      "filed": 28,
+      "hits": 8,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 53,
+    "name": "base",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 1,
+      "available": 12,
+      "empty": 3,
+      "filed": 22,
+      "hits": 6,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 53,
+    "name": "base",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 31,
+      "ask": 2,
+      "available": 12,
+      "empty": 3,
+      "filed": 21,
+      "hits": 5,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 53,
+    "name": "base",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "available": 12,
+      "empty": 2,
+      "filed": 19,
+      "hits": 6,
+      "notes": 26,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 53,
+    "name": "base",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 33,
+      "ask": 2,
+      "available": 12,
+      "empty": 1,
+      "filed": 25,
+      "hits": 7,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 53,
+    "name": "better",
+    "scores": {
+      "previous": 0.426298977781807,
+      "review": 0.09380327382826135
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 2,
+      "available": 12,
+      "empty": 4,
+      "filed": 22,
+      "hits": 6,
+      "notes": 30,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 53,
+    "name": "better",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 1,
+      "available": 12,
+      "empty": 4,
+      "filed": 23,
+      "hits": 6,
+      "notes": 29,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 53,
+    "name": "better",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 25,
+      "available": 12,
+      "empty": 2,
+      "filed": 17,
+      "hits": 6,
+      "notes": 25,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 53,
+    "name": "better",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "available": 12,
+      "empty": 2,
+      "filed": 18,
+      "hits": 5,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 53,
+    "name": "better",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 24,
+      "ask": 2,
+      "available": 12,
+      "empty": 4,
+      "filed": 14,
+      "hits": 5,
+      "notes": 26,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 53,
+    "name": "better",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 2,
+      "available": 12,
+      "empty": 2,
+      "filed": 25,
+      "hits": 8,
+      "notes": 32,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 53,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 2,
+      "available": 12,
+      "empty": 3,
+      "filed": 23,
+      "hits": 8,
+      "notes": 30,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 53,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 27,
+      "available": 12,
+      "empty": 5,
+      "filed": 19,
+      "hits": 5,
+      "notes": 27,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 53,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "available": 12,
+      "empty": 4,
+      "filed": 19,
+      "hits": 6,
+      "notes": 30,
+      "relevant_kept": 0,
+      "relevant_notes": 15,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 1,
+    "index": 53,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "available": 12,
+      "empty": 2,
+      "filed": 19,
+      "hits": 4,
+      "notes": 34,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 1,
+    "index": 53,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 3,
+      "available": 12,
+      "empty": 3,
+      "filed": 20,
+      "hits": 6,
+      "notes": 31,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 34,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 1,
+    "index": 53,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.09380327382826135,
+      "review": 0.09380327382826135
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 45,
+      "available": 11,
+      "empty": 0,
+      "filed": 30,
+      "hits": 10,
+      "notes": 45,
+      "relevant_kept": 0,
+      "relevant_notes": 15,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 128,
+    "name": "base",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 37,
+      "available": 11,
+      "empty": 1,
+      "filed": 29,
+      "hits": 9,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 128,
+    "name": "base",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "available": 11,
+      "empty": 1,
+      "filed": 29,
+      "hits": 11,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 128,
+    "name": "base",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "available": 11,
+      "empty": 0,
+      "filed": 28,
+      "hits": 10,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 128,
+    "name": "base",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 46,
+      "available": 11,
+      "empty": 0,
+      "filed": 28,
+      "hits": 10,
+      "notes": 46,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 128,
+    "name": "base",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 43,
+      "available": 11,
+      "empty": 0,
+      "filed": 29,
+      "hits": 10,
+      "notes": 43,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 128,
+    "name": "base",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "available": 11,
+      "empty": 1,
+      "filed": 27,
+      "hits": 9,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 128,
+    "name": "better",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 44,
+      "available": 11,
+      "empty": 0,
+      "filed": 28,
+      "hits": 10,
+      "notes": 44,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 128,
+    "name": "better",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 45,
+      "ask": 1,
+      "available": 11,
+      "empty": 0,
+      "filed": 29,
+      "hits": 10,
+      "notes": 46,
+      "relevant_kept": 0,
+      "relevant_notes": 14,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 128,
+    "name": "better",
+    "scores": {
+      "previous": 0.0208878688537339,
+      "review": 0.02117801947584061
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "available": 11,
+      "empty": 1,
+      "filed": 28,
+      "hits": 9,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 128,
+    "name": "better",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "available": 11,
+      "empty": 1,
+      "filed": 27,
+      "hits": 9,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 128,
+    "name": "better",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "ask": 1,
+      "available": 11,
+      "empty": 1,
+      "filed": 28,
+      "hits": 9,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 128,
+    "name": "better",
+    "scores": {
+      "previous": 0.0208878688537339,
+      "review": 0.02117801947584061
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 41,
+      "ask": 1,
+      "available": 11,
+      "empty": 2,
+      "filed": 30,
+      "hits": 9,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 128,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.0208878688537339,
+      "review": 0.02117801947584061
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 42,
+      "ask": 1,
+      "available": 11,
+      "empty": 0,
+      "filed": 32,
+      "hits": 10,
+      "notes": 43,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 128,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.0208878688537339,
+      "review": 0.02117801947584061
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 43,
+      "available": 11,
+      "empty": 0,
+      "filed": 31,
+      "hits": 11,
+      "notes": 43,
+      "relevant_kept": 0,
+      "relevant_notes": 15,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 128,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 39,
+      "available": 11,
+      "empty": 0,
+      "filed": 28,
+      "hits": 9,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 12,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 2,
+    "index": 128,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "ask": 1,
+      "available": 11,
+      "empty": 0,
+      "filed": 29,
+      "hits": 10,
+      "notes": 39,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 2,
+    "index": 128,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.0208878688537339,
+      "review": 0.02117801947584061
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 40,
+      "available": 11,
+      "empty": 0,
+      "filed": 29,
+      "hits": 10,
+      "notes": 40,
+      "relevant_kept": 0,
+      "relevant_notes": 13,
+      "texts": 33,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 2,
+    "index": 128,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.02117801947584061,
+      "review": 0.02117801947584061
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 58,
+      "ask": 9,
+      "available": 19,
+      "empty": 0,
+      "filed": 42,
+      "hits": 19,
+      "notes": 67,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 108,
+    "name": "base",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 49,
+      "ask": 7,
+      "available": 19,
+      "empty": 3,
+      "filed": 37,
+      "hits": 19,
+      "notes": 56,
+      "relevant_kept": 0,
+      "relevant_notes": 23,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 108,
+    "name": "base",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 59,
+      "ask": 6,
+      "available": 19,
+      "empty": 1,
+      "filed": 40,
+      "hits": 19,
+      "notes": 65,
+      "relevant_kept": 0,
+      "relevant_notes": 22,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 108,
+    "name": "base",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 49,
+      "ask": 10,
+      "available": 19,
+      "empty": 1,
+      "filed": 37,
+      "hits": 19,
+      "notes": 59,
+      "relevant_kept": 0,
+      "relevant_notes": 25,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 108,
+    "name": "base",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 53,
+      "ask": 8,
+      "available": 19,
+      "empty": 0,
+      "filed": 40,
+      "hits": 18,
+      "notes": 61,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 108,
+    "name": "base",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 53,
+      "ask": 10,
+      "available": 19,
+      "empty": 1,
+      "filed": 39,
+      "hits": 19,
+      "notes": 63,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 108,
+    "name": "base",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 55,
+      "ask": 7,
+      "available": 19,
+      "empty": 2,
+      "filed": 38,
+      "hits": 19,
+      "notes": 62,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 108,
+    "name": "better",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 55,
+      "ask": 10,
+      "available": 19,
+      "empty": 1,
+      "filed": 40,
+      "hits": 19,
+      "notes": 65,
+      "relevant_kept": 0,
+      "relevant_notes": 23,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 108,
+    "name": "better",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 58,
+      "ask": 6,
+      "available": 19,
+      "empty": 0,
+      "filed": 41,
+      "hits": 19,
+      "notes": 64,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 108,
+    "name": "better",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 61,
+      "ask": 12,
+      "available": 19,
+      "empty": 0,
+      "filed": 39,
+      "hits": 18,
+      "notes": 73,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 108,
+    "name": "better",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 51,
+      "ask": 10,
+      "available": 19,
+      "empty": 1,
+      "filed": 39,
+      "hits": 19,
+      "notes": 61,
+      "relevant_kept": 0,
+      "relevant_notes": 23,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 108,
+    "name": "better",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 56,
+      "ask": 9,
+      "available": 19,
+      "empty": 1,
+      "filed": 40,
+      "hits": 19,
+      "notes": 65,
+      "relevant_kept": 0,
+      "relevant_notes": 20,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 108,
+    "name": "better",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 54,
+      "ask": 11,
+      "available": 19,
+      "empty": 1,
+      "filed": 42,
+      "hits": 19,
+      "notes": 65,
+      "relevant_kept": 0,
+      "relevant_notes": 26,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 108,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 51,
+      "ask": 6,
+      "available": 19,
+      "empty": 0,
+      "filed": 39,
+      "hits": 18,
+      "notes": 57,
+      "relevant_kept": 0,
+      "relevant_notes": 23,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 108,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 56,
+      "ask": 11,
+      "available": 19,
+      "empty": 0,
+      "filed": 41,
+      "hits": 19,
+      "notes": 67,
+      "relevant_kept": 0,
+      "relevant_notes": 21,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 108,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 59,
+      "ask": 9,
+      "available": 19,
+      "empty": 0,
+      "filed": 41,
+      "hits": 19,
+      "notes": 68,
+      "relevant_kept": 0,
+      "relevant_notes": 24,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 3,
+    "index": 108,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 48,
+      "ask": 8,
+      "available": 19,
+      "empty": 0,
+      "filed": 39,
+      "hits": 18,
+      "notes": 56,
+      "relevant_kept": 0,
+      "relevant_notes": 19,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 3,
+    "index": 108,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 57,
+      "ask": 9,
+      "available": 19,
+      "empty": 0,
+      "filed": 39,
+      "hits": 18,
+      "notes": 66,
+      "relevant_kept": 0,
+      "relevant_notes": 22,
+      "texts": 43,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 3,
+    "index": 108,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.03410296784574023,
+      "review": 0.03410296784574023
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 26,
+      "hits": 6,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 93,
+    "name": "base",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 34,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 27,
+      "hits": 6,
+      "notes": 35,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 93,
+    "name": "base",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 32,
+      "ask": 1,
+      "available": 6,
+      "empty": 1,
+      "filed": 25,
+      "hits": 6,
+      "notes": 33,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 93,
+    "name": "base",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 26,
+      "ask": 1,
+      "available": 6,
+      "empty": 1,
+      "filed": 24,
+      "hits": 6,
+      "notes": 27,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 93,
+    "name": "base",
+    "scores": {
+      "previous": 0.18144398905868486,
+      "review": 0.2954155385300594
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 1,
+      "available": 6,
+      "empty": 1,
+      "filed": 26,
+      "hits": 6,
+      "notes": 29,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 93,
+    "name": "base",
+    "scores": {
+      "previous": 0.2946001590360344,
+      "review": 0.2954155385300594
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 25,
+      "hits": 5,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 93,
+    "name": "base",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 38,
+      "available": 6,
+      "empty": 0,
+      "filed": 27,
+      "hits": 5,
+      "notes": 38,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 93,
+    "name": "better",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 42,
+      "ask": 1,
+      "available": 6,
+      "empty": 1,
+      "filed": 27,
+      "hits": 6,
+      "notes": 43,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 93,
+    "name": "better",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "available": 6,
+      "empty": 0,
+      "filed": 28,
+      "hits": 6,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 93,
+    "name": "better",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 25,
+      "hits": 6,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 93,
+    "name": "better",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 27,
+      "hits": 6,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 93,
+    "name": "better",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 41,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 27,
+      "hits": 6,
+      "notes": 42,
+      "relevant_kept": 0,
+      "relevant_notes": 11,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 93,
+    "name": "better",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 27,
+      "hits": 6,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 93,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 36,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 29,
+      "hits": 6,
+      "notes": 37,
+      "relevant_kept": 0,
+      "relevant_notes": 9,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 93,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 35,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 29,
+      "hits": 6,
+      "notes": 36,
+      "relevant_kept": 0,
+      "relevant_notes": 7,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 93,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "terse"
+  },
+  {
+    "counts": {
+      "aside": 27,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 24,
+      "hits": 6,
+      "notes": 28,
+      "relevant_kept": 0,
+      "relevant_notes": 8,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 1,
+    "fold": 4,
+    "index": 93,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 28,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 26,
+      "hits": 6,
+      "notes": 29,
+      "relevant_kept": 0,
+      "relevant_notes": 6,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 2,
+    "fold": 4,
+    "index": 93,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "eager"
+  },
+  {
+    "counts": {
+      "aside": 30,
+      "ask": 1,
+      "available": 6,
+      "empty": 0,
+      "filed": 26,
+      "hits": 6,
+      "notes": 31,
+      "relevant_kept": 0,
+      "relevant_notes": 10,
+      "texts": 31,
+      "unread": 0
+    },
+    "draw": 3,
+    "fold": 4,
+    "index": 93,
+    "name": "diagnostic",
+    "scores": {
+      "previous": 0.2954155385300594,
+      "review": 0.2954155385300594
+    },
+    "style": "eager"
+  }
+]

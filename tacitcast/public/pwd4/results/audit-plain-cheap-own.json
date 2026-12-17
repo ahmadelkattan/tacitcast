@@ -1,0 +1,104 @@
+{
+ "folder": "plain-cheap",
+ "world": "own",
+ "tasks": 45,
+ "texts": {
+  "true": 487,
+  "look_alike": 1125
+ },
+ "texts_with_a_note": {
+  "true": 316,
+  "look_alike": 412
+ },
+ "notes": {
+  "true": 348,
+  "look_alike": 495
+ },
+ "share_of_texts_with_a_note": {
+  "true": 0.648870636550308,
+  "look_alike": 0.3662222222222222
+ },
+ "fields": {
+  "subject_words": {
+   "filled": 842,
+   "copied": 799,
+   "copied_loose": 809,
+   "share_copied": 0.9489311163895487,
+   "share_copied_loose": 0.9608076009501187
+  },
+  "claim_words": {
+   "filled": 843,
+   "copied": 811,
+   "copied_loose": 825,
+   "share_copied": 0.9620403321470937,
+   "share_copied_loose": 0.9786476868327402
+  },
+  "topic_words": {
+   "filled": 843,
+   "copied": 414,
+   "copied_loose": 509,
+   "share_copied": 0.49110320284697506,
+   "share_copied_loose": 0.6037959667852907
+  },
+  "start_words": {
+   "filled": 589,
+   "copied": 529,
+   "copied_loose": 529,
+   "share_copied": 0.8981324278438031,
+   "share_copied_loose": 0.8981324278438031
+  },
+  "end_words": {
+   "filled": 336,
+   "copied": 316,
+   "copied_loose": 316,
+   "share_copied": 0.9404761904761905,
+   "share_copied_loose": 0.9404761904761905
+  },
+  "length_words": {
+   "filled": 242,
+   "copied": 239,
+   "copied_loose": 241,
+   "share_copied": 0.987603305785124,
+   "share_copied_loose": 0.9958677685950413
+  },
+  "size_words": {
+   "filled": 146,
+   "copied": 143,
+   "copied_loose": 143,
+   "share_copied": 0.9794520547945206,
+   "share_copied_loose": 0.9794520547945206
+  },
+  "text_date_words": {
+   "filled": 401,
+   "copied": 399,
+   "copied_loose": 401,
+   "share_copied": 0.9950124688279302,
+   "share_copied_loose": 1.0
+  }
+ },
+ "what": {
+  "stops": 149,
+  "higher": 223,
+  "lower": 149,
+  "readings_drift_up": 22,
+  "readings_wrong": 163,
+  "event": 98,
+  "level": 19,
+  "limit": 11,
+  "readings_drift_down": 9
+ },
+ "status": {
+  "scheduled": 141,
+  "happened": 611,
+  "possible": 87,
+  "cancelled": 4
+ },
+ "subject_named": {
+  "true": 340,
+  "look_alike": 398
+ },
+ "subject_not_in_text": {
+  "true": 3,
+  "look_alike": 12
+ }
+}

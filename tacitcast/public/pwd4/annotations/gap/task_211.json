@@ -1,0 +1,19 @@
+{"task": "task_211", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_7768", "quote": "led to a critical spike in active utilization during these time-sensitive requests"},
+     {"doc": "doc_7767", "quote": "The degraded instruction scheduling ultimately created a specific bottleneck that manifested under this increased load"}
+   ],
+   "start": [
+     {"doc": "doc_7769", "quote": "from 2025-10-06 16:40:00", "form": "iso"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_7769", "quote": "to 2025-10-06 16:50:00", "form": "end"},
+     {"doc": "doc_7769", "quote": "during the final ten-minute window", "form": "length"},
+     {"doc": "doc_7770", "quote": "exclusively within the final ten-minute window of operation", "form": "length"}
+   ],
+   "size": [],
+   "start_needs": "none",
+   "notes": "Only doc_7769 states the 16:40:00 start and 16:50:00 end with dates; the ten-minute length is in docs 7769 and 7770; size is empty because value is null."
+  }
+]}

@@ -1,0 +1,71 @@
+{
+ "seed": 20261213,
+ "pairs": 250,
+ "skipped": 0,
+ "true against wrong": {
+  "three days ending on it": {
+   "arbiter": {
+    "neither": 155,
+    "first stands": 95
+   },
+   "no arbiter": {
+    "neither": 250
+   }
+  },
+  "three days around it": {
+   "arbiter": {
+    "neither": 165,
+    "first stands": 85
+   },
+   "no arbiter": {
+    "neither": 250
+   }
+  },
+  "five days around it": {
+   "arbiter": {
+    "neither": 149,
+    "first stands": 100,
+    "second stands": 1
+   },
+   "no arbiter": {
+    "neither": 250
+   }
+  }
+ },
+ "both wrong": {
+  "three days ending on it": {
+   "arbiter": {
+    "neither": 235,
+    "first stands": 14,
+    "second stands": 1
+   },
+   "no arbiter": {
+    "neither": 250
+   }
+  },
+  "three days around it": {
+   "arbiter": {
+    "neither": 232,
+    "first stands": 12,
+    "second stands": 6
+   },
+   "no arbiter": {
+    "neither": 250
+   }
+  },
+  "five days around it": {
+   "arbiter": {
+    "neither": 232,
+    "first stands": 15,
+    "second stands": 3
+   },
+   "no arbiter": {
+    "neither": 250
+   }
+  }
+ },
+ "true note alone": {
+  "not unusual in the history": 141,
+  "applied": 109
+ }
+}

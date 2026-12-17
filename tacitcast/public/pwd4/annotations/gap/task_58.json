@@ -1,0 +1,39 @@
+{"task": "task_58", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_2156", "quote": "This specific interval (01:09:00 to 02:05:00 inclusive) accounts for the primary mechanical disruption between the converter and the storage buffer lasting nearly one hour"},
+   {"doc": "doc_2155", "quote": "the affected intervals where these synchronization failures occur are identified as 01:09:00–02:05:00 and 03:27:00–04:17:00 (both inclusive)"}
+  ],
+  "start": [
+   {"doc": "doc_2156", "quote": "The initial phase of the failure began at 01:09:00 and concluded at 02:05:00", "form": "partial"},
+   {"doc": "doc_2156", "quote": "Date: 2025-10-10", "form": "partial"},
+   {"doc": "doc_2157", "quote": "01:09:00 – 02:05:00: The first phase of synchronization failure occurred", "form": "partial"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_2156", "quote": "concluded at 02:05:00", "form": "end"},
+   {"doc": "doc_2155", "quote": "identified as 01:09:00–02:05:00 and 03:27:00–04:17:00 (both inclusive)", "form": "end"},
+   {"doc": "doc_2157", "quote": "This disruption lasted nearly one hour", "form": "length"}
+  ],
+  "size": [],
+  "start_needs": "document date",
+  "notes": "Window 01:09:00 to 02:05:00 on 2025-10-10, inclusive. The date is the doc_2156 header date. The length is approximate ('nearly one hour'; the clock span is 56 minutes). value is null, so size is empty."
+ },
+ {"k": 1,
+  "event": [
+   {"doc": "doc_2158", "quote": "The secondary logging window, specifically from 03:27:00 to 04:17:00 inclusive, was disrupted"},
+   {"doc": "doc_2157", "quote": "03:27:00 – 04:17:00: A logic flaw re-emerged after the stable period to disrupt a secondary logging window"}
+  ],
+  "start": [
+   {"doc": "doc_2157", "quote": "03:27:00 – 04:17:00: A logic flaw re-emerged after the stable period", "form": "partial"},
+   {"doc": "doc_2158", "quote": "specifically from 03:27:00 to 04:17:00 inclusive", "form": "partial"},
+   {"doc": "doc_2157", "quote": "Date: 2025-10-10", "form": "partial"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_2158", "quote": "specifically from 03:27:00 to 04:17:00 inclusive", "form": "end"},
+   {"doc": "doc_2155", "quote": "03:27:00–04:17:00 (both inclusive)", "form": "end"}
+  ],
+  "size": [],
+  "start_needs": "document date",
+  "notes": "Window 03:27:00 to 04:17:00 on 2025-10-10, inclusive. The date is the doc_2157 header date. No document states the length. value is null, so size is empty."
+ }
+]}

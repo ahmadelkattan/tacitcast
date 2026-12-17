@@ -1,0 +1,13 @@
+{
+ "tasks": 133,
+ "verifier": {
+  "n": 2340,
+  "positives": 693
+ },
+ "routing": {
+  "n": 2616,
+  "positives": 726
+ },
+ "digest": "4f95fb9323395428b68e1b34bdb01eb7a483ad57669ab5ff1dc7d443cf447adb",
+ "note": "PWD3's verifier and routing score, refitted on the unlocked tasks only with PWD3's own code"
+}

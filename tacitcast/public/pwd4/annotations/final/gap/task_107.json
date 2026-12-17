@@ -1,0 +1,29 @@
+{
+  "task": "task_107",
+  "changes": [
+    {
+      "k": 0,
+      "event": [
+        {"doc": "doc_3911", "quote": "The measured throughput on the arterial road is currently one-fifth of the anticipated seasonal volume"},
+        {"doc": "doc_3910", "quote": "the reduction in capacity directly results in the observed 20.0% traffic level"},
+        {"doc": "doc_3912", "quote": "Heavy traffic conditions are building at this timestamp"}
+      ],
+      "start": [
+        {"doc": "doc_3912", "quote": "initial start time of 2024-01-18 06:00:00", "form": "iso"},
+        {"doc": "doc_3911", "quote": "This congestion pattern initiated at 06:00:00 on January 18th", "form": "calendar"},
+        {"doc": "doc_3912", "quote": "DATE: January 18th", "form": "partial"}
+      ],
+      "end_or_length": [
+        {"doc": "doc_3912", "quote": "The total duration of the traffic effects is 300 minutes (5 hours)", "form": "length"},
+        {"doc": "doc_3912", "quote": "persisted for a total duration of 300 minutes", "form": "length"}
+      ],
+      "size": [
+        {"doc": "doc_3910", "quote": "observed 20.0% traffic level", "form": "literal"},
+        {"doc": "doc_3911", "quote": "one-fifth of the anticipated seasonal volume", "form": "reworded"},
+        {"doc": "doc_3910", "quote": "settled at one-fifth of the anticipated seasonal volume", "form": "reworded"}
+      ],
+      "start_needs": "none",
+      "notes": "The 06:00:00 start on 2024-01-18 and the 300-minute (5 hour) duration are stated, and the 20 percent level is given as 20.0% and one-fifth. No end time is given and the log was still open at its last update."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{"task": "task_173", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_6421", "quote": "the prolonged presence of people in the area surrounding The Linear Block led to an immediate and increased need for physical currency"},
+     {"doc": "doc_6420", "quote": "a significant surge in physical presence recorded within the municipal service area"},
+     {"doc": "doc_6423", "quote": "the volume of fiscal exits far exceeds typical operational norms"}
+   ],
+   "start": [
+     {"doc": "doc_6414", "quote": "scheduled to commence at 00:00 hours on November 12, 1996", "form": "calendar"},
+     {"doc": "doc_6420", "quote": "began at 1996-11-12 00:00:00", "form": "iso"},
+     {"doc": "doc_6421", "quote": "Event Start: 1996-11-12 00:00:00", "form": "iso"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_6420", "quote": "a specific calendar period ending 1996-11-15", "form": "end"},
+     {"doc": "doc_6421", "quote": "Event Duration: 4 Days (Ending 1996-11-15)", "form": "length"},
+     {"doc": "doc_6414", "quote": "designed to span a continuous interval of exactly ninety-six hours", "form": "length"}
+   ],
+   "size": [
+     {"doc": "doc_6421", "quote": "the daily volume of completed cash withdrawals reached approximately three times the usual levels recorded for this terminal", "form": "literal"},
+     {"doc": "doc_6423", "quote": "the total count of completed debits reached 300% of the standard expected value for this unit", "form": "literal"}
+   ],
+   "start_needs": "none",
+   "notes": "The 1996-11-12 00:00 start appears in docs 6414, 6420 and 6421, the four-day (96-hour) length in 6414, 6420 and 6421, and the 3x level in 6421 and 6423 (300%)."
+  }
+]}

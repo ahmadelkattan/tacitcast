@@ -1,0 +1,32 @@
+# Names refer to the public tables in docs/schema.md. Match by day and SKU
+# unless noted. The billing link uses dispatch_date, not the posting day.
+stages:
+  suppliers:
+    owners: {All: buyer}
+    figures: [receipts.ordered_kits, receipts.kits]
+  plant:
+    owners: {All: plant}
+    figures: [production_plan.planned_cases, production.planned_cases, production.cases, production.downtime_minutes]
+  central:
+    owners: {All: warehouse}
+    figures: [stock.cases, stock.shipped, stock.received]
+    site: Central
+  planning:
+    owners: {All: planner}
+    figures: [allocations.cases]
+  depots:
+    owners: {North: warehouse, South: warehouse, East: warehouse, West: warehouse}
+    figures: [stock.cases, stock.unfilled, dispatches.cases]
+  retail:
+    owners: {North: rep_nw, South: rep_se, East: rep_se, West: rep_nw}
+    figures: [orders.cases, dispatches.sales]
+  billing:
+    owners: {All: finance}
+    figures: [invoices.cases]
+links:
+  - {from: suppliers, to: plant, table: receipts, key: material}
+  - {from: plant, to: central, table: production, key: sku}
+  - {from: planning, to: depots, table: allocations, key: depot}
+  - {from: central, to: depots, table: dispatches, kind: replenishment, key: destination, plan: allocations}
+  - {from: depots, to: retail, table: dispatches, kind: sale, key: destination, demand: orders}
+  - {from: retail, to: billing, table: invoices, key: customer, date: dispatch_date}

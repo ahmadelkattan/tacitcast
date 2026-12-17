@@ -1,0 +1,26 @@
+{"task": "task_135", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_5037", "quote": "activating high-intensity cooling protocols due to soaring ambient temperatures"},
+     {"doc": "doc_5038", "quote": "Residential and commercial units are operating localized HVAC and air conditioning equipment beyond normal thresholds"},
+     {"doc": "doc_5035", "quote": "residential HVAC demand caused electricity consumption to reach 3x baseline levels during this interval"}
+   ],
+   "start": [
+     {"doc": "doc_5038", "quote": "TIMEFRAME: 2013-12-19 00:00:00", "form": "iso"},
+     {"doc": "doc_5039", "quote": "PERIOD: 2013-12-19 00:00:00", "form": "iso"},
+     {"doc": "doc_5040", "quote": "specifically within the 00:00 to 01:00 temporal slot on December 19", "form": "calendar"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_5044", "quote": "Isolating the sixty-minute period after midnight", "form": "length"},
+     {"doc": "doc_5035", "quote": "Reporting Period: 00:00 - 01:00", "form": "end"},
+     {"doc": "doc_5037", "quote": "between 00:00 and 01:00", "form": "end"}
+   ],
+   "size": [
+     {"doc": "doc_5035", "quote": "reach 3x baseline levels during this interval", "form": "literal"},
+     {"doc": "doc_5036", "quote": "a realized 3x increase in electricity consumption relative to the standard baseline for this hour", "form": "literal"},
+     {"doc": "doc_5038", "quote": "has reached 3x the baseline load", "form": "literal"}
+   ],
+   "start_needs": "none",
+   "notes": "Start at 00:00 on 2013-12-19 and the one-hour window are stated in several Port Solas heat docs; the 7x figures in docs 5029-5033, 5046 and 5047 concern neighbouring areas or counterfactuals and were not used as size."
+  }
+]}

@@ -1,0 +1,38 @@
+{"task": "task_44", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_1624", "quote": "This 32-minute window was characterized by a specific error that directly impacted the quality of the sensor output"},
+   {"doc": "doc_1623", "quote": "resulted in the error state observed during the initial data acquisition window"}
+  ],
+  "start": [
+   {"doc": "doc_1623", "quote": "On 2025-10-10, the Arbor Ridge Facility experienced a significant disruption to its data acquisition process. The failure window is confirmed between 00:50:00 and 01:22:00", "form": "calendar"},
+   {"doc": "doc_1624", "quote": "On 2025-10-10, a significant data acquisition disruption was documented. The duration of this incident occurred between 00:50:00 and 01:22:00", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_1623", "quote": "between 00:50:00 and 01:22:00", "form": "end"},
+   {"doc": "doc_1624", "quote": "between 00:50:00 and 01:22:00", "form": "end"},
+   {"doc": "doc_1624", "quote": "This 32-minute window", "form": "length"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Window 00:50:00 to 01:22:00 on 2025-10-10, inclusive. Date and clock time are in one quote. value is null, so size is empty."
+ },
+ {"k": 1,
+  "event": [
+   {"doc": "doc_1626", "quote": "a secondary period of instability affects the output beginning at 01:58:00 and ending at 02:29:00"},
+   {"doc": "doc_1625", "quote": "Diagnostic logs indicate that the software malfunctioned again during this timeframe"}
+  ],
+  "start": [
+   {"doc": "doc_1625", "quote": "Start: 01:58:00", "form": "partial"},
+   {"doc": "doc_1626", "quote": "beginning at 01:58:00", "form": "partial"},
+   {"doc": "doc_1632", "quote": "Date: October 10", "form": "partial"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_1626", "quote": "ending at 02:29:00", "form": "end"},
+   {"doc": "doc_1625", "quote": "End: 02:29:00", "form": "end"}
+  ],
+  "size": [],
+  "start_needs": "join",
+  "notes": "Window 01:58:00 to 02:29:00, inclusive. The date comes from the doc_1632 header and the clock times from doc_1625 and doc_1626. No document states the length. value is null, so size is empty."
+ }
+]}

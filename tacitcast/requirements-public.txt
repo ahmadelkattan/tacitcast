@@ -1,0 +1,6 @@
+-r requirements.txt
+# Only needed to read the optional retail panel.
+pyarrow==26.0.1
+# Optional model comparison. Use the isolated Python 3.12 environment in
+# docs/public-data.md. Keep the retail-only install independent of Torch.
+# uv pip install torch==2.11.0 chronos-forecasting==2.3.2 transformers==4.57.6 timesfm==2.0.2 tirex-ts==1.4.2

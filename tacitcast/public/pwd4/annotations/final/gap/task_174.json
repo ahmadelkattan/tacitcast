@@ -1,0 +1,24 @@
+{
+ "task": "task_174",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_6449", "quote": "the module has been taken offline"},
+    {"doc": "doc_6452", "quote": "the total cessation of all outbound data packet transmissions from the module"},
+    {"doc": "doc_6454", "quote": "zeroed-out numerical readings appearing in the system records"}
+   ],
+   "start": [
+    {"doc": "doc_6451", "quote": "The official downtime is scheduled between 08:00 and 14:00 on January 18, 2024", "form": "calendar"},
+    {"doc": "doc_6450", "quote": "**Official System Downtime:** January 18, 2024", "form": "partial"},
+    {"doc": "doc_6450", "quote": "**Scheduled Window:** 08:00 – 14:00", "form": "partial"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_6451", "quote": "between 08:00 and 14:00 on January 18, 2024", "form": "end"}
+   ],
+   "size": [],
+   "start_needs": "none",
+   "notes": "doc_6451 states the maintenance window from 08:00 to 14:00 on January 18, 2024 in one sentence, which covers both the start and the end. The window is described as a scheduled downtime, and no document says the 14:00 reading is inclusive. The zero readings are described in doc_6454 and doc_6455, and value is null for this change, so no size witnesses were given."
+  }
+ ]
+}

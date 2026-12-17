@@ -1,0 +1,441 @@
+{
+ "date": "2026-12-14",
+ "rule": "Written and committed before the locked check set is opened. Every locked step of public.pwd4.final stops when a listed file differs, unless the change is entered under amendments with its reason.",
+ "primary": "strict-r7",
+ "headline": "share of the supplied stack's gain in the primary world after two asking rounds, with the zero-question figure beside it; and the same as a share of the fair ceiling's gain (the final loop on true texts at zero questions)",
+ "record": {
+  "subject": true,
+  "votes": true,
+  "confirm": 2.0,
+  "clear": 3.0,
+  "mask_cap": 0.5,
+  "hint": true,
+  "asks": 2,
+  "check": true,
+  "worth": 0.02,
+  "closed_ends": false,
+  "history": true,
+  "answers": true,
+  "season": false,
+  "past_alone": true,
+  "one_off": true,
+  "rare": 0.1,
+  "apart": false,
+  "shapes": true,
+  "spans": true,
+  "shares": true,
+  "real": true,
+  "restated": true,
+  "belief": 0.0,
+  "parts": true,
+  "arbiter": true,
+  "wary": true,
+  "when": false,
+  "maybe": true,
+  "settled": false,
+  "weigh": false
+ },
+ "files": {
+  "loop/__init__.py": "db18dd3f67e914cebb1f4727d547fae82157686ae9ab0f11b53d799392e78980",
+  "loop/amount.py": "220969961c628f12297f8aeb26c197d7885095b8180f3497727c2225469916e4",
+  "loop/ask.py": "4f3d5e65f07320035638b2ca286a817c99b3a458a503a7e109b791a384e7f2a3",
+  "loop/clock.py": "b3a607297df68655e00ebfc0b8e155bbc7fd14126d3601fbee7ca3406bd063d4",
+  "loop/close.py": "7c47a76044fc5f4a0c775ec9edf005a2deea263287343d53949212e8904e1e7a",
+  "loop/detect.py": "9ff25a800f465ce370e96d7d71797fe3793482e1650652194d8097b72413c21d",
+  "loop/extract.py": "7b98619f3edf0540b5f8a7e59ae10112bd5ca5469c5e0fe7076f24b16576dfc7",
+  "loop/form.py": "13674f7b7723cb2ed3f7b4a70fc9cab281cd0753e071612c27beb1fcf65dd6b0",
+  "loop/ledger.py": "bc1d776123bb693e94a887614ed4b8eaaf3bff1e2d6b8e9079c273c2af92fd24",
+  "loop/policy.py": "31ef83ec4f6ac46e345791ad3af273c6f4e5694367bdd0cda59a3cff708e6f9f",
+  "loop/search.py": "d6f68d9b0dd7ec2bfaa51d6f4c0b11e010f9944bcfaa0f273f404f42d8cfdde5",
+  "loop/types.py": "9468dea9c64b462a933081aa77a4430f6704e028bc3e0d85d85b9b6a2cde5a07",
+  "loop/verify.py": "4272be4860b6bf0aa311da386f0c820749935f6b948502ec3ebffc0c2c4cec25",
+  "loop/when.py": "fbafa9f8df5d1147c787bcdb3830f9e0a9cff71af093d6e365773dfa2d65e9dd",
+  "public/pwd4/assistant.py": "fec95d1f18366ef737b74884d8a5e028997b44aa0ba071060c913d6ac6d771dd",
+  "public/pwd4/person.py": "1a1f861031058e7d495a4be441d3377a8ae8e5d99bbf26f1c50e41b2c2968668",
+  "public/pwd4/listen.py": "157d76effdff51dc272512ed14b19d5bae5ec6adaef96f8ddd2dcef179aedf0f",
+  "public/pwd4/io.py": "48c2043824e2e8d1ed1aefb56f9a46416eb176c0d7d97b7cca85d24da19a02c1",
+  "public/pwd4/stream.py": "08228781330c6898d9876873822f69a20092e6c8a374a8b36a0620753409d85e",
+  "public/pwd4/pooled.py": "06bb7e6b5cb46f972a277ce32ab9985a39fc5bb9433450c17c4914460f599a5a",
+  "public/pwd4/old.py": "cc656fd6d7274440b965ed547dfdba678883f1606ba703639258b04b74dbcb27",
+  "public/pwd4/fit.py": "906050d7704fab1ce876041080a285094f4f7d55b217c9f6dfa6cec7340dc91f",
+  "public/pwd4/study.py": "c2585f7c6e1293547bb875b8e45d11959b42073d9784ef32aa26a0c3e6ab4a7b",
+  "public/pwd4/judge.py": "66bfb9b001b2da105351f6ff06779062d01a7cb2686a96b6aefd0d8282827365",
+  "public/pwd4/lock.py": "107779a6456e7b5d3ca97cea3d540b77f71ba70bce2ceec9c505397846cfd929",
+  "public/pwd4/locked.json": "b6566d3f9b231b94bb62897acd33ea16fb50b57996e61ac90aa9c3694ca60277",
+  "public/pwd4/final.py": "fdacef9074cfb5ee91f770c178721e914df0150181baa44c77ba5b516200933b"
+ },
+ "arms": {
+  "strict-r7": {
+   "world": "strict",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true
+  },
+  "own-r7": {
+   "world": "own",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true
+  },
+  "true-r7": {
+   "world": "true",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true
+  },
+  "pooled-r7": {
+   "world": "pooled",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true
+  },
+  "own-r1": {
+   "world": "own",
+   "rules": "one_off=0,shapes=0,spans=0,shares=0,real=0,restated=0,parts=0,arbiter=0,wary=0,maybe=0",
+   "rounds": 0,
+   "strong_person": false,
+   "answer_tool": false
+  },
+  "own-r2": {
+   "world": "own",
+   "rules": "one_off=0,shapes=0,spans=0,shares=0,real=0,restated=0,parts=0,arbiter=0,wary=0,maybe=0",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": false
+  },
+  "own-r3": {
+   "world": "own",
+   "rules": "shapes=0,spans=0,shares=0,real=0,restated=0,parts=0,arbiter=0,wary=0,maybe=0",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": false
+  },
+  "own-r4": {
+   "world": "own",
+   "rules": "real=0,restated=0,parts=0,arbiter=0,wary=0,maybe=0",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": false
+  },
+  "own-r5": {
+   "world": "own",
+   "rules": "parts=0,arbiter=0,wary=0,maybe=0",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": false
+  },
+  "own-r6": {
+   "world": "own",
+   "rules": "maybe=0",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true
+  },
+  "strict-r7-terse": {
+   "world": "strict",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true,
+   "habit": "terse"
+  },
+  "strict-r7-eager": {
+   "world": "strict",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true,
+   "habit": "eager"
+  },
+  "strict-r7-other": {
+   "world": "strict",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true,
+   "model": "other"
+  },
+  "strict-r7-strong": {
+   "world": "strict",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true,
+   "model": "strong",
+   "rows": "third"
+  },
+  "strict-r7-plain-third": {
+   "world": "strict",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true,
+   "rows": "third"
+  },
+  "strict-r7-silent": {
+   "world": "strict",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true,
+   "silent": 0.3
+  },
+  "strict-r7-careless": {
+   "world": "strict",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r7-confused": {
+   "world": "strict",
+   "rules": "",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true,
+   "confused": 0.2
+  },
+  "own-r7-half": {
+   "world": "own",
+   "rules": "belief=0.5",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true
+  },
+  "own-r7-when": {
+   "world": "own",
+   "rules": "when=1",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true
+  },
+  "strict-r8-settled": {
+   "world": "strict",
+   "rules": "settled=1",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true
+  },
+  "strict-r8-settled-careless": {
+   "world": "strict",
+   "rules": "settled=1",
+   "rounds": 2,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r8-settled-confused": {
+   "world": "strict",
+   "rules": "settled=1",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true,
+   "confused": 0.2
+  },
+  "strict-r8-weigh": {
+   "world": "strict",
+   "rules": "weigh=1",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true
+  },
+  "strict-r8-weigh-careless": {
+   "world": "strict",
+   "rules": "weigh=1",
+   "rounds": 2,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r8-weigh-confused": {
+   "world": "strict",
+   "rules": "weigh=1",
+   "rounds": 2,
+   "strong_person": true,
+   "answer_tool": true,
+   "confused": 0.2
+  },
+  "strict-r7-no-votes": {
+   "world": "strict",
+   "rules": "votes=0",
+   "rounds": 0,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r7-one-text": {
+   "world": "strict",
+   "rules": "confirm=1",
+   "rounds": 0,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r7-no-subject": {
+   "world": "strict",
+   "rules": "subject=0",
+   "rounds": 0,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r7-no-history": {
+   "world": "strict",
+   "rules": "history=0",
+   "rounds": 0,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r7-no-one-off": {
+   "world": "strict",
+   "rules": "one_off=0",
+   "rounds": 0,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r7-no-arbiter": {
+   "world": "strict",
+   "rules": "arbiter=0",
+   "rounds": 0,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r7-no-hint": {
+   "world": "strict",
+   "rules": "hint=0",
+   "rounds": 0,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r7-two-for-faults": {
+   "world": "strict",
+   "rules": "past_alone=0",
+   "rounds": 0,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r7-season": {
+   "world": "strict",
+   "rules": "season=1",
+   "rounds": 0,
+   "strong_person": false,
+   "answer_tool": true
+  },
+  "strict-r7-rare20": {
+   "world": "strict",
+   "rules": "rare=0.2",
+   "rounds": 0,
+   "strong_person": false,
+   "answer_tool": true
+  }
+ },
+ "comparisons": [
+  [
+   "primary after asking, against TimesFM",
+   "timesfm",
+   "strict-r7:asked2"
+  ],
+  [
+   "primary at zero questions, against TimesFM",
+   "timesfm",
+   "strict-r7:zero"
+  ],
+  [
+   "primary after asking, against the supplied stack",
+   "supplied_stack",
+   "strict-r7:asked2"
+  ],
+  [
+   "what asking adds in the primary world",
+   "strict-r7:zero",
+   "strict-r7:asked2"
+  ],
+  [
+   "what look-alike texts cost at zero questions",
+   "true-r7:zero",
+   "own-r7:zero"
+  ],
+  [
+   "new loop against PWD3's listener on the same pooled search, no asking",
+   "pwd3_listener_refit:stopped",
+   "pooled-r7:zero"
+  ],
+  [
+   "new loop on the pooled search against open search, no asking",
+   "pwd3_open_search:stopped",
+   "pooled-r7:zero"
+  ],
+  [
+   "new loop against PWD3's reader on the same true texts, no asking",
+   "pwd3_reader_true_texts:stopped",
+   "true-r7:zero"
+  ],
+  [
+   "terse assistant against the plain one, after asking",
+   "strict-r7:asked2",
+   "strict-r7-terse:asked2"
+  ],
+  [
+   "eager assistant against the plain one, after asking",
+   "strict-r7:asked2",
+   "strict-r7-eager:asked2"
+  ],
+  [
+   "other model family against the plain assistant, after asking",
+   "strict-r7:asked2",
+   "strict-r7-other:asked2"
+  ],
+  [
+   "strong assistant against the plain one on the same third, after asking",
+   "strict-r7-plain-third:asked2",
+   "strict-r7-strong:asked2"
+  ],
+  [
+   "strong assistant against the plain one on the same third, zero questions",
+   "strict-r7-plain-third:zero",
+   "strict-r7-strong:zero"
+  ],
+  [
+   "a person silent on 30% of questions against the careful one",
+   "strict-r7:asked2",
+   "strict-r7-silent:asked2"
+  ],
+  [
+   "asking a careless person against not asking",
+   "strict-r7:zero",
+   "strict-r7-careless:asked2"
+  ],
+  [
+   "asking a confused person against not asking",
+   "strict-r7:zero",
+   "strict-r7-confused:asked2"
+  ],
+  [
+   "round 8, dropped: a bare no does not remove an agreed claim; careful person",
+   "strict-r7:asked2",
+   "strict-r8-weigh:asked2"
+  ],
+  [
+   "the same rule with a careless person",
+   "strict-r7-careless:asked2",
+   "strict-r8-weigh-careless:asked2"
+  ],
+  [
+   "the same rule with a confused person",
+   "strict-r7-confused:asked2",
+   "strict-r8-weigh-confused:asked2"
+  ],
+  [
+   "round 8, dropped: agreed claims are not put to the person; careful person",
+   "strict-r7:asked2",
+   "strict-r8-settled:asked2"
+  ]
+ ],
+ "human_draft": {
+  "world": "pooled",
+  "rules": "",
+  "rounds": 0,
+  "habit": "plain",
+  "model": "cheap"
+ },
+ "amendments": []
+}

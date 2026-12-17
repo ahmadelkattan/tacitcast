@@ -1,0 +1,26 @@
+{
+ "task": "task_184",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_6782", "quote": "An internal irregularity has manifested as an unplanned malfunction of the sensing hardware"},
+    {"doc": "doc_6783", "quote": "the system malfunction produced an altered signal output"},
+    {"doc": "doc_6784", "quote": "the system accumulated a sequence of high-value readings"}
+   ],
+   "start": [
+    {"doc": "doc_6783", "quote": "Date: January 16, 2024", "form": "partial"},
+    {"doc": "doc_6783", "quote": "Observation Start: 06:00:00", "form": "partial"},
+    {"doc": "doc_6784", "quote": "Monitoring Period: 06:00:00 – 07:00:00", "form": "partial"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_6783", "quote": "Duration: 01:00:00", "form": "length"},
+    {"doc": "doc_6784", "quote": "observed within the one-hour window", "form": "length"},
+    {"doc": "doc_6783", "quote": "Observation End: 07:00:00", "form": "end"}
+  ],
+   "size": [],
+   "start_needs": "join",
+   "notes": "The date (January 16, 2024) and the 06:00:00 start are given on separate lines of doc_6783 and doc_6784, so no single quote holds both. No document says the readings should be ignored or describes a correction method, so the 'bad readings to be ignored' part of the reference is not stated directly; the documents only describe the malfunction and the high-value or altered readings. doc_6780 lists a separate 17:12 anomaly on the same unit, which is a different time and was not used."
+  }
+ ]
+}

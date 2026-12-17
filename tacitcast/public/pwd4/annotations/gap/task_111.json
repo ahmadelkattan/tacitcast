@@ -1,0 +1,9 @@
+{"task": "task_111", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_4030", "quote": "a multi-vehicle collision occurring on the primary thoroughfare of Connector Route R-14"}, {"doc": "doc_4031", "quote": "several lanes on Route 47 are currently impassable"}],
+   "start": [{"doc": "doc_4030", "quote": "At 2024-04-11 17:00:00", "form": "iso"}],
+   "end_or_length": [{"doc": "doc_4034", "quote": "scheduled for conclusion at 23:00:00", "form": "end"}, {"doc": "doc_4034", "quote": "projected to persist for a full six-hour block", "form": "length"}],
+   "size": [{"doc": "doc_4032", "quote": "limited to 20% of the baseline vehicle count per hour", "form": "literal"}, {"doc": "doc_4033", "quote": "the remaining open passage is operating at one-fifth of standard hourly vehicle capacity", "form": "reworded"}, {"doc": "doc_4034", "quote": "an 80% reduction in normal traffic flow capacity", "form": "computed"}],
+   "start_needs": "none",
+   "notes": "Start is in doc_4030 with the full date and time; end (23:00:00) and six-hour length are both in doc_4034; size is 20% in doc_4032, one-fifth in doc_4033, and an 80% reduction in doc_4034 that needs subtraction."}
+]}

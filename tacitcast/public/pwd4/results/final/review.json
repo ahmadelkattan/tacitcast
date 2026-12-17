@@ -1,0 +1,1421 @@
+{
+ "note": "Asked for by the cold review and read after the one locked scoring. Not frozen comparisons: they describe the result and test nothing.",
+ "unit": "points: 100 is the supplied stack's whole gain over TimesFM on that set",
+ "where_the_stack_gain_is": {
+  "locked": {
+   "tasks": 66,
+   "tasks_where_the_stack_changes_nothing": 41,
+   "tasks_where_the_stack_is_better": 19,
+   "tasks_where_the_stack_is_worse": 6,
+   "blocks": 28,
+   "blocks_where_the_stack_gains": 9,
+   "blocks_where_the_stack_loses": 4,
+   "distinct_timesfm_scores": 38,
+   "largest_blocks_by_share_of_the_stack_gain": [
+    {
+     "block": [
+      0,
+      2
+     ],
+     "tasks": [
+      "task_123",
+      "task_128",
+      "task_133",
+      "task_138",
+      "task_195"
+     ],
+     "points": 35.97
+    },
+    {
+     "block": [
+      3,
+      1
+     ],
+     "tasks": [
+      "task_107",
+      "task_174",
+      "task_179",
+      "task_184",
+      "task_189"
+     ],
+     "points": 26.06
+    },
+    {
+     "block": [
+      1,
+      2
+     ],
+     "tasks": [
+      "task_126",
+      "task_131",
+      "task_136",
+      "task_141",
+      "task_198"
+     ],
+     "points": 13.21
+    },
+    {
+     "block": [
+      3,
+      2
+     ],
+     "tasks": [
+      "task_108",
+      "task_175",
+      "task_180",
+      "task_185",
+      "task_190"
+     ],
+     "points": 12.44
+    }
+   ],
+   "points_in_the_two_largest_blocks": 62.03,
+   "points_in_the_four_largest_blocks": 87.68,
+   "primary_without_the_two_largest_blocks": {
+    "no_question": 0.29,
+    "after_asking": 69.3
+   },
+   "primary_points_from_tasks_where_the_stack_changes_nothing": {
+    "no_question": 9.48,
+    "after_asking": 10.25
+   },
+   "primary_points_in_its_own_largest_blocks": {
+    "no_question": {
+     "two": 41.47,
+     "three": 52.0,
+     "blocks_with_a_gain": 9,
+     "blocks_with_a_loss": 9
+    },
+    "after_asking": {
+     "two": 60.81,
+     "three": 73.44,
+     "blocks_with_a_gain": 7,
+     "blocks_with_a_loss": 8
+    }
+   },
+   "primary_with_any_one_block_left_out": {
+    "no_question": [
+     19.61,
+     58.3
+    ],
+    "after_asking": [
+     74.51,
+     91.12
+    ]
+   }
+  },
+  "development": {
+   "tasks": 133,
+   "tasks_where_the_stack_changes_nothing": 84,
+   "tasks_where_the_stack_is_better": 44,
+   "tasks_where_the_stack_is_worse": 5,
+   "blocks": 57,
+   "blocks_where_the_stack_gains": 24,
+   "blocks_where_the_stack_loses": 4,
+   "distinct_timesfm_scores": 77,
+   "largest_blocks_by_share_of_the_stack_gain": [
+    {
+     "block": [
+      0,
+      1
+     ],
+     "tasks": [
+      "task_109",
+      "task_176",
+      "task_181",
+      "task_186",
+      "task_191"
+     ],
+     "points": 16.81
+    },
+    {
+     "block": [
+      3,
+      0
+     ],
+     "tasks": [
+      "task_110",
+      "task_177",
+      "task_182",
+      "task_187",
+      "task_192"
+     ],
+     "points": 13.71
+    },
+    {
+     "block": [
+      1,
+      7
+     ],
+     "tasks": [
+      "task_53",
+      "task_76"
+     ],
+     "points": 10.14
+    },
+    {
+     "block": [
+      2,
+      1
+     ],
+     "tasks": [
+      "task_122",
+      "task_127",
+      "task_132",
+      "task_137",
+      "task_194"
+     ],
+     "points": 10.06
+    }
+   ],
+   "points_in_the_two_largest_blocks": 30.52,
+   "points_in_the_four_largest_blocks": 50.73,
+   "primary_without_the_two_largest_blocks": {
+    "no_question": 70.88,
+    "after_asking": 101.72
+   },
+   "primary_points_from_tasks_where_the_stack_changes_nothing": {
+    "no_question": 7.29,
+    "after_asking": 15.82
+   },
+   "primary_points_in_its_own_largest_blocks": {
+    "no_question": {
+     "two": 31.17,
+     "three": 41.28,
+     "blocks_with_a_gain": 22,
+     "blocks_with_a_loss": 13
+    },
+    "after_asking": {
+     "two": 33.14,
+     "three": 45.88,
+     "blocks_with_a_gain": 24,
+     "blocks_with_a_loss": 8
+    }
+   },
+   "primary_with_any_one_block_left_out": {
+    "no_question": [
+     76.26,
+     83.82
+    ],
+    "after_asking": [
+     100.8,
+     107.26
+    ]
+   }
+  }
+ },
+ "locked_tasks_described_in_earlier_text": {
+  "note": "The session read the earlier reports before the check set was drawn. These locked tasks are described, with scores or stated values, in the PWD3 and PWD2 text of docs/loop-core.md.",
+  "tasks": [
+   {
+    "task": "task_174",
+    "block": [
+     3,
+     1
+    ],
+    "timesfm": 0.4326,
+    "supplied_stack": 0.4326,
+    "pwd3_listener_refitted": 0.4326,
+    "primary_no_question": 0.115,
+    "primary_after_asking": 0.115,
+    "points_no_question": 5.97,
+    "points_after_asking": 5.97,
+    "primary_without_it": {
+     "no_question": 35.61,
+     "after_asking": 81.15
+    }
+   },
+   {
+    "task": "task_189",
+    "block": [
+     3,
+     1
+    ],
+    "timesfm": 1.2956,
+    "supplied_stack": 0.1706,
+    "pwd3_listener_refitted": 0.1706,
+    "primary_no_question": 0.1706,
+    "primary_after_asking": 0.1706,
+    "points_no_question": 21.14,
+    "points_after_asking": 21.14,
+    "primary_without_it": {
+     "no_question": 25.92,
+     "after_asking": 83.67
+    }
+   },
+   {
+    "task": "task_198",
+    "block": [
+     1,
+     2
+    ],
+    "timesfm": 0.227,
+    "supplied_stack": 0.0513,
+    "pwd3_listener_refitted": 0.3491,
+    "primary_no_question": 0.227,
+    "primary_after_asking": 0.0513,
+    "points_no_question": 0.0,
+    "points_after_asking": 3.3,
+    "primary_without_it": {
+     "no_question": 43.0,
+     "after_asking": 86.68
+    }
+   }
+  ],
+  "primary_without_all_of_them": {
+   "no_question": 19.15,
+   "after_asking": 75.05
+  },
+  "pwd3_listener_without_all_of_them": 29.84
+ },
+ "scenarios_shared_with_development": {
+  "measure": "the share of a locked task's word trigrams, in its supplied evidence with names, numbers and dates blanked, that one development task's evidence also holds; the closest development task counts",
+  "locked_tasks": 66,
+  "with_a_development_task_at_0.6_or_more": 65,
+  "points_of_the_stack_gain_they_hold": 92.81,
+  "with_a_development_task_at_0.9_or_more": 44,
+  "with_no_event_wording_in_the_evidence": 0,
+  "whose_subject_also_names_a_development_task": 42,
+  "points_of_the_stack_gain_those_hold": 93.42,
+  "the_six_locked_tasks_with_the_largest_stack_gain": [
+   {
+    "task": "task_189",
+    "subject": "Vector-Mesh V5",
+    "points": 21.14,
+    "closest_development_task": "task_191",
+    "its_subject": "Sentinel-P12",
+    "overlap": 1.0
+   },
+   {
+    "task": "task_190",
+    "subject": "Sentinel-P12",
+    "points": 12.14,
+    "closest_development_task": "task_192",
+    "its_subject": "Sentinel-P12",
+    "overlap": 0.89
+   },
+   {
+    "task": "task_123",
+    "subject": "Ardentia City",
+    "points": 7.19,
+    "closest_development_task": "task_122",
+    "its_subject": "Ardentia City",
+    "overlap": 1.0
+   },
+   {
+    "task": "task_128",
+    "subject": "Oakhaven Basin",
+    "points": 7.19,
+    "closest_development_task": "task_127",
+    "its_subject": "Oakhaven Basin",
+    "overlap": 0.41
+   },
+   {
+    "task": "task_133",
+    "subject": "Port Solas",
+    "points": 7.19,
+    "closest_development_task": "task_134",
+    "its_subject": "Port Solas",
+    "overlap": 0.84
+   },
+   {
+    "task": "task_138",
+    "subject": "Vesper Heights",
+    "points": 7.19,
+    "closest_development_task": "task_137",
+    "its_subject": "Vesper Heights",
+    "overlap": 1.0
+   }
+  ]
+ },
+ "drift_template": {
+  "development": {
+   "tasks_with_a_drift": [
+    "task_191",
+    "task_192",
+    "task_193"
+   ],
+   "their_points_with_no_question": 32.59,
+   "primary_with_no_question": 80.42,
+   "primary_with_no_question_without_them": 70.95,
+   "gain_without_them": 0.0349,
+   "interval_95": [
+    0.015,
+    0.0589
+   ],
+   "primary_after_asking_without_them": 105.65
+  },
+  "locked": {
+   "tasks_with_a_drift": [
+    "task_189",
+    "task_190"
+   ],
+   "their_points_with_no_question": 33.28,
+   "primary_with_no_question": 41.58,
+   "primary_with_no_question_without_them": 12.44,
+   "gain_without_them": 0.0069,
+   "interval_95": [
+    -0.0318,
+    0.0406
+   ],
+   "primary_after_asking_without_them": 80.7,
+   "pwd3_listener_refitted_without_them": 30.35
+  },
+  "note": "The form has a kind for a growing error and the record lets a stated rate stand against plainer texts. Both were written on the development tasks named here. The locked tasks named here come from the same template of the benchmark."
+ },
+ "twenty_comparisons": {
+  "comparisons": 20,
+  "wider_level": "99.75%: a 95% family-wise level shared over 20 comparisons",
+  "excluding_zero_at_95": 5,
+  "excluding_zero_at_the_wider_level": 0,
+  "rows": [
+   {
+    "comparison": "primary after asking, against TimesFM",
+    "gain": 0.0703,
+    "interval_95": [
+     0.0123,
+     0.1288
+    ],
+    "interval_99.75": [
+     -0.0091,
+     0.1579
+    ],
+    "excludes_zero_at_95": true,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "primary at zero questions, against TimesFM",
+    "gain": 0.0335,
+    "interval_95": [
+     -0.017,
+     0.0843
+    ],
+    "interval_99.75": [
+     -0.0501,
+     0.1113
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "primary after asking, against the supplied stack",
+    "gain": -0.0104,
+    "interval_95": [
+     -0.0273,
+     0.0061
+    ],
+    "interval_99.75": [
+     -0.0359,
+     0.0164
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "what asking adds in the primary world",
+    "gain": 0.0367,
+    "interval_95": [
+     0.0064,
+     0.0699
+    ],
+    "interval_99.75": [
+     -0.0045,
+     0.0897
+    ],
+    "excludes_zero_at_95": true,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "what look-alike texts cost at zero questions",
+    "gain": -0.0185,
+    "interval_95": [
+     -0.0532,
+     0.0109
+    ],
+    "interval_99.75": [
+     -0.0766,
+     0.0257
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "new loop against PWD3's listener on the same pooled search, no asking",
+    "gain": 0.0182,
+    "interval_95": [
+     -0.0105,
+     0.0459
+    ],
+    "interval_99.75": [
+     -0.0239,
+     0.0597
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "new loop on the pooled search against open search, no asking",
+    "gain": 0.1096,
+    "interval_95": [
+     0.0136,
+     0.2606
+    ],
+    "interval_99.75": [
+     -0.0074,
+     0.3918
+    ],
+    "excludes_zero_at_95": true,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "new loop against PWD3's reader on the same true texts, no asking",
+    "gain": 0.0194,
+    "interval_95": [
+     0.0022,
+     0.0359
+    ],
+    "interval_99.75": [
+     -0.0064,
+     0.045
+    ],
+    "excludes_zero_at_95": true,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "terse assistant against the plain one, after asking",
+    "gain": -0.0127,
+    "interval_95": [
+     -0.0338,
+     0.0052
+    ],
+    "interval_99.75": [
+     -0.046,
+     0.0149
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "eager assistant against the plain one, after asking",
+    "gain": 0.0045,
+    "interval_95": [
+     -0.0021,
+     0.0164
+    ],
+    "interval_99.75": [
+     -0.0037,
+     0.0251
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "other model family against the plain assistant, after asking",
+    "gain": -0.0271,
+    "interval_95": [
+     -0.0549,
+     -0.0001
+    ],
+    "interval_99.75": [
+     -0.0695,
+     0.0022
+    ],
+    "excludes_zero_at_95": true,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 33
+   },
+   {
+    "comparison": "strong assistant against the plain one on the same third, after asking",
+    "gain": 0.0,
+    "interval_95": [
+     0.0,
+     0.0
+    ],
+    "interval_99.75": [
+     0.0,
+     0.0
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "strong assistant against the plain one on the same third, zero questions",
+    "gain": -0.0083,
+    "interval_95": [
+     -0.0306,
+     0.0
+    ],
+    "interval_99.75": [
+     -0.0458,
+     0.0
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "a person silent on 30% of questions against the careful one",
+    "gain": 0.0012,
+    "interval_95": [
+     -0.0114,
+     0.016
+    ],
+    "interval_99.75": [
+     -0.0176,
+     0.024
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "asking a careless person against not asking",
+    "gain": 0.035,
+    "interval_95": [
+     -0.0022,
+     0.076
+    ],
+    "interval_99.75": [
+     -0.0195,
+     0.1013
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "asking a confused person against not asking",
+    "gain": 0.0367,
+    "interval_95": [
+     -0.0005,
+     0.0789
+    ],
+    "interval_99.75": [
+     -0.0129,
+     0.1053
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 48
+   },
+   {
+    "comparison": "round 8, dropped: a bare no does not remove an agreed claim; careful person",
+    "gain": -0.0006,
+    "interval_95": [
+     -0.0023,
+     0.0002
+    ],
+    "interval_99.75": [
+     -0.0035,
+     0.0004
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "the same rule with a careless person",
+    "gain": -0.0006,
+    "interval_95": [
+     -0.0023,
+     0.0002
+    ],
+    "interval_99.75": [
+     -0.0035,
+     0.0004
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "the same rule with a confused person",
+    "gain": 0.0001,
+    "interval_95": [
+     0.0,
+     0.0003
+    ],
+    "interval_99.75": [
+     0.0,
+     0.0005
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   },
+   {
+    "comparison": "round 8, dropped: agreed claims are not put to the person; careful person",
+    "gain": -0.0086,
+    "interval_95": [
+     -0.0401,
+     0.0135
+    ],
+    "interval_99.75": [
+     -0.0651,
+     0.0223
+    ],
+    "excludes_zero_at_95": false,
+    "excludes_zero_at_the_wider_level": false,
+    "of_fifty_other_seeds_the_95_interval_agrees_on": 50
+   }
+  ]
+ },
+ "against_the_supplied_reader_locked": {
+  "no_question": {
+   "gain_over_the_supplied_reader": -0.0579,
+   "interval_95": [
+    -0.1022,
+    -0.0175
+   ],
+   "share_of_the_reader_gain_points": 36.66
+  },
+  "after_asking": {
+   "gain_over_the_supplied_reader": -0.0212,
+   "interval_95": [
+    -0.0367,
+    -0.0066
+   ],
+   "share_of_the_reader_gain_points": 76.81
+  }
+ },
+ "asking_locked": {
+  "by_person": {
+   "careful": {
+    "after_asking_points": 87.12,
+    "gain_from_asking": 0.0367,
+    "interval_95": [
+     0.0064,
+     0.0699
+    ],
+    "answers_by_how": {
+     "own": 72
+    },
+    "answers_not_filed": 4
+   },
+   "silent on 30% of questions": {
+    "after_asking_points": 88.6,
+    "gain_from_asking": 0.0379,
+    "interval_95": [
+     0.0018,
+     0.0793
+    ],
+    "answers_by_how": {
+     "own": 52,
+     "silent": 20
+    },
+    "answers_not_filed": 24
+   },
+   "careless (the cheap model)": {
+    "after_asking_points": 85.03,
+    "gain_from_asking": 0.035,
+    "interval_95": [
+     -0.0022,
+     0.076
+    ],
+    "answers_by_how": {
+     "own": 72
+    },
+    "answers_not_filed": 2
+   },
+   "confused (20% from look-alike papers)": {
+    "after_asking_points": 87.06,
+    "gain_from_asking": 0.0367,
+    "interval_95": [
+     -0.0005,
+     0.0789
+    ],
+    "answers_by_how": {
+     "confused": 11,
+     "own": 61
+    },
+    "answers_not_filed": 6
+   }
+  },
+  "careful_person": {
+   "points": 45.54,
+   "tasks_helped": 14,
+   "points_gained": 57.65,
+   "tasks_hurt": 6,
+   "points_lost": -12.11,
+   "helped_by_a_point_or_more": {
+    "tasks": 11,
+    "points": 56.67
+   },
+   "hurt_by_a_point_or_more": {
+    "tasks": 2,
+    "points": -11.32
+   },
+   "points_from_tasks_the_record_had_not_changed": 33.7,
+   "such_tasks": 10,
+   "by_task": [
+    [
+     "task_138",
+     -7.19
+    ],
+    [
+     "task_55",
+     -4.12
+    ],
+    [
+     "task_170",
+     1.3
+    ],
+    [
+     "task_131",
+     1.87
+    ],
+    [
+     "task_108",
+     2.1
+    ],
+    [
+     "task_103",
+     3.26
+    ],
+    [
+     "task_198",
+     3.3
+    ],
+    [
+     "task_141",
+     3.3
+    ],
+    [
+     "task_107",
+     4.95
+    ],
+    [
+     "task_133",
+     7.19
+    ],
+    [
+     "task_123",
+     7.19
+    ],
+    [
+     "task_195",
+     7.19
+    ],
+    [
+     "task_57",
+     15.0
+    ]
+   ]
+  }
+ },
+ "asking_rounds_locked": {
+  "points_after_each_round": {
+   "no_question": 41.58,
+   "one_round": 87.22,
+   "two_rounds": 87.12
+  },
+  "questions_a_task_after_each_round": {
+   "2": 0.97,
+   "3": 1.09
+  },
+  "points_that_only_undo_a_loss_the_record_made_with_no_question": 19.83,
+  "on_tasks": [
+   [
+    "task_57",
+    15.0
+   ],
+   [
+    "task_79",
+    0.86
+   ],
+   [
+    "task_108",
+    2.1
+   ],
+   [
+    "task_131",
+    1.87
+   ]
+  ],
+  "events_in_the_record_at_the_end": {
+   "applied": 33,
+   "cannot be checked against the history": 8,
+   "capped": 10,
+   "contested": 3,
+   "denied by the person": 23,
+   "not unusual in the history": 13,
+   "open": 23,
+   "outvoted": 15,
+   "restates an end": 1,
+   "tied": 10
+  }
+ },
+ "answers_primary_arm": {
+  "development": {
+   "questions": 145,
+   "by_what_is_missing": {
+    "check": 44,
+    "choice": 28,
+    "confirmation": 14,
+    "end": 20,
+    "hours": 1,
+    "kind": 3,
+    "size": 35
+   },
+   "that_ask_what_does_happen": 86,
+   "answers_that_begin_with_no": 96,
+   "answers_that_begin_with_yes": 43,
+   "answers_passed_on": 135,
+   "passed_on_with_two_or_more_of_kind_end_and_size": 91,
+   "passed_on_as": {
+    "no": 57,
+    "partly": 38,
+    "unsure": 1,
+    "yes": 39
+   },
+   "requests_to_the_person": 145,
+   "of_which_an_arm_with_another_assistant_also_made": null
+  },
+  "locked": {
+   "questions": 72,
+   "by_what_is_missing": {
+    "check": 22,
+    "choice": 14,
+    "confirmation": 1,
+    "end": 10,
+    "hours": 1,
+    "size": 24
+   },
+   "that_ask_what_does_happen": 37,
+   "answers_that_begin_with_no": 40,
+   "answers_that_begin_with_yes": 27,
+   "answers_passed_on": 68,
+   "passed_on_with_two_or_more_of_kind_end_and_size": 47,
+   "passed_on_as": {
+    "no": 26,
+    "partly": 17,
+    "yes": 25
+   },
+   "requests_to_the_person": 72,
+   "of_which_an_arm_with_another_assistant_also_made": 51
+  }
+ },
+ "people_against_the_careful_one_locked": {
+  "silent on 30% of questions": {
+   "net_points": 1.48,
+   "tasks": [
+    [
+     "task_107",
+     -4.95
+    ],
+    [
+     "task_138",
+     7.19
+    ]
+   ]
+  },
+  "careless (the cheap model)": {
+   "net_points": -2.09,
+   "tasks": [
+    [
+     "task_84",
+     -7.1
+    ],
+    [
+     "task_141",
+     -3.3
+    ],
+    [
+     "task_224",
+     -2.06
+    ],
+    [
+     "task_55",
+     4.12
+    ],
+    [
+     "task_138",
+     7.19
+    ]
+   ]
+  },
+  "confused (20% from look-alike papers)": {
+   "net_points": -0.05,
+   "tasks": [
+    [
+     "task_107",
+     -4.95
+    ],
+    [
+     "task_79",
+     -2.29
+    ],
+    [
+     "task_138",
+     7.19
+    ]
+   ]
+  }
+ },
+ "parts_by_task": {
+  "no-votes": {
+   "locked_points_when_switched": -46.61,
+   "locked_tasks": [
+    [
+     "task_190",
+     -21.66
+    ],
+    [
+     "task_170",
+     -15.39
+    ],
+    [
+     "task_86",
+     -7.88
+    ],
+    [
+     "task_55",
+     -4.12
+    ],
+    [
+     "task_199",
+     -2.96
+    ],
+    [
+     "task_133",
+     -1.54
+    ],
+    [
+     "task_198",
+     3.3
+    ],
+    [
+     "task_141",
+     3.3
+    ]
+   ],
+   "development_points_when_switched": -44.08
+  },
+  "one-text": {
+   "locked_points_when_switched": 0.33,
+   "locked_tasks": [],
+   "development_points_when_switched": -17.98
+  },
+  "no-subject": {
+   "locked_points_when_switched": -3.87,
+   "locked_tasks": [
+    [
+     "task_143",
+     -1.69
+    ],
+    [
+     "task_126",
+     -1.37
+    ],
+    [
+     "task_60",
+     -0.6
+    ]
+   ],
+   "development_points_when_switched": -37.98
+  },
+  "no-history": {
+   "locked_points_when_switched": 1.09,
+   "locked_tasks": [
+    [
+     "task_51",
+     1.09
+    ]
+   ],
+   "development_points_when_switched": -19.12
+  },
+  "no-one-off": {
+   "locked_points_when_switched": 0.0,
+   "locked_tasks": [],
+   "development_points_when_switched": -3.35
+  },
+  "no-arbiter": {
+   "locked_points_when_switched": 0.0,
+   "locked_tasks": [],
+   "development_points_when_switched": -3.35
+  },
+  "no-hint": {
+   "locked_points_when_switched": 0.0,
+   "locked_tasks": [],
+   "development_points_when_switched": -12.77
+  },
+  "two-for-faults": {
+   "locked_points_when_switched": 1.92,
+   "locked_tasks": [
+    [
+     "task_185",
+     -1.21
+    ],
+    [
+     "task_59",
+     -0.59
+    ],
+    [
+     "task_131",
+     1.87
+    ],
+    [
+     "task_51",
+     1.89
+    ]
+   ],
+   "development_points_when_switched": 2.27
+  },
+  "season": {
+   "locked_points_when_switched": -0.23,
+   "locked_tasks": [
+    [
+     "task_218",
+     -0.92
+    ],
+    [
+     "task_46",
+     1.09
+    ]
+   ],
+   "development_points_when_switched": 0.21
+  },
+  "rare20": {
+   "locked_points_when_switched": 4.07,
+   "locked_tasks": [
+    [
+     "task_60",
+     4.07
+    ]
+   ],
+   "development_points_when_switched": -1.22
+  },
+  "note": "Negative: the forecast is worse with the part switched off (or with the variant switched on). The last three are variants that are not the default."
+ },
+ "tasks_made_worse_locked": {
+  "no_question": {
+   "better": 15,
+   "worse": 13,
+   "worse_by_more_than_a_tenth_of_a_point": 9,
+   "worse_by_a_point_or_more": 5,
+   "losses_under_a_tenth_of_a_point": [
+    [
+     "task_184",
+     -0.02618
+    ],
+    [
+     "task_199",
+     -0.0271
+    ],
+    [
+     "task_205",
+     -0.00608
+    ],
+    [
+     "task_224",
+     -0.0
+    ]
+   ]
+  },
+  "after_asking": {
+   "better": 20,
+   "worse": 11,
+   "worse_by_more_than_a_tenth_of_a_point": 7,
+   "worse_by_a_point_or_more": 3,
+   "losses_under_a_tenth_of_a_point": [
+    [
+     "task_184",
+     -0.02618
+    ],
+    [
+     "task_199",
+     -0.0271
+    ],
+    [
+     "task_205",
+     -0.00608
+    ],
+    [
+     "task_224",
+     -0.0
+    ]
+   ]
+  }
+ },
+ "assistants_locked": {
+  "terse": {
+   "tasks_that_differ_from_plain_with_no_question": 14,
+   "of_those_the_same_after_asking": 8,
+   "tasks_that_differ_after_asking": 8,
+   "after_asking_net_points_against_plain": -15.77,
+   "points_lost": -21.06,
+   "points_gained": 5.29,
+   "largest": [
+    [
+     "task_84",
+     -7.27
+    ],
+    [
+     "task_195",
+     -6.92
+    ],
+    [
+     "task_65",
+     -6.75
+    ]
+   ]
+  },
+  "eager": {
+   "tasks_that_differ_from_plain_with_no_question": 13,
+   "of_those_the_same_after_asking": 9,
+   "tasks_that_differ_after_asking": 4,
+   "after_asking_net_points_against_plain": 5.52,
+   "points_lost": -1.21,
+   "points_gained": 6.73,
+   "largest": [
+    [
+     "task_55",
+     5.86
+    ]
+   ]
+  },
+  "other model family": {
+   "tasks_that_differ_from_plain_with_no_question": 13,
+   "of_those_the_same_after_asking": 8,
+   "tasks_that_differ_after_asking": 10,
+   "after_asking_net_points_against_plain": -33.56,
+   "points_lost": -41.94,
+   "points_gained": 8.38,
+   "largest": [
+    [
+     "task_189",
+     -15.58
+    ],
+    [
+     "task_123",
+     -13.28
+    ],
+    [
+     "task_190",
+     -12.14
+    ],
+    [
+     "task_138",
+     7.19
+    ]
+   ]
+  },
+  "strong model, on a seeded third": {
+   "tasks": 22,
+   "tasks_that_differ_from_plain_with_no_question": 3,
+   "tasks_that_differ_after_asking": 0
+  }
+ },
+ "share_intervals": {
+  "strict-r7:zero as a share of the gain of supplied_stack": {
+   "draws_left_out_of_10000": 2,
+   "interval": [
+    -0.52,
+    0.844
+   ]
+  },
+  "strict-r7:asked2 as a share of the gain of supplied_stack": {
+   "draws_left_out_of_10000": 2,
+   "interval": [
+    0.476,
+    1.077
+   ]
+  },
+  "strict-r7:zero as a share of the gain of true-r7:zero": {
+   "draws_left_out_of_10000": 44,
+   "interval": [
+    -0.776,
+    1.253
+   ]
+  },
+  "strict-r7:asked2 as a share of the gain of true-r7:zero": {
+   "draws_left_out_of_10000": 44,
+   "interval": [
+    0.643,
+    2.075
+   ]
+  }
+ },
+ "scores_at_the_cap": {
+  "development": {
+   "strict-r7-confused:asked2": 1
+  },
+  "locked": {}
+ },
+ "strict_stream": {
+  "development": {
+   "tasks": 133,
+   "own_texts": 4885,
+   "own_texts_with_a_header_date": 1838,
+   "reach_the_assistant": 4428,
+   "reach_it_with_no_header_date": 3047,
+   "share_with_no_header_date": 0.688,
+   "person_documents": 1560,
+   "kept_for_the_person": 1474,
+   "kept_with_no_header_date": 1256,
+   "kept_dated_before_the_forecast_starts": 137,
+   "kept_dated_to_the_day_the_forecast_starts_in": 70,
+   "kept_dated_after_it_starts_and_far_from_the_series": 11,
+   "tasks_where_no_document_of_the_person_has_a_date": 48,
+   "share_of_true_texts_dropped": 0.055,
+   "share_of_look_alike_texts_dropped": 0.112
+  },
+  "locked": {
+   "tasks": 66,
+   "own_texts": 2417,
+   "own_texts_with_a_header_date": 986,
+   "reach_the_assistant": 2167,
+   "reach_it_with_no_header_date": 1431,
+   "share_with_no_header_date": 0.66,
+   "person_documents": 767,
+   "kept_for_the_person": 718,
+   "kept_with_no_header_date": 595,
+   "kept_dated_before_the_forecast_starts": 82,
+   "kept_dated_to_the_day_the_forecast_starts_in": 40,
+   "kept_dated_after_it_starts_and_far_from_the_series": 1,
+   "tasks_where_no_document_of_the_person_has_a_date": 25,
+   "share_of_true_texts_dropped": 0.064,
+   "share_of_look_alike_texts_dropped": 0.122
+  }
+ },
+ "pooled_search": {
+  "development": {
+   "tasks": 133,
+   "arrivals": 2321,
+   "arrivals_that_are_texts_of_locked_tasks_only": 298,
+   "distinct_such_texts": 232,
+   "tasks_reached_by_one": 74,
+   "arrivals_that_are_texts_of_the_80_unscored_tasks_only": 15,
+   "arrivals_that_are_the_task's_own_texts": 1614,
+   "true_texts_of_the_tasks": 1560,
+   "of_which_the_search_returned": 676,
+   "events_the_record_built_on_such_texts_in_the_pooled_run": {
+    "cannot be checked against the history": 1,
+    "denied by the person": 4,
+    "not unusual in the history": 2,
+    "open": 3,
+    "outvoted": 2,
+    "tied": 2,
+    "unconfirmed": 1
+   }
+  },
+  "locked": {
+   "tasks": 66,
+   "arrivals": 1166,
+   "arrivals_that_are_texts_of_development_tasks_only": 285,
+   "distinct_such_texts": 245,
+   "tasks_reached_by_one": 54,
+   "arrivals_that_are_texts_of_the_80_unscored_tasks_only": 7,
+   "arrivals_that_are_the_task's_own_texts": 781,
+   "true_texts_of_the_tasks": 767,
+   "of_which_the_search_returned": 370,
+   "events_the_record_built_on_such_texts_in_the_pooled_run": {
+    "applied": 1,
+    "cannot be checked against the history": 2,
+    "denied by the person": 4,
+    "not unusual in the history": 1,
+    "open": 2,
+    "outvoted": 2
+   }
+  },
+  "note": "The pooled search draws on one corpus for every task. In development runs of the pooled world the assistant read, and the record held, texts that belong only to locked tasks. No locked series, label or score was read, and no rule cites such a text."
+ },
+ "primary_arm_traces": {
+  "development": {
+   "tasks": 133,
+   "applied_events_placed_by_the_assistant's_own_reading_of_a_date": 6,
+   "on_tasks": 6,
+   "model_calls_a_task": {
+    "notes by the assistant": 34.4,
+    "answers by the person": 1.09
+   },
+   "dollars_a_task": {
+    "notes by the assistant": 0.0026,
+    "answers by the person": 0.0024
+   }
+  },
+  "locked": {
+   "tasks": 66,
+   "applied_events_placed_by_the_assistant's_own_reading_of_a_date": 4,
+   "on_tasks": 4,
+   "model_calls_a_task": {
+    "notes by the assistant": 33.9,
+    "answers by the person": 1.09
+   },
+   "dollars_a_task": {
+    "notes by the assistant": 0.0034,
+    "answers by the person": 0.0023
+   }
+  }
+ },
+ "recorded_replies": {
+  "card": {
+   "replies": 897,
+   "not_readable": 0
+  },
+  "chain": {
+   "replies": 880,
+   "not_readable": 0
+  },
+  "fill": {
+   "replies": 31038,
+   "not_readable": 12
+  },
+  "reply": {
+   "replies": 1046,
+   "not_readable": 1
+  }
+ },
+ "files_outside_the_freeze_that_the_scores_depend_on": {
+  "llm.py": "70ca04abe4b7ecd5",
+  "public/metrics.py": "7d528ecfce69fcbe",
+  "public/data.py": "757cb888d80fae43",
+  "public/model.py": "12501d35acbd7712",
+  "public/pretrained.py": "0f5e716c9d544717",
+  "public/baselines/tape.py": "a63e4a131265da03",
+  "public/pwd3/results/tasks.jsonl": "0e3ea0b8b4dbd883",
+  "public/pwd3/__init__.py": "e3b0c44298fc1c14",
+  "public/pwd3/archive.py": "43b587f6557aaddf",
+  "public/pwd3/attempts.py": "acb1434bcc50c41b",
+  "public/pwd3/baseline.py": "39485adb57e2a6b1",
+  "public/pwd3/cards.py": "27fac376ff02ba7a",
+  "public/pwd3/challenge.py": "f738c44f303eaab1",
+  "public/pwd3/check.py": "b10a6ef36daf4048",
+  "public/pwd3/clock.py": "8f4b81d3a21f9ab1",
+  "public/pwd3/coverage.py": "e347191a7b6cb26d",
+  "public/pwd3/diagnose.py": "8167b92812131e60",
+  "public/pwd3/directory.py": "06701174430122cb",
+  "public/pwd3/evaluate.py": "90a433706141b6e4",
+  "public/pwd3/evidence.py": "755b1d45ce0d8a01",
+  "public/pwd3/examples.py": "d069cbff7ff9b454",
+  "public/pwd3/figures.py": "10f6836467edc6b7",
+  "public/pwd3/folds.py": "acce9481064ea8f0",
+  "public/pwd3/history.py": "abcb580164d4ed5b",
+  "public/pwd3/io.py": "7c85c9af35df961a",
+  "public/pwd3/people.py": "d1210640acbd6bab",
+  "public/pwd3/policy.py": "be26379fefbe2697",
+  "public/pwd3/predict.py": "f9c60a82ed36ef20",
+  "public/pwd3/prepare.py": "08ec81da1db75bb5",
+  "public/pwd3/prerank.py": "63eaeaf2841d1840",
+  "public/pwd3/ranker.py": "df7b057a2bcdfdd5",
+  "public/pwd3/record.py": "57a05ad4c177c969",
+  "public/pwd3/replay.py": "39e35387ee8c4349",
+  "public/pwd3/results.py": "c886a13bf9af9017",
+  "public/pwd3/selection.py": "a8d340ad1978eff9",
+  "public/pwd3/sensitivity.py": "b597b6d18c3aba7e",
+  "public/pwd3/submission.py": "a76a7555ed006853",
+  "public/pwd3/train.py": "13ffb6deaf00f2c3",
+  "public/pwd3/walkthrough.py": "fc16d7b6bec29a6c"
+ }
+}

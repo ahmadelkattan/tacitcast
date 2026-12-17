@@ -1,0 +1,56 @@
+{
+  "card": {
+    "calls": 10383,
+    "completion_tokens": 2120055,
+    "cost": 0.8060470212,
+    "prompt_tokens": 13474010
+  },
+  "chain": {
+    "calls": 5656,
+    "completion_tokens": 290908,
+    "cost": 5.8890541997,
+    "prompt_tokens": 12091517
+  },
+  "deepseek/deepseek-v4-flash": {
+    "calls": 11917,
+    "completion_tokens": 2330824,
+    "cost": 0.9623136099,
+    "prompt_tokens": 16044486
+  },
+  "deepseek/deepseek-v4-pro-0813": {
+    "calls": 6255,
+    "completion_tokens": 337639,
+    "cost": 7.2678930036,
+    "prompt_tokens": 14457198
+  },
+  "extract": {
+    "calls": 1650,
+    "completion_tokens": 239414,
+    "cost": 0.2907592729,
+    "prompt_tokens": 2780097
+  },
+  "qwen/qwen3.8-flash": {
+    "calls": 554,
+    "completion_tokens": 88812,
+    "cost": 0.1865104892,
+    "prompt_tokens": 989485
+  },
+  "repair": {
+    "calls": 438,
+    "completion_tokens": 60167,
+    "cost": 0.0520178049,
+    "prompt_tokens": 779864
+  },
+  "search": {
+    "calls": 599,
+    "completion_tokens": 46731,
+    "cost": 1.3788388039,
+    "prompt_tokens": 2365681
+  },
+  "total": {
+    "calls": 18726,
+    "completion_tokens": 2757275,
+    "cost": 8.4167171026,
+    "prompt_tokens": 31491169
+  }
+}

@@ -1,0 +1,1 @@
+{"completion_tokens":71,"cost":0.004196397,"model":"deepseek/deepseek-v3.2","prompt_tokens":15983,"text":"{\n  \"facts\": [\n    {\n      \"effect\": \"\",\n      \"end\": \"C\",\n      \"route\": \"mask\",\n      \"start\": \"A\"\n    },\n    {\n      \"effect\": \"V\",\n      \"end\": \"X\",\n      \"route\": \"up\",\n      \"start\": \"W\"\n    }\n  ]\n}"}

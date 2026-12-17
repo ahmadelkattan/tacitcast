@@ -1,0 +1,20 @@
+{"task": "task_207", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_7617", "quote": "A persistent state of malfunction impacted the data entries generated during the recording window leading up to this event"},
+     {"doc": "doc_7619", "quote": "This degradation of the telemetry stream directly resulted in the readings being considered unreliable for operational use"}
+   ],
+   "start": [
+     {"doc": "doc_7615", "quote": "officially commenced at exactly 00:00:00 on August 1, 2025", "form": "calendar"},
+     {"doc": "doc_7616", "quote": "initiated the recording of sensor information at precisely 00:00:00 on August 1, 2025", "form": "calendar"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_7616", "quote": "until the system reached its programmed wrap point at 09:00:00 on August 9, 2025", "form": "end"},
+     {"doc": "doc_7617", "quote": "the recording sequence wrapped at 09:00:00 on August 9th", "form": "end"},
+     {"doc": "doc_7631", "quote": "following the final unreliable reading at 09:00:00", "form": "end"}
+   ],
+   "size": [],
+   "start_needs": "none",
+   "notes": "Start (00:00:00 on August 1) is in docs 7615 and 7616; end (09:00:00 on August 9, inclusive) is in docs 7616, 7617 and 7631; size is empty because value is null."
+  }
+]}

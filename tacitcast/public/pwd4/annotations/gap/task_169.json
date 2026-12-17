@@ -1,0 +1,22 @@
+{"task": "task_169", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_6290", "quote": "The surrounding banking infrastructure is currently experiencing an overwhelming surge in transactional demand"},
+     {"doc": "doc_6289", "quote": "the foot traffic from the event area is redirected toward available teller machines"},
+     {"doc": "doc_6287", "quote": "The 11-day event window causes an unusually high concentration of people in the vicinity"}
+   ],
+   "start": [
+     {"doc": "doc_6285", "quote": "Starting at 00:00:00 on November 22, 1996", "form": "calendar"},
+     {"doc": "doc_6287", "quote": "the influx of crowds expected between November 22 and early December", "form": "partial"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_6286", "quote": "these festivities and attractions are programmed to run continuously for a span of eleven days", "form": "length"},
+     {"doc": "doc_6287", "quote": "Festivities and attractions are scheduled to run continuously for eleven days", "form": "length"}
+   ],
+   "size": [
+     {"doc": "doc_6290", "quote": "have reached four times the standard baseline for this period", "form": "literal"}
+   ],
+   "start_needs": "none",
+   "notes": "The 00:00 start on 1996-11-22 is in doc_6285 and the eleven-day length in docs 6286 and 6287; only doc_6290 states the 4x multiplier, and no document gives an end moment."
+  }
+]}

@@ -1,0 +1,1049 @@
+{
+  "api_usd": "0.00634793",
+  "receipts": 39,
+  "results": {
+    "default-rate": {
+      "ordinary": {
+        "burden": {
+          "answered": 95,
+          "consequential": 23,
+          "held": 0,
+          "perceived": 96,
+          "proposed": 96,
+          "resolved": 77,
+          "sent": 96
+        },
+        "by_case": {
+          "harm": 32,
+          "pay": 16,
+          "zero": 0
+        },
+        "by_week": {
+          "harm": 79,
+          "pay": 17,
+          "zero": 0
+        },
+        "costs": {
+          "attention": 480,
+          "expired": 43660,
+          "fee": 1920,
+          "missed": 21840,
+          "premium": 360,
+          "total": 68260
+        },
+        "moves": {
+          "ask": 90,
+          "both": 6
+        },
+        "net": -2460,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 48
+        },
+        "regret": 39360,
+        "stages": {
+          "better": 23,
+          "changed": 29,
+          "discovered": 85,
+          "optimal": 0,
+          "purchase_right": 62,
+          "read": 85,
+          "sound": 62,
+          "timely": 82,
+          "unchanged_right": 0
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 96
+        }
+      },
+      "pwd4": {
+        "burden": {
+          "answered": 37,
+          "consequential": 19,
+          "held": 41,
+          "perceived": 89,
+          "proposed": 79,
+          "resolved": 33,
+          "sent": 38
+        },
+        "by_case": {
+          "harm": 18,
+          "pay": 12,
+          "zero": 18
+        },
+        "by_week": {
+          "harm": 25,
+          "pay": 13,
+          "zero": 58
+        },
+        "costs": {
+          "attention": 190,
+          "expired": 43660,
+          "fee": 760,
+          "missed": 24960,
+          "premium": 360,
+          "total": 69930
+        },
+        "moves": {
+          "ask": 38,
+          "keep": 40,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": -4130,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 8,
+          "pay": 35,
+          "zero": 5
+        },
+        "regret": 41030,
+        "stages": {
+          "better": 19,
+          "changed": 25,
+          "discovered": 57,
+          "optimal": 29,
+          "purchase_right": 58,
+          "read": 57,
+          "sound": 44,
+          "timely": 55,
+          "unchanged_right": 26
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 8,
+          "pay": 54,
+          "zero": 34
+        }
+      },
+      "pwd6": {
+        "burden": {
+          "answered": 37,
+          "consequential": 19,
+          "held": 41,
+          "perceived": 89,
+          "proposed": 79,
+          "resolved": 33,
+          "sent": 38
+        },
+        "by_case": {
+          "harm": 18,
+          "pay": 12,
+          "zero": 18
+        },
+        "by_week": {
+          "harm": 25,
+          "pay": 13,
+          "zero": 58
+        },
+        "costs": {
+          "attention": 190,
+          "expired": 43660,
+          "fee": 760,
+          "missed": 24960,
+          "premium": 360,
+          "total": 69930
+        },
+        "moves": {
+          "ask": 38,
+          "keep": 40,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": -4130,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 8,
+          "pay": 35,
+          "zero": 5
+        },
+        "regret": 41030,
+        "stages": {
+          "better": 19,
+          "changed": 25,
+          "discovered": 57,
+          "optimal": 29,
+          "purchase_right": 58,
+          "read": 57,
+          "sound": 44,
+          "timely": 55,
+          "unchanged_right": 26
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 8,
+          "pay": 54,
+          "zero": 34
+        }
+      },
+      "records": {
+        "burden": {
+          "answered": 0,
+          "consequential": 0,
+          "held": 0,
+          "perceived": 89,
+          "proposed": 0,
+          "resolved": 0,
+          "sent": 0
+        },
+        "by_case": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 48
+        },
+        "by_week": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 96
+        },
+        "costs": {
+          "attention": 0,
+          "expired": 30340,
+          "fee": 0,
+          "missed": 35100,
+          "premium": 360,
+          "total": 65800
+        },
+        "moves": {
+          "keep": 78,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": 0,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 16,
+          "pay": 32,
+          "zero": 0
+        },
+        "regret": 36900,
+        "stages": {
+          "better": 6,
+          "changed": 6,
+          "discovered": 22,
+          "optimal": 45,
+          "purchase_right": 51,
+          "read": 22,
+          "sound": 20,
+          "timely": 22,
+          "unchanged_right": 42
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 17,
+          "pay": 79,
+          "zero": 0
+        }
+      }
+    },
+    "human-rate": {
+      "ordinary": {
+        "burden": {
+          "answered": 95,
+          "consequential": 16,
+          "held": 0,
+          "perceived": 96,
+          "proposed": 96,
+          "resolved": 67,
+          "sent": 96
+        },
+        "by_case": {
+          "harm": 38,
+          "pay": 10,
+          "zero": 0
+        },
+        "by_week": {
+          "harm": 85,
+          "pay": 11,
+          "zero": 0
+        },
+        "costs": {
+          "attention": 480,
+          "expired": 41440,
+          "fee": 1920,
+          "missed": 26520,
+          "premium": 360,
+          "total": 70720
+        },
+        "moves": {
+          "ask": 90,
+          "both": 6
+        },
+        "net": -4920,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 48
+        },
+        "regret": 41820,
+        "stages": {
+          "better": 17,
+          "changed": 22,
+          "discovered": 74,
+          "optimal": 0,
+          "purchase_right": 57,
+          "read": 74,
+          "sound": 54,
+          "timely": 72,
+          "unchanged_right": 0
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 96
+        }
+      },
+      "pwd4": {
+        "burden": {
+          "answered": 37,
+          "consequential": 15,
+          "held": 41,
+          "perceived": 89,
+          "proposed": 79,
+          "resolved": 29,
+          "sent": 38
+        },
+        "by_case": {
+          "harm": 22,
+          "pay": 8,
+          "zero": 18
+        },
+        "by_week": {
+          "harm": 29,
+          "pay": 9,
+          "zero": 58
+        },
+        "costs": {
+          "attention": 190,
+          "expired": 43660,
+          "fee": 760,
+          "missed": 28080,
+          "premium": 360,
+          "total": 73050
+        },
+        "moves": {
+          "ask": 38,
+          "keep": 40,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": -7250,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 6,
+          "pay": 37,
+          "zero": 5
+        },
+        "regret": 44150,
+        "stages": {
+          "better": 15,
+          "changed": 21,
+          "discovered": 53,
+          "optimal": 29,
+          "purchase_right": 54,
+          "read": 53,
+          "sound": 40,
+          "timely": 51,
+          "unchanged_right": 26
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 6,
+          "pay": 56,
+          "zero": 34
+        }
+      },
+      "pwd6": {
+        "burden": {
+          "answered": 37,
+          "consequential": 15,
+          "held": 41,
+          "perceived": 89,
+          "proposed": 79,
+          "resolved": 29,
+          "sent": 38
+        },
+        "by_case": {
+          "harm": 22,
+          "pay": 8,
+          "zero": 18
+        },
+        "by_week": {
+          "harm": 29,
+          "pay": 9,
+          "zero": 58
+        },
+        "costs": {
+          "attention": 190,
+          "expired": 43660,
+          "fee": 760,
+          "missed": 28080,
+          "premium": 360,
+          "total": 73050
+        },
+        "moves": {
+          "ask": 38,
+          "keep": 40,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": -7250,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 6,
+          "pay": 37,
+          "zero": 5
+        },
+        "regret": 44150,
+        "stages": {
+          "better": 15,
+          "changed": 21,
+          "discovered": 53,
+          "optimal": 29,
+          "purchase_right": 54,
+          "read": 53,
+          "sound": 40,
+          "timely": 51,
+          "unchanged_right": 26
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 6,
+          "pay": 56,
+          "zero": 34
+        }
+      },
+      "records": {
+        "burden": {
+          "answered": 0,
+          "consequential": 0,
+          "held": 0,
+          "perceived": 89,
+          "proposed": 0,
+          "resolved": 0,
+          "sent": 0
+        },
+        "by_case": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 48
+        },
+        "by_week": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 96
+        },
+        "costs": {
+          "attention": 0,
+          "expired": 30340,
+          "fee": 0,
+          "missed": 35100,
+          "premium": 360,
+          "total": 65800
+        },
+        "moves": {
+          "keep": 78,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": 0,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 10,
+          "pay": 38,
+          "zero": 0
+        },
+        "regret": 36900,
+        "stages": {
+          "better": 6,
+          "changed": 6,
+          "discovered": 22,
+          "optimal": 45,
+          "purchase_right": 51,
+          "read": 22,
+          "sound": 20,
+          "timely": 22,
+          "unchanged_right": 42
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 11,
+          "pay": 85,
+          "zero": 0
+        }
+      }
+    },
+    "oracle": {
+      "ordinary": {
+        "burden": {
+          "answered": 96,
+          "consequential": 41,
+          "held": 0,
+          "perceived": 96,
+          "proposed": 96,
+          "resolved": 96,
+          "sent": 96
+        },
+        "by_case": {
+          "harm": 15,
+          "pay": 33,
+          "zero": 0
+        },
+        "by_week": {
+          "harm": 55,
+          "pay": 41,
+          "zero": 0
+        },
+        "costs": {
+          "attention": 480,
+          "expired": 28120,
+          "fee": 1920,
+          "missed": 3900,
+          "premium": 360,
+          "total": 34780
+        },
+        "moves": {
+          "ask": 90,
+          "both": 6
+        },
+        "net": 31020,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 48
+        },
+        "regret": 5880,
+        "stages": {
+          "better": 47,
+          "changed": 47,
+          "discovered": 96,
+          "optimal": 0,
+          "purchase_right": 92,
+          "read": 96,
+          "sound": 96,
+          "timely": 96,
+          "unchanged_right": 0
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 96
+        }
+      },
+      "pwd4": {
+        "burden": {
+          "answered": 43,
+          "consequential": 27,
+          "held": 36,
+          "perceived": 89,
+          "proposed": 79,
+          "resolved": 43,
+          "sent": 43
+        },
+        "by_case": {
+          "harm": 9,
+          "pay": 21,
+          "zero": 18
+        },
+        "by_week": {
+          "harm": 16,
+          "pay": 27,
+          "zero": 53
+        },
+        "costs": {
+          "attention": 215,
+          "expired": 30340,
+          "fee": 860,
+          "missed": 14040,
+          "premium": 360,
+          "total": 45815
+        },
+        "moves": {
+          "ask": 43,
+          "keep": 35,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": 19985,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 12,
+          "pay": 23,
+          "zero": 13
+        },
+        "regret": 16915,
+        "stages": {
+          "better": 33,
+          "changed": 33,
+          "discovered": 65,
+          "optimal": 29,
+          "purchase_right": 78,
+          "read": 65,
+          "sound": 63,
+          "timely": 65,
+          "unchanged_right": 26
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 14,
+          "pay": 39,
+          "zero": 43
+        }
+      },
+      "pwd6": {
+        "burden": {
+          "answered": 43,
+          "consequential": 27,
+          "held": 36,
+          "perceived": 89,
+          "proposed": 79,
+          "resolved": 43,
+          "sent": 43
+        },
+        "by_case": {
+          "harm": 9,
+          "pay": 21,
+          "zero": 18
+        },
+        "by_week": {
+          "harm": 16,
+          "pay": 27,
+          "zero": 53
+        },
+        "costs": {
+          "attention": 215,
+          "expired": 30340,
+          "fee": 860,
+          "missed": 14040,
+          "premium": 360,
+          "total": 45815
+        },
+        "moves": {
+          "ask": 43,
+          "keep": 35,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": 19985,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 12,
+          "pay": 23,
+          "zero": 13
+        },
+        "regret": 16915,
+        "stages": {
+          "better": 33,
+          "changed": 33,
+          "discovered": 65,
+          "optimal": 29,
+          "purchase_right": 78,
+          "read": 65,
+          "sound": 63,
+          "timely": 65,
+          "unchanged_right": 26
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 14,
+          "pay": 39,
+          "zero": 43
+        }
+      },
+      "records": {
+        "burden": {
+          "answered": 0,
+          "consequential": 0,
+          "held": 0,
+          "perceived": 89,
+          "proposed": 0,
+          "resolved": 0,
+          "sent": 0
+        },
+        "by_case": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 48
+        },
+        "by_week": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 96
+        },
+        "costs": {
+          "attention": 0,
+          "expired": 30340,
+          "fee": 0,
+          "missed": 35100,
+          "premium": 360,
+          "total": 65800
+        },
+        "moves": {
+          "keep": 78,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": 0,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 33,
+          "pay": 15,
+          "zero": 0
+        },
+        "regret": 36900,
+        "stages": {
+          "better": 6,
+          "changed": 6,
+          "discovered": 22,
+          "optimal": 45,
+          "purchase_right": 51,
+          "read": 22,
+          "sound": 20,
+          "timely": 22,
+          "unchanged_right": 42
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 41,
+          "pay": 55,
+          "zero": 0
+        }
+      }
+    },
+    "shared-topic": {
+      "ordinary": {
+        "burden": {
+          "answered": 95,
+          "consequential": 19,
+          "held": 0,
+          "perceived": 96,
+          "proposed": 96,
+          "resolved": 72,
+          "sent": 96
+        },
+        "by_case": {
+          "harm": 37,
+          "pay": 11,
+          "zero": 0
+        },
+        "by_week": {
+          "harm": 84,
+          "pay": 12,
+          "zero": 0
+        },
+        "costs": {
+          "attention": 480,
+          "expired": 45880,
+          "fee": 1920,
+          "missed": 25740,
+          "premium": 360,
+          "total": 74380
+        },
+        "moves": {
+          "ask": 90,
+          "both": 6
+        },
+        "net": -8580,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 48
+        },
+        "regret": 45480,
+        "stages": {
+          "better": 18,
+          "changed": 25,
+          "discovered": 80,
+          "optimal": 0,
+          "purchase_right": 56,
+          "read": 80,
+          "sound": 58,
+          "timely": 77,
+          "unchanged_right": 0
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 96
+        }
+      },
+      "pwd4": {
+        "burden": {
+          "answered": 37,
+          "consequential": 15,
+          "held": 41,
+          "perceived": 89,
+          "proposed": 79,
+          "resolved": 29,
+          "sent": 38
+        },
+        "by_case": {
+          "harm": 22,
+          "pay": 8,
+          "zero": 18
+        },
+        "by_week": {
+          "harm": 29,
+          "pay": 9,
+          "zero": 58
+        },
+        "costs": {
+          "attention": 190,
+          "expired": 43660,
+          "fee": 760,
+          "missed": 28080,
+          "premium": 360,
+          "total": 73050
+        },
+        "moves": {
+          "ask": 38,
+          "keep": 40,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": -7250,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 3,
+          "pay": 37,
+          "zero": 8
+        },
+        "regret": 44150,
+        "stages": {
+          "better": 15,
+          "changed": 21,
+          "discovered": 53,
+          "optimal": 29,
+          "purchase_right": 54,
+          "read": 53,
+          "sound": 40,
+          "timely": 51,
+          "unchanged_right": 26
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 3,
+          "pay": 55,
+          "zero": 38
+        }
+      },
+      "pwd6": {
+        "burden": {
+          "answered": 37,
+          "consequential": 15,
+          "held": 41,
+          "perceived": 89,
+          "proposed": 79,
+          "resolved": 29,
+          "sent": 38
+        },
+        "by_case": {
+          "harm": 22,
+          "pay": 8,
+          "zero": 18
+        },
+        "by_week": {
+          "harm": 29,
+          "pay": 9,
+          "zero": 58
+        },
+        "costs": {
+          "attention": 190,
+          "expired": 43660,
+          "fee": 760,
+          "missed": 28080,
+          "premium": 360,
+          "total": 73050
+        },
+        "moves": {
+          "ask": 38,
+          "keep": 40,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": -7250,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 3,
+          "pay": 37,
+          "zero": 8
+        },
+        "regret": 44150,
+        "stages": {
+          "better": 15,
+          "changed": 21,
+          "discovered": 53,
+          "optimal": 29,
+          "purchase_right": 54,
+          "read": 53,
+          "sound": 40,
+          "timely": 51,
+          "unchanged_right": 26
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 3,
+          "pay": 55,
+          "zero": 38
+        }
+      },
+      "records": {
+        "burden": {
+          "answered": 0,
+          "consequential": 0,
+          "held": 0,
+          "perceived": 89,
+          "proposed": 0,
+          "resolved": 0,
+          "sent": 0
+        },
+        "by_case": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 48
+        },
+        "by_week": {
+          "harm": 0,
+          "pay": 0,
+          "zero": 96
+        },
+        "costs": {
+          "attention": 0,
+          "expired": 30340,
+          "fee": 0,
+          "missed": 35100,
+          "premium": 360,
+          "total": 65800
+        },
+        "moves": {
+          "keep": 78,
+          "reserve": 6,
+          "wait": 12
+        },
+        "net": 0,
+        "origins": 96,
+        "pairs_vs_ordinary": {
+          "harm": 11,
+          "pay": 37,
+          "zero": 0
+        },
+        "regret": 36900,
+        "stages": {
+          "better": 6,
+          "changed": 6,
+          "discovered": 22,
+          "optimal": 45,
+          "purchase_right": 51,
+          "read": 22,
+          "sound": 20,
+          "timely": 22,
+          "unchanged_right": 42
+        },
+        "vs_matched": 0,
+        "vs_ordinary": {
+          "harm": 12,
+          "pay": 84,
+          "zero": 0
+        }
+      }
+    }
+  },
+  "rows_sha256": "e31b6b5cadb293844f52e35aaf4203dbab18353007844e546e8ff7b1f443e251",
+  "scope": "Fictional demonstration on 48 chosen pairs of Mondays only",
+  "trace_sha256": {
+    "trace/corrected.jsonl": "90a3456e2a04659ebf2546305d31740b732c5ad0027410cfd5ed13b78c396a79",
+    "trace/late.jsonl": "1fe31df3e6a60b2bccca41d2de90ca2da91f60ddf73a00f3504c0cfc22e6657d",
+    "trace/on-time.jsonl": "6db2a690c1c5138c17b208ec6d10030bb0ef2d83c2ceaf1f0cb95d0a032ae226",
+    "trace/silent.jsonl": "f0f849a54adadb68e2b5e8a708c9e9826633a741c0622b9b1bf9a79c21c84ae0",
+    "trace/stale.jsonl": "8cef60572792c9ef11b46c3a5ff7e553963e49110d05263c2d84baa3508c3158",
+    "trace/wrong.jsonl": "a3b0174ee8f7c98e576868b9e55627050cb3314a54deb22502ea2c7e29f6ecf7"
+  },
+  "unit": "hundredths of one case sale price",
+  "without_filing": [
+    {
+      "final": {
+        "available": true,
+        "buy": false,
+        "cases": 110,
+        "cut": "2025-11-03T16:00:00+00:00",
+        "p": 0.1,
+        "source": null
+      },
+      "start": {
+        "accuracy": 0.78,
+        "cut": "2025-11-03T16:00:00+00:00",
+        "held": false,
+        "informed": false,
+        "move": "keep",
+        "native": null,
+        "owner": null,
+        "p": 0.1,
+        "perceived": false,
+        "prices": {
+          "ask": -25.0,
+          "ask+buy": -1945.0,
+          "both": -85.0,
+          "buy": -1920.0,
+          "keep": 0,
+          "reserve": -60,
+          "wait": 0
+        },
+        "prior_buy": false,
+        "proposed": false,
+        "question": null,
+        "question_id": null,
+        "reserve": false,
+        "sent": false,
+        "source": null
+      }
+    },
+    {
+      "final": {
+        "available": true,
+        "buy": false,
+        "cases": 110,
+        "cut": "2025-11-10T16:00:00+00:00",
+        "p": 0.1,
+        "source": null
+      },
+      "start": {
+        "accuracy": 0.78,
+        "cut": "2025-11-10T16:00:00+00:00",
+        "held": false,
+        "informed": false,
+        "move": "keep",
+        "native": null,
+        "owner": null,
+        "p": 0.1,
+        "perceived": false,
+        "prices": {
+          "ask": -25.0,
+          "ask+buy": -1945.0,
+          "both": -85.0,
+          "buy": -1920.0,
+          "keep": 0,
+          "reserve": -60,
+          "wait": 0
+        },
+        "prior_buy": false,
+        "proposed": false,
+        "question": null,
+        "question_id": null,
+        "reserve": false,
+        "sent": false,
+        "source": null
+      }
+    }
+  ]
+}

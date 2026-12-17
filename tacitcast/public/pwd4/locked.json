@@ -1,0 +1,339 @@
+{
+  "seed": "pwd4-locked/1731",
+  "rule": "blocks sorted by (family, variable, frequency) then SHA-256; every third from offset",
+  "offset": 1,
+  "blocks": [
+    [
+      "task_114"
+    ],
+    [
+      "task_143"
+    ],
+    [
+      "task_119"
+    ],
+    [
+      "task_115"
+    ],
+    [
+      "task_160"
+    ],
+    [
+      "task_123",
+      "task_128",
+      "task_133",
+      "task_138",
+      "task_195"
+    ],
+    [
+      "task_126",
+      "task_131",
+      "task_136",
+      "task_141",
+      "task_198"
+    ],
+    [
+      "task_103",
+      "task_170",
+      "task_86",
+      "task_95"
+    ],
+    [
+      "task_148",
+      "task_153",
+      "task_158",
+      "task_167"
+    ],
+    [
+      "task_149",
+      "task_154",
+      "task_159",
+      "task_168"
+    ],
+    [
+      "task_108",
+      "task_175",
+      "task_180",
+      "task_185",
+      "task_190"
+    ],
+    [
+      "task_107",
+      "task_174",
+      "task_179",
+      "task_184",
+      "task_189"
+    ],
+    [
+      "task_51",
+      "task_73"
+    ],
+    [
+      "task_201",
+      "task_220"
+    ],
+    [
+      "task_205",
+      "task_225"
+    ],
+    [
+      "task_59",
+      "task_84"
+    ],
+    [
+      "task_55",
+      "task_79"
+    ],
+    [
+      "task_206",
+      "task_226"
+    ],
+    [
+      "task_214",
+      "task_238"
+    ],
+    [
+      "task_204",
+      "task_224"
+    ],
+    [
+      "task_46",
+      "task_65"
+    ],
+    [
+      "task_42",
+      "task_60"
+    ],
+    [
+      "task_57",
+      "task_81"
+    ],
+    [
+      "task_210",
+      "task_232"
+    ],
+    [
+      "task_199",
+      "task_218"
+    ],
+    [
+      "task_62"
+    ],
+    [
+      "task_77"
+    ],
+    [
+      "task_217"
+    ]
+  ],
+  "strata": [
+    [
+      "CiK-like",
+      "Diffuse Horizontal Irradiance",
+      "1 hour"
+    ],
+    [
+      "CiK-like",
+      "Direct Normal Irradiance",
+      "1 hour"
+    ],
+    [
+      "CiK-like",
+      "Direct Normal Irradiance",
+      "1 hour"
+    ],
+    [
+      "CiK-like",
+      "Direct Normal Irradiance",
+      "1 hour"
+    ],
+    [
+      "CiK-like",
+      "Global Horizontal Irradiance",
+      "1 hour"
+    ],
+    [
+      "CiK-like",
+      "electricity consumption",
+      "1 hour"
+    ],
+    [
+      "CiK-like",
+      "electricity consumption",
+      "1 hour"
+    ],
+    [
+      "CiK-like",
+      "number of cash withdrawals",
+      "1 day"
+    ],
+    [
+      "CiK-like",
+      "road occupancy rates",
+      "1 hour"
+    ],
+    [
+      "CiK-like",
+      "road occupancy rates",
+      "1 hour"
+    ],
+    [
+      "CiK-like",
+      "traffic",
+      "1 hour"
+    ],
+    [
+      "CiK-like",
+      "traffic",
+      "1 hour"
+    ],
+    [
+      "GIFT-CTX-like",
+      "CPU usage",
+      "1 minute"
+    ],
+    [
+      "GIFT-CTX-like",
+      "CPU usage",
+      "5 minutes"
+    ],
+    [
+      "GIFT-CTX-like",
+      "CPU usage",
+      "5 minutes"
+    ],
+    [
+      "GIFT-CTX-like",
+      "electricity consumption",
+      "1 hour"
+    ],
+    [
+      "GIFT-CTX-like",
+      "electricity consumption",
+      "1 hour"
+    ],
+    [
+      "GIFT-CTX-like",
+      "electricity usage",
+      "1 hour"
+    ],
+    [
+      "GIFT-CTX-like",
+      "sales",
+      "1 day"
+    ],
+    [
+      "GIFT-CTX-like",
+      "sales",
+      "1 day"
+    ],
+    [
+      "GIFT-CTX-like",
+      "sales volume",
+      "1 day"
+    ],
+    [
+      "GIFT-CTX-like",
+      "sales volume",
+      "1 day"
+    ],
+    [
+      "GIFT-CTX-like",
+      "speed",
+      "1 second"
+    ],
+    [
+      "GIFT-CTX-like",
+      "temperature reading",
+      "1 hour"
+    ],
+    [
+      "GIFT-CTX-like",
+      "temperature reading",
+      "1 hour"
+    ],
+    [
+      "GIFT-CTX-like",
+      "traffic",
+      "1 day"
+    ],
+    [
+      "GIFT-CTX-like",
+      "traffic",
+      "1 day"
+    ],
+    [
+      "GIFT-CTX-like",
+      "traffic",
+      "1 minute"
+    ]
+  ],
+  "tasks": [
+    "task_42",
+    "task_46",
+    "task_51",
+    "task_55",
+    "task_57",
+    "task_59",
+    "task_60",
+    "task_62",
+    "task_65",
+    "task_73",
+    "task_77",
+    "task_79",
+    "task_81",
+    "task_84",
+    "task_86",
+    "task_95",
+    "task_103",
+    "task_107",
+    "task_108",
+    "task_114",
+    "task_115",
+    "task_119",
+    "task_123",
+    "task_126",
+    "task_128",
+    "task_131",
+    "task_133",
+    "task_136",
+    "task_138",
+    "task_141",
+    "task_143",
+    "task_148",
+    "task_149",
+    "task_153",
+    "task_154",
+    "task_158",
+    "task_159",
+    "task_160",
+    "task_167",
+    "task_168",
+    "task_170",
+    "task_174",
+    "task_175",
+    "task_179",
+    "task_180",
+    "task_184",
+    "task_185",
+    "task_189",
+    "task_190",
+    "task_195",
+    "task_198",
+    "task_199",
+    "task_201",
+    "task_204",
+    "task_205",
+    "task_206",
+    "task_210",
+    "task_214",
+    "task_217",
+    "task_218",
+    "task_220",
+    "task_224",
+    "task_225",
+    "task_226",
+    "task_232",
+    "task_238"
+  ]
+}

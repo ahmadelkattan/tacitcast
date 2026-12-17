@@ -1,0 +1,16 @@
+day,origin,destination,kind,bin,units
+2025-09-08,East,E01,sale,DR-28,700
+2025-09-08,East,E02,sale,DR-28,320
+2025-09-08,East,E03,sale,DR-28,340
+2025-09-08,East,E04,sale,DR-28,160
+2025-09-08,East,E05,sale,DR-28,40
+2025-09-08,East,E06,sale,DR-28,260
+2025-09-08,East,E07,sale,DR-28,240
+2025-09-08,East,E08,sale,DR-28,40
+2025-09-08,East,E09,sale,DR-28,20
+2025-09-08,East,E10,sale,DR-28,40
+2025-09-08,East,E11,sale,DR-28,20
+2025-09-08,East,E12,sale,DR-28,20
+2025-09-08,East,E14,sale,DR-28,60
+2025-09-08,East,E15,sale,DR-28,40
+2025-09-08,East,West,sale,DR-28,840

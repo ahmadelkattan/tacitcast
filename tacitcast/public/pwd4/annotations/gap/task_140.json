@@ -1,0 +1,26 @@
+{"task": "task_140", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_5233", "quote": "cooling systems across the area to run at frequencies and intensities far beyond standard requirements"},
+     {"doc": "doc_5234", "quote": "Cooling systems across the area are operating at a frequency and intensity far beyond standard requirements"},
+     {"doc": "doc_5237", "quote": "the peak demand event recorded on 2013-12-19 between 00:00:00 and 01:00:00"}
+   ],
+   "start": [
+     {"doc": "doc_5230", "quote": "precisely at 2013-12-19 00:00:00", "form": "iso"},
+     {"doc": "doc_5237", "quote": "Event Window: 2013-12-19 00:00:00 to 01:00:00", "form": "iso"},
+     {"doc": "doc_5240", "quote": "Operational Event: 2013-12-19 from 00:00:00 to 01:00:00", "form": "iso"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_5231", "quote": "concluding at 01:00", "form": "end"},
+     {"doc": "doc_5230", "quote": "was sustained for a continuous sixty-minute duration before atmospheric stability was restored", "form": "length"},
+     {"doc": "doc_5239", "quote": "EVENT PERIOD: 2013-12-19 from 00:00:00 to 01:00:00 (One-Hour Window)", "form": "length"}
+   ],
+   "size": [
+     {"doc": "doc_5235", "quote": "limited the climb in electricity consumption to approximately 3x the usual baseline", "form": "literal"},
+     {"doc": "doc_5237", "quote": "the actualized load remained at approximately 300% of the baseline (3 times the usual electricity)", "form": "literal"},
+     {"doc": "doc_5240", "quote": "wattage escalation was contained at exactly 300% of the standard baseline", "form": "literal"}
+   ],
+   "start_needs": "none",
+   "notes": "The start and one-hour window are stated in docs 5230, 5231, 5237 and 5240; the observed 3x is in 5235, 5237 and 5240, while the 7x (700%) figures in docs 5234 and 5237 are unmitigated projections and were not used as size."
+  }
+]}

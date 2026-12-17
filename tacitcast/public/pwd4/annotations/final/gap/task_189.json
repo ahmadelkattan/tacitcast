@@ -1,0 +1,25 @@
+{
+ "task": "task_189",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_6961", "quote": "the mesh logic was leaking incremental bias into the signal processing stream"},
+    {"doc": "doc_6964", "quote": "the movement of data following the initiation of the sequence is categorized specifically as an additive trend"},
+    {"doc": "doc_6967", "quote": "the identification of a consistent step-wise gain"}
+   ],
+   "start": [
+    {"doc": "doc_6964", "quote": "the dataset observation window commences exactly at 2024-01-11 12:00:00", "form": "iso"},
+    {"doc": "doc_6966", "quote": "from the initial timestamp (2024-01-11 12:00:00)", "form": "iso"},
+    {"doc": "doc_6964", "quote": "the exact start at 2024-01-11 12:00:00", "form": "iso"}
+   ],
+   "end_or_length": [],
+   "size": [
+    {"doc": "doc_6966", "quote": "exactly 87.4 thousandths (0.0874)", "form": "literal"},
+    {"doc": "doc_6967", "quote": "recorded at exactly 87.4 thousandths", "form": "reworded"}
+   ],
+   "start_needs": "none",
+   "notes": "The start 2024-01-11 12:00:00 appears as a machine-format timestamp in doc_6964 and doc_6966, and the step size of 0.0874 per hour is stated as 87.4 thousandths in doc_6966 and doc_6967. The packet gives no end or duration, so no end witnesses were given. Documents 6966 to 6968 state a 156-hour compounding period ending at 2024-01-18 00:00:00; that is not in the reference and was not used."
+  }
+ ]
+}

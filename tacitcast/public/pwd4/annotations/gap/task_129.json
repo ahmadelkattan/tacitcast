@@ -1,0 +1,9 @@
+{"task": "task_129", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_4786", "quote": "began recording a sudden and extreme atmospheric anomaly"}, {"doc": "doc_4791", "quote": "Investigation into the load spike reveals"}],
+   "start": [{"doc": "doc_4787", "quote": "At 12:00:00 on October 3, 2013, the local temperature began a sharp, vertical ascent", "form": "calendar"}, {"doc": "doc_4791", "quote": "during the interval beginning at 12:00:00 on October 3rd", "form": "calendar"}, {"doc": "doc_4790", "quote": "During the consumption hour of 2013-10-03 12:00:00 to 13:00:00", "form": "iso"}],
+   "end_or_length": [{"doc": "doc_4787", "quote": "lasting from 12:00:00 to 13:00:00", "form": "end"}, {"doc": "doc_4787", "quote": "persisted unabated for a total of sixty minutes", "form": "length"}, {"doc": "doc_4788", "quote": "lasting safe for sixty minutes, specifically from 12:00 to 13:00", "form": "length"}],
+   "size": [{"doc": "doc_4789", "quote": "a quadrupling (4x) of typical load requirements for this specific hour", "form": "literal"}, {"doc": "doc_4791", "quote": "The resulting 4x increase in consumption", "form": "literal"}, {"doc": "doc_4790", "quote": "experienced a quadrupling of the load compared to average baseline consumption", "form": "reworded"}],
+   "start_needs": "none",
+   "notes": "Start 12:00:00 on October 3 and the one-hour (sixty-minute) length ending 13:00:00 are stated in doc_4787 and doc_4788; size is 4x or quadrupling in docs 4789, 4790 and 4791."}
+]}

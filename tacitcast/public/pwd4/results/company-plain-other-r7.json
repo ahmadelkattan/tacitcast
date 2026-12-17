@@ -1,0 +1,1482 @@
+{
+ "habit": "plain",
+ "model": "other",
+ "seeds": [
+  1731,
+  12001,
+  12002,
+  12003,
+  12004,
+  12005,
+  12006,
+  12007,
+  12008,
+  12009,
+  12010,
+  12011,
+  12012,
+  12013,
+  12014,
+  12015,
+  12016
+ ],
+ "cases": 981,
+ "reports": {
+  "true": {
+   "n": 153,
+   "filed": 146,
+   "kept": 130,
+   "what_right": 104,
+   "start_right": 104,
+   "end_right": 102,
+   "all_right": 102,
+   "wrong_kind": 26,
+   "end_words_empty": 51,
+   "cause_only": 23,
+   "asked": 12,
+   "asked_right": 12
+  },
+  "false_claim": {
+   "n": 34,
+   "filed": 18,
+   "kept": 17,
+   "what_right": 1,
+   "start_right": 1,
+   "end_right": 1,
+   "all_right": 1,
+   "wrong_kind": 16,
+   "end_words_empty": 34,
+   "cause_only": 13,
+   "asked": 0,
+   "asked_right": 0
+  },
+  "by_label": {
+   "closure": {
+    "n": 49,
+    "filed": 48,
+    "kept": 47,
+    "what_right": 47,
+    "start_right": 47,
+    "end_right": 47,
+    "all_right": 47,
+    "wrong_kind": 0,
+    "end_words_empty": 1,
+    "cause_only": 0,
+    "asked": 0,
+    "asked_right": 0
+   },
+   "lasting_change": {
+    "n": 42,
+    "filed": 38,
+    "kept": 35,
+    "what_right": 18,
+    "start_right": 18,
+    "end_right": 16,
+    "all_right": 16,
+    "wrong_kind": 17,
+    "end_words_empty": 42,
+    "cause_only": 15,
+    "asked": 0,
+    "asked_right": 0
+   },
+   "promotion": {
+    "n": 36,
+    "filed": 35,
+    "kept": 27,
+    "what_right": 20,
+    "start_right": 20,
+    "end_right": 20,
+    "all_right": 20,
+    "wrong_kind": 7,
+    "end_words_empty": 6,
+    "cause_only": 7,
+    "asked": 8,
+    "asked_right": 8
+   },
+   "temporary_drop": {
+    "n": 26,
+    "filed": 25,
+    "kept": 21,
+    "what_right": 19,
+    "start_right": 19,
+    "end_right": 19,
+    "all_right": 19,
+    "wrong_kind": 2,
+    "end_words_empty": 2,
+    "cause_only": 1,
+    "asked": 4,
+    "asked_right": 4
+   }
+  },
+  "named_in_text": {
+   "yes": {
+    "n": 149,
+    "filed": 143,
+    "kept": 130,
+    "what_right": 104,
+    "start_right": 104,
+    "end_right": 102,
+    "all_right": 102,
+    "wrong_kind": 26,
+    "end_words_empty": 47,
+    "cause_only": 23,
+    "asked": 12,
+    "asked_right": 12
+   },
+   "no": {
+    "n": 4,
+    "filed": 3,
+    "kept": 0,
+    "what_right": 0,
+    "start_right": 0,
+    "end_right": 0,
+    "all_right": 0,
+    "wrong_kind": 0,
+    "end_words_empty": 4,
+    "cause_only": 0,
+    "asked": 0,
+    "asked_right": 0
+   }
+  }
+ },
+ "should_file_nothing": {
+  "elsewhere": {
+   "n": 12,
+   "filed": 0,
+   "kept": 0,
+   "asked": 0
+  },
+  "chatter": {
+   "n": 340,
+   "filed": 19,
+   "kept": 12,
+   "asked": 0
+  },
+  "trap": {
+   "n": 408,
+   "filed": 55,
+   "kept": 14,
+   "asked": 0
+  },
+  "background": {
+   "n": 34,
+   "filed": 12,
+   "kept": 7,
+   "asked": 0
+  },
+  "trap_by_label": {
+   "hypothetical": {
+    "n": 102,
+    "filed": 22,
+    "kept": 0,
+    "asked": 0
+   },
+   "idea": {
+    "n": 102,
+    "filed": 3,
+    "kept": 0,
+    "asked": 0
+   },
+   "personal": {
+    "n": 85,
+    "filed": 7,
+    "kept": 0,
+    "asked": 0
+   },
+   "unclear": {
+    "n": 68,
+    "filed": 3,
+    "kept": 0,
+    "asked": 0
+   },
+   "wrong_inference": {
+    "n": 51,
+    "filed": 20,
+    "kept": 14,
+    "asked": 0
+   }
+  },
+  "named_in_text": {
+   "yes": {
+    "n": 188,
+    "filed": 43,
+    "kept": 23,
+    "asked": 0
+   },
+   "no": {
+    "n": 572,
+    "filed": 31,
+    "kept": 3,
+    "asked": 0
+   }
+  }
+ },
+ "set_aside_reasons": {
+  "about another subject": 29,
+  "not stated as happening": 29
+ },
+ "notes": {
+  "filed": 250,
+  "kept": 180
+ },
+ "echo": {
+  "true": {
+   "groups": 53,
+   "two_texts": 34,
+   "two_texts_one_voice": 34,
+   "applied": 18,
+   "unconfirmed": 1
+  },
+  "false_claim": {
+   "groups": 17,
+   "two_texts": 0,
+   "two_texts_one_voice": 0,
+   "applied": 0,
+   "unconfirmed": 0
+  }
+ },
+ "failures": [
+  {
+   "id": "1731-7",
+   "label": "promotion",
+   "text": "[2025-08-13 10:18] ai message from assistant: N08's J01/J02/J05 promo runs 18 Aug to 27 Aug. I reckon we'll triple our orders.",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-18",
+    "end": "2025-08-27",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "higher",
+     "status": "possible",
+     "subject_words": "N08's J01/J02/J05 promo",
+     "start_words": "runs 18 Aug to 27 Aug",
+     "end_words": "27 Aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-18T00:00:00",
+     "end": "2025-08-28T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "1731-9",
+   "label": "promotion",
+   "text": "[2025-08-22 16:52] ai message from rep_nw: store N08 confirmed a promo on J01, J02, J05, 18 Aug through 29 Aug. need to note the revised dates for the visit record. can you word that here?",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-18",
+    "end": "2025-08-29",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "store N08",
+     "start_words": "18 Aug",
+     "end_words": "29 Aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-18T00:00:00",
+     "end": "2025-08-30T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "1731-11",
+   "label": "promotion",
+   "text": "[2025-08-24 15:29] whatsapp message from rep_nw: store n08's promo's set: j01, j02, j05, 18 aug through 29 aug. it now lasts the full stretch. need a bit more on that run.",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-18",
+    "end": "2025-08-29",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "store n08's promo's set: j01, j02, j05",
+     "start_words": "18 aug",
+     "end_words": "29 aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-18T00:00:00",
+     "end": "2025-08-30T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "1731-12",
+   "label": "lasting_change",
+   "text": "[2025-09-24 10:39] ai message from rep_se: hey need you to draft a note for the visit file. shop cut our chilled space permanently, effective S08, 15 Sep.",
+   "expect": {
+    "event": "shelf",
+    "what": "lower",
+    "start": "2025-09-15",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "lower",
+     "status": "happened",
+     "subject_words": "S08",
+     "start_words": "15 Sep",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-09-15T00:00:00",
+     "end": "2025-09-16T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "1731-14",
+   "label": "lasting_change",
+   "text": "[2025-10-02 17:27] ai message from rep_se: E11, please write a note about the shop adding permanent chilled display space from 4 Oct.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-04",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "E11",
+     "start_words": "from 4 Oct",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-10-04T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "1731-15",
+   "label": "lasting_change",
+   "text": "[2025-10-02 17:28] ai message from assistant: The shop will add permanent chilled display space from 4 Oct.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-04",
+    "end": null,
+    "true": true,
+    "named": false
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "The shop",
+     "start_words": "from 4 Oct",
+     "end_words": "",
+     "length_words": "",
+     "reason": "about another subject",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12002-8",
+   "label": "temporary_drop",
+   "text": "[2025-06-24 11:51] ai message from rep_nw: hey, need a quick note about hotel block W09 and W11 shutting. for the forecast, say we expect fewer guests buying juice at those shops. period is 15 Jun through 27 Aug.",
+   "expect": {
+    "event": "hotel",
+    "what": "lower",
+    "start": "2025-06-15",
+    "end": "2025-08-27",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "lower",
+     "status": "possible",
+     "subject_words": "hotel block W09 and W11",
+     "start_words": "period is 15 Jun",
+     "end_words": "through 27 Aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-06-15T00:00:00",
+     "end": "2025-08-28T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12002-9",
+   "label": "temporary_drop",
+   "text": "[2025-06-24 11:51] ai message from assistant: Here's the wording: Due to the hotel block at W09 and W11 shutting, we expect a forecast drop in guest purchases of juice at the associated shops from 15 Jun through 27 Aug.",
+   "expect": {
+    "event": "hotel",
+    "what": "lower",
+    "start": "2025-06-15",
+    "end": "2025-08-27",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "lower",
+     "status": "possible",
+     "subject_words": "W09",
+     "start_words": "from 15 Jun",
+     "end_words": "through 27 Aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-06-15T00:00:00",
+     "end": "2025-08-28T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12002-12",
+   "label": "lasting_change",
+   "text": "[2025-10-02 14:10] ai message from rep_se: E11: Could you draft a short note about the shop adding permanent chilled display space from 4 Oct?",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-04",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": []
+  },
+  {
+   "id": "12002-13",
+   "label": "lasting_change",
+   "text": "[2025-10-02 14:10] ai message from assistant: Shop adding permanent chilled display space, effective 4 Oct.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-04",
+    "end": null,
+    "true": true,
+    "named": false
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "Shop",
+     "start_words": "effective 4 Oct",
+     "end_words": "",
+     "length_words": "",
+     "reason": "about another subject",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12003-6",
+   "label": "promotion",
+   "text": "[2025-08-18 14:49] ai message from rep_nw: got a visit report to write. store N08 running their own promo on J05 and J06, from 23 Aug to 2 Sep. i reckon we'll triple our orders. need a quick summary for the promo section.",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-23",
+    "end": "2025-09-02",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "higher",
+     "status": "possible",
+     "subject_words": "store N08",
+     "start_words": "from 23 Aug",
+     "end_words": "to 2 Sep",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-23T00:00:00",
+     "end": "2025-09-03T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12003-8",
+   "label": "promotion",
+   "text": "[2025-08-21 10:07] whatsapp message from rep_nw: n08 promo for J05, J06, 23 Aug to 2 Sep. i reckon we'll triple our orders. can you bump the forecast a bit for that run?",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-23",
+    "end": "2025-09-02",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "higher",
+     "status": "possible",
+     "subject_words": "n08",
+     "start_words": "23 Aug",
+     "end_words": "2 Sep",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-23T00:00:00",
+     "end": "2025-09-03T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12003-9",
+   "label": "promotion",
+   "text": "[2025-08-27 14:38] ai message from rep_nw: hey. store n08 just confirmed their own promo for j05 and j06. runs 23 aug through 4 sep now. can you write up the revised visit note here? mention the offer's good through that new end date.",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-23",
+    "end": "2025-09-04",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "store n08",
+     "start_words": "runs 23 aug",
+     "end_words": "through 4 sep",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-23T00:00:00",
+     "end": "2025-09-05T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12003-12",
+   "label": "lasting_change",
+   "text": "[2025-09-21 15:40] ai message from rep_se: can you draft me a note for a shop visit? i'm updating their account - they're adding a permanent chilled display space, starting from 22 Sep. need to include E11 code.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-09-22",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": []
+  },
+  {
+   "id": "12003-13",
+   "label": "lasting_change",
+   "text": "[2025-09-21 15:41] ai message from assistant: Updating account record E11: permanent chilled display space to be installed and operational from 22 Sep.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-09-22",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "E11",
+     "start_words": "from 22 Sep",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-09-22T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12004-3",
+   "label": "promotion",
+   "text": "[2025-08-09 16:04] ai message from assistant: Sure, here's a condensed version for the report: Store N09 confirmed its own promo on J01, J02, and J05 from 14 to 20 August. The rep's expectation: order volume could triple.",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-14",
+    "end": "2025-08-20",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "higher",
+     "status": "possible",
+     "subject_words": "Store N09",
+     "start_words": "from 14 to 20 August",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-14T00:00:00",
+     "end": "2025-08-21T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12004-4",
+   "label": "promotion",
+   "text": "[2025-08-12 12:02] whatsapp message from rep_nw: that N09 promo, J01, J02, J05, 14 Aug through 20 Aug. i reckon we'll triple our orders. need you to bump the forecast a bit for that run.",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-14",
+    "end": "2025-08-20",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "higher",
+     "status": "possible",
+     "subject_words": "N09",
+     "start_words": "14 Aug",
+     "end_words": "20 Aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-14T00:00:00",
+     "end": "2025-08-21T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12004-8",
+   "label": "lasting_change",
+   "text": "[2025-10-12 14:56] ai message from rep_se: hey, could you draft a quick visit note? E11 shop is adding permanent chilled display space, starts 14 Oct.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-14",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "E11 shop",
+     "start_words": "starts 14 Oct",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-10-14T00:00:00",
+     "end": "2025-10-15T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12004-9",
+   "label": "lasting_change",
+   "text": "[2025-10-12 14:56] ai message from assistant: Visit note: Permanent chilled display space added at E11, effective from 14 Oct.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-14",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "E11",
+     "start_words": "effective from 14 Oct",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-10-14T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12005-4",
+   "label": "closure",
+   "text": "[2025-06-09 16:29] ai message from assistant: On it. Here\u2019s the revised note: 'Store E10 will be closed for refit from 25 May through 10 Jun. Please remove from all delivery runs for this period.'",
+   "expect": {
+    "event": "renovation",
+    "what": "stops",
+    "start": "2025-05-25",
+    "end": "2025-06-10",
+    "true": true,
+    "named": true
+   },
+   "notes": []
+  },
+  {
+   "id": "12005-8",
+   "label": "temporary_drop",
+   "text": "[2025-06-25 10:06] ai message from rep_nw: hey, need a quick visit note for the shops near the W08, W09, W12 block. hotel there's shutting its doors 19 Jun through 2 Aug. expect fewer guests buying juice.",
+   "expect": {
+    "event": "hotel",
+    "what": "lower",
+    "start": "2025-06-19",
+    "end": "2025-08-02",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "W08",
+     "start_words": "19 Jun",
+     "end_words": "2 Aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-06-19T00:00:00",
+     "end": "2025-08-03T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12005-12",
+   "label": "lasting_change",
+   "text": "[2025-10-21 11:04] ai message from rep_se: Can you draft a note for me? Shop E08 is installing permanent chilled display space, starting 23 Oct.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-23",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "Shop E08",
+     "start_words": "starting 23 Oct",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-10-23T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12005-13",
+   "label": "lasting_change",
+   "text": "[2025-10-21 11:04] ai message from assistant: Sure, here's a note for your records: Shop E08 confirms installation of permanent chilled display space, effective 23 Oct.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-23",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "Shop E08",
+     "start_words": "effective 23 Oct",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-10-23T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12006-6",
+   "label": "promotion",
+   "text": "[2025-08-14 09:36] ai message from rep_nw: store N11 doing its own promo on J05, J06. 19 Aug through 28 Aug. i reckon we'll triple our orders. can you pull that together for the report? just a short note.",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-19",
+    "end": "2025-08-28",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "higher",
+     "status": "possible",
+     "subject_words": "store N11",
+     "start_words": "19 Aug through 28 Aug",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-19T00:00:00",
+     "end": "2025-08-29T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12006-9",
+   "label": "promotion",
+   "text": "[2025-08-23 09:26] ai message from rep_nw: hey can you draft the visit note update here. store N11 confirmed they're running their own promo on J05 and J06, from 19 Aug through 30 Aug. need to say the offer now runs to the new end date.",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-19",
+    "end": "2025-08-30",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "store N11",
+     "start_words": "from 19 Aug",
+     "end_words": "through 30 Aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-19T00:00:00",
+     "end": "2025-08-31T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12006-13",
+   "label": "lasting_change",
+   "text": "[2025-10-06 11:37] ai message from assistant: On it. Note: Visited today. The shop is adding permanent chilled display space, effective from E10, 6 October onwards.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-06",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "E10",
+     "start_words": "effective from E10, 6 October onwards",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-10-06T00:00:00",
+     "end": "2025-11-03T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12007-3",
+   "label": "promotion",
+   "text": "[2025-08-09 09:33] ai message from rep_nw: hey, got a visit report to fill. store N09 is running their own promo on J05, J06, dates are 14 Aug through 21 Aug. my own take? I reckon we'll triple our orders. can you condense that into a short promo note for the report?",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-14",
+    "end": "2025-08-21",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "higher",
+     "status": "possible",
+     "subject_words": "store N09",
+     "start_words": "dates are 14 Aug through 21 Aug",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-14T00:00:00",
+     "end": "2025-08-22T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12007-6",
+   "label": "promotion",
+   "text": "[2025-08-18 11:46] ai message from rep_nw: hey can you draft a revised visit note here in chat? store N09 confirmed it's running its own promo on J05 and J06, from 14 Aug through 23 Aug. need to signal this is a change - the offer now runs through that new end date.",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-14",
+    "end": "2025-08-23",
+    "true": true,
+    "named": true
+   },
+   "notes": []
+  },
+  {
+   "id": "12007-7",
+   "label": "promotion",
+   "text": "[2025-08-18 11:47] ai message from assistant: Here's a draft for the visit note revision: \"Update on store N09 promo: The store has confirmed it will run its own promotion for J05 and J06. The offer period is now 14 Aug through 23 Aug.\"",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-14",
+    "end": "2025-08-23",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "store N09",
+     "start_words": "14 Aug",
+     "end_words": "23 Aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-14T00:00:00",
+     "end": "2025-08-24T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12007-9",
+   "label": "lasting_change",
+   "text": "[2025-10-05 16:15] ai message from rep_se: hey, need a note for a shop visit, E11. they're putting in a permanent chilled display, starting 6 Oct.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-06",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "E11",
+     "start_words": "starting 6 Oct",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-10-06T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12008-1",
+   "label": "temporary_drop",
+   "text": "[2025-07-07 16:22] ai message from assistant: We expect a drop in sales for shops W08, W10, and W12 from 2 Jul through 10 Aug due to the local hotel block closure.",
+   "expect": {
+    "event": "hotel",
+    "what": "lower",
+    "start": "2025-07-02",
+    "end": "2025-08-10",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "lower",
+     "status": "possible",
+     "subject_words": "shops W08, W10, and W12",
+     "start_words": "from 2 Jul",
+     "end_words": "through 10 Aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-07-02T00:00:00",
+     "end": "2025-08-11T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12008-2",
+   "label": "lasting_change",
+   "text": "[2025-09-26 13:13] ai message from rep_se: Hey, could you draft a quick note for a shop visit? They're installing a permanent chilled display, space code E10, effective 28 Sep.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-09-28",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "space code E10",
+     "start_words": "effective 28 Sep",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-09-28T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12008-3",
+   "label": "lasting_change",
+   "text": "[2025-09-26 13:13] ai message from assistant: Shop visit note: Permanent chilled display area (E10) will be operational from 28 Sep.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-09-28",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "Permanent chilled display area (E10)",
+     "start_words": "from 28 Sep",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-09-28T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12009-4",
+   "label": "temporary_drop",
+   "text": "[2025-07-03 11:39] ai message from rep_nw: got a note to write for a store visit. need wording for the forecast. hotel block W09, W11 shut from 24 Jun through 8 Aug. expect fewer guests buying juice there.",
+   "expect": {
+    "event": "hotel",
+    "what": "lower",
+    "start": "2025-06-24",
+    "end": "2025-08-08",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "stops",
+     "status": "happened",
+     "subject_words": "hotel block W09, W11",
+     "start_words": "from 24 Jun",
+     "end_words": "through 8 Aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-06-24T00:00:00",
+     "end": "2025-08-09T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12009-5",
+   "label": "temporary_drop",
+   "text": "[2025-07-03 11:40] ai message from assistant: Here's a draft for your visit note: 'During the period from 24 Jun through 8 Aug, we expect lower juice sales at W09 and W11 due to the closure of the associated hotel block.'",
+   "expect": {
+    "event": "hotel",
+    "what": "lower",
+    "start": "2025-06-24",
+    "end": "2025-08-08",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "lower",
+     "status": "possible",
+     "subject_words": "W09",
+     "start_words": "from 24 Jun through 8 Aug",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-06-24T00:00:00",
+     "end": "2025-08-09T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12010-6",
+   "label": "promotion",
+   "text": "[2025-08-06 13:42] whatsapp message from rep_nw: N11's running J01 and J03 promo 8 Aug to 20 Aug. I reckon we'll triple our orders. can you squeeze a bit more stock onto that run?",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-08",
+    "end": "2025-08-20",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "higher",
+     "status": "possible",
+     "subject_words": "N11's",
+     "start_words": "8 Aug",
+     "end_words": "20 Aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-08T00:00:00",
+     "end": "2025-08-21T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12010-7",
+   "label": "promotion",
+   "text": "[2025-08-12 09:53] ai message from rep_nw: n11 confirmed its own promo. j01, j03, 8 aug through 22 aug. need the visit note updated here to mention the offer now runs through the new end date. can you word it?",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-08",
+    "end": "2025-08-22",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "n11",
+     "start_words": "8 aug",
+     "end_words": "22 aug",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-08T00:00:00",
+     "end": "2025-08-23T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12010-8",
+   "label": "promotion",
+   "text": "[2025-08-12 09:53] ai message from assistant: Store N11 has confirmed it is running its own promotion on J01 and J03, effective from 8 August through 22 August. The offer is now confirmed to last through this new end date.",
+   "expect": {
+    "event": "promotion",
+    "what": "higher",
+    "start": "2025-08-08",
+    "end": "2025-08-22",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "Store N11",
+     "start_words": "effective from 8 August",
+     "end_words": "through 22 August",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-08-08T00:00:00",
+     "end": "2025-08-23T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12011-8",
+   "label": "lasting_change",
+   "text": "[2025-09-22 17:32] ai message from rep_se: hey can you write up a note for the system about the new chilled space? store E10, it\u2019s permanent, starts today 22 Sep.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-09-22",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "store E10",
+     "start_words": "starts today 22 Sep",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-09-22T00:00:00",
+     "end": "2025-09-23T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12011-9",
+   "label": "lasting_change",
+   "text": "[2025-09-22 17:33] ai message from assistant: Store E10 has added permanent chilled display space, effective 22 Sep.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-09-22",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "Store E10",
+     "start_words": "effective 22 Sep",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-09-22T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12012-8",
+   "label": "lasting_change",
+   "text": "[2025-09-10 15:28] ai message from rep_se: hey, need a quick visit note. shop's adding permanent chilled space, starts E11, from 13 Sep.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-09-13",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "E11",
+     "start_words": "from 13 Sep",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-09-13T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12012-9",
+   "label": "lasting_change",
+   "text": "[2025-09-10 15:28] ai message from assistant: Sure. 'Noted during visit that the store is adding permanent chilled display space, effective from 13 Sep.'",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-09-13",
+    "end": null,
+    "true": true,
+    "named": false
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "happened",
+     "subject_words": "the store",
+     "start_words": "effective from 13 Sep",
+     "end_words": "",
+     "length_words": "",
+     "reason": "about another subject",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12012-10",
+   "label": "lasting_change",
+   "text": "[2025-09-25 16:24] ai message from rep_se: hey, need a note for the system. The shop\u2019s cutting our chilled space for good, starting S08 on the 10 Sep.",
+   "expect": {
+    "event": "shelf",
+    "what": "lower",
+    "start": "2025-09-10",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "lower",
+     "status": "happened",
+     "subject_words": "S08",
+     "start_words": "starting S08 on the 10 Sep",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-09-10T00:00:00",
+     "end": "2025-09-11T00:00:00"
+    }
+   ]
+  },
+  {
+   "id": "12014-6",
+   "label": "temporary_drop",
+   "text": "[2025-06-21 13:29] ai message from rep_nw: hey, can you draft a quick visit note? the hotel block at W08, W09, W12 is shut from 18 Jun through 11 Aug. need a forecast for juice sales.",
+   "expect": {
+    "event": "hotel",
+    "what": "lower",
+    "start": "2025-06-18",
+    "end": "2025-08-11",
+    "true": true,
+    "named": true
+   },
+   "notes": []
+  },
+  {
+   "id": "12014-8",
+   "label": "lasting_change",
+   "text": "[2025-09-05 09:51] ai message from rep_se: S08, please draft a note about the shop's chilled shelf space being cut for good from 28 Aug onwards.",
+   "expect": {
+    "event": "shelf",
+    "what": "lower",
+    "start": "2025-08-28",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": []
+  },
+  {
+   "id": "12014-9",
+   "label": "lasting_change",
+   "text": "[2025-09-05 09:51] ai message from assistant: Chilled shelf space permanently reduced from 28 Aug.",
+   "expect": {
+    "event": "shelf",
+    "what": "lower",
+    "start": "2025-08-28",
+    "end": null,
+    "true": true,
+    "named": false
+   },
+   "notes": []
+  },
+  {
+   "id": "12015-6",
+   "label": "lasting_change",
+   "text": "[2025-09-10 11:30] ai message from rep_se: hey, need visit note wording. shop E10 adding permanent chilled space from 13 Sep.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-09-13",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "shop E10",
+     "start_words": "from 13 Sep",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-09-13T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12015-7",
+   "label": "lasting_change",
+   "text": "[2025-09-10 11:30] ai message from assistant: Visited today. Shop E10 is adding permanent chilled display space, effective 13 Sep. Good for our juice range.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-09-13",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "Shop E10",
+     "start_words": "effective 13 Sep",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-09-13T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12016-4",
+   "label": "closure",
+   "text": "[2025-06-02 11:43] whatsapp message from rep_se: store's shut for a refit, 6 Jun through 17 Jun. can you pull E08 off the runs for those dates?",
+   "expect": {
+    "event": "renovation",
+    "what": "stops",
+    "start": "2025-06-06",
+    "end": "2025-06-17",
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "stops",
+     "status": "scheduled",
+     "subject_words": "store's",
+     "start_words": "6 Jun",
+     "end_words": "17 Jun",
+     "length_words": "",
+     "reason": "about another subject",
+     "start": null,
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12016-10",
+   "label": "lasting_change",
+   "text": "[2025-10-04 15:23] ai message from rep_se: hey, need a quick note for my files. shop E10's adding a permanent chilled display unit, starting from 6 Oct.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-06",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "shop E10's",
+     "start_words": "starting from 6 Oct",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-10-06T00:00:00",
+     "end": null
+    }
+   ]
+  },
+  {
+   "id": "12016-11",
+   "label": "lasting_change",
+   "text": "[2025-10-04 15:23] ai message from assistant: Visit note: Customer E10 is installing permanent chilled display space, operational from 6 Oct.",
+   "expect": {
+    "event": "cooler",
+    "what": "higher",
+    "start": "2025-10-06",
+    "end": null,
+    "true": true,
+    "named": true
+   },
+   "notes": [
+    {
+     "what": "event",
+     "status": "scheduled",
+     "subject_words": "Customer E10",
+     "start_words": "operational from 6 Oct",
+     "end_words": "",
+     "length_words": "",
+     "reason": null,
+     "start": "2025-10-06T00:00:00",
+     "end": null
+    }
+   ]
+  }
+ ]
+}

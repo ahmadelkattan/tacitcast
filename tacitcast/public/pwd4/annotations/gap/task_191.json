@@ -1,0 +1,23 @@
+{"task": "task_191", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_7038", "quote": "The internal processing logic began adding a slight, fixed bias to the output buffer at the end of every computation cycle"},
+   {"doc": "doc_7037", "quote": "the internal processing logic adds a slight, fixed bias to the output buffer at the end of every computation cycle"},
+   {"doc": "doc_7039", "quote": "the observed drift is caused by a progressive accumulation within the system"}
+  ],
+  "start": [
+   {"doc": "doc_7040", "quote": "the signal processing path integrity remained compromised from 2024-03-11 17:00:00 until 14:00 on March 18", "form": "iso"},
+   {"doc": "doc_7034", "quote": "TIMESTAMP: March 11, 2024 | 17:00", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_7040", "quote": "the signal processing path integrity remained compromised from 2024-03-11 17:00:00 until 14:00 on March 18", "form": "end"},
+   {"doc": "doc_7041", "quote": "the signal processing path integrity was compromised until 14:00 on March 18", "form": "end"}
+  ],
+  "size": [
+   {"doc": "doc_7039", "quote": "The cumulative shift rate has been precisely quantified as 0.0097 units for every sixty minutes of operation", "form": "reworded"},
+   {"doc": "doc_7040", "quote": "the cumulative shift rate was 0.0097 units for every sixty minutes of operation", "form": "reworded"}
+  ],
+  "start_needs": "none",
+  "notes": "The change is open-ended, but documents end the compromise at 14:00 on March 18 (doc_7040, doc_7041); doc_7041 also calls the window eight days."
+ }
+]}

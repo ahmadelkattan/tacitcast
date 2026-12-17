@@ -1,0 +1,37 @@
+{"task": "task_53", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_1964", "quote": "an abnormal equipment behavior coincided with a temporal window between 00:00:59 and 00:01:36 on October 8, 2025"},
+   {"doc": "doc_1963", "quote": "a series of technical inconsistencies that began to manifest within the onboard hardware modules"}
+  ],
+  "start": [
+   {"doc": "doc_1964", "quote": "an abnormal equipment behavior coincided with a temporal window between 00:00:59 and 00:01:36 on October 8, 2025", "form": "calendar"},
+   {"doc": "doc_1965", "quote": "documented between 00:00:59 and 00:01:36", "form": "partial"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_1964", "quote": "between 00:00:59 and 00:01:36", "form": "end"},
+   {"doc": "doc_1965", "quote": "documented between 00:00:59 and 00:01:36", "form": "end"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Window 00:00:59 to 00:01:36 on 2025-10-08, inclusive. doc_1965 states a 'ninety-seven-second interval', which conflicts with the 37-second clock window, so it is not used as a length witness and no length witness is given. value is null, so size is empty."
+ },
+ {"k": 1,
+  "event": [
+   {"doc": "doc_1966", "quote": "specifically from 00:03:25 to 00:03:41 on the same date"},
+   {"doc": "doc_1967", "quote": "a second timeframe, occurring from 00:03:25 to 00:03:41, was affected by specific conditions"}
+  ],
+  "start": [
+   {"doc": "doc_1966", "quote": "specifically from 00:03:25 to 00:03:41 on the same date", "form": "partial"},
+   {"doc": "doc_1967", "quote": "occurring from 00:03:25 to 00:03:41", "form": "partial"},
+   {"doc": "doc_1965", "quote": "Date: October 8, 2025", "form": "partial"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_1966", "quote": "the second identifiable period (00:03:25 – 00:03:41)", "form": "end"},
+   {"doc": "doc_1967", "quote": "occurring from 00:03:25 to 00:03:41", "form": "end"}
+  ],
+  "size": [],
+  "start_needs": "join",
+  "notes": "Window 00:03:25 to 00:03:41 on 2025-10-08, inclusive. The date comes from the doc_1965 header and the clock times from doc_1966 and doc_1967. No document states the length. value is null, so size is empty."
+ }
+]}

@@ -1,0 +1,176 @@
+seed: 1731
+# Two years of complete Monday–Sunday weeks. All event starts are inclusive.
+start: '2024-01-01'
+weeks: 104
+company: Vellorusk Foods
+demand:
+  weekday: [0.94, 0.90, 0.97, 1.03, 1.16, 1.18, 0.82]
+  summer_peak_day: 201
+  juice_amplitude: 0.24
+  snack_amplitude: 0.05
+  annual_growth: 0.047
+  day_noise: 0.026
+  store_noise: 0.14
+  # Matched only in broad outline to M5 FOODS. See docs/data-tour.md.
+  weekly_persistence: 0.72
+  weekly_sd: 0.32
+  batch_cv: 0.27
+  assortment_noise: 0.36
+  region_scale: [1.04, 1.12, 0.98, 0.94]
+  store_cases: [17, 12, 10, 9, 8, 8, 5, 4.2, 3.2, 2.8, 2.5, 0.52, 0.38, 0.42, 0.47]
+supply:
+  plant_weekday: [1.09, 1.12, 1.15, 1.13, 1.12, 0.79, 0.60]
+  weekly_plan_noise: 0.035
+  depot_review_noise: 0.08
+  output_noise: 0.024
+  adjustment_days: 28
+  central_cover_days: 5.0
+  depot_cover_days: 3.0
+  material_cover_days: 11
+  material_lead_days: 3
+  invoice_lag_days: 1
+# See docs/evaluation-plan.md for the evidence and its limits. Inclusive day
+# offsets/durations and lists of locations are scenario assumptions (design).
+events:
+  fridge:
+    start: '2025-02-20'
+    customers_options: [[N09], [N11], [N10]]
+    products: [J01, J02, J03, J04]
+    ranges:
+      offset: [-10, 10]  # Design, midwinter repair
+      days: [4, 10]  # Design, service wait
+      loss: [0.40, 0.80]  # Huse et al. (2016) fig 2, display proxy with backup
+      recovery: [0.0, 0.15]  # Gruen & Corsten fig 4, delayed purchase proxy
+      rebound_days: [1, 3]  # Design, first top-ups
+    no_recovery: 0.5
+  south:
+    start: '2025-03-12'
+    customers_options:
+      - [S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12]
+      - [S01, S03, S04, S06, S07, S08, S09, S11, S13, S14]
+      - [S01, S02, S03, S04, S05, S06, S07, S08, S09, S10, S11, S12, S13, S14, S15]
+    products: [J01, J02, J03, J04, J05, J06]
+    ranges:
+      offset: [-12, 12]  # Design, spring window
+      days: [16, 32]  # Design, several missed replenishments
+      delay: [1, 5]  # Design, store calls
+      gain: [0.12, 0.34]  # Gruen & Corsten (2008) fig 4, brand switch × rival volume × capture
+  renovation:
+    start: '2025-06-02'
+    customers_options: [[E08], [E09], [E10]]
+    slips: [0, 3, 7, 10]  # Design, completion delays including on time
+    ranges:
+      offset: [-9, 9]  # Design, builder availability
+      days: [6, 14]  # Design, planned days before slip, no orders during closure
+  hotel:
+    start: '2025-06-20'
+    customers_options: [[W08, W09, W12, W13], [W09, W11, W12], [W08, W10, W12, W14]]
+    products: [J01, J02, J03, J04, J05, J06]
+    ranges:
+      offset: [-10, 10]  # Design, summer arrivals
+      days: [49, 77]  # Design, summer occupancy
+      delay: [4, 14]  # Design, missed guests noticed late
+      loss: [0.10, 0.25]  # Newing et al. (2013) fig 5 × assumed visitor share lost
+  kiosks:
+    start: '2025-07-16'
+    customers_options: [[W12, W13, W14, W15], [W12, W13, W15], [W12, W14]]
+    ranges:
+      offset: [-7, 7]  # Design, summer road crew
+      days: [10, 24]  # Design, local diversion
+      loss: [0.10, 0.25]  # WisDOT survey in FHWA report pp 58–59, sales proxy
+  promotion:
+    start: '2025-08-18'
+    customers_options: [[N08], [N09], [N11]]
+    products_options: [[J01, J02, J05], [J01, J03], [J05, J06]]
+    ranges:
+      offset: [-11, 11]  # Design, late summer deal
+      days: [8, 16]  # Design, owner-funded display
+      gain: [0.20, 0.60]  # ACCC supermarkets inquiry figs 4.9–4.10, Nakamura et al. (2014)
+  shelf:
+    start: '2025-09-11'
+    lasting: true
+    customers_options: [[S08], [S09], [S11]]
+    products: [J01, J02, J03, J04]
+    ranges:
+      offset: [-20, 20]  # Design, manager handover
+      delay: [6, 18]  # Design, next visit
+      loss: [0.034, 0.102]  # Eisend (2014), elasticity .17 × 20–60% fewer facings
+  cooler:
+    start: '2025-10-04'
+    lasting: true
+    customers_options: [[E11], [E08], [E10]]
+    products: [J01, J02, J03, J04]
+    ranges:
+      offset: [-21, 21]  # Design, equipment delivery
+      gain: [0.04, 0.18]  # Eisend (2014), .17 × ~25–100% effective space, proxy
+controls:
+  holiday:
+    start: '2024-05-22'
+    cycle_days: 354
+    days: 7
+    gain: 0.43
+  transfers:
+    start: '2025-09-08'
+    days: 21
+    origin: East
+    destination: West
+    sku: S02
+    cases: 42
+  stockout:
+    start: '2025-10-13'
+    days: 5
+    depot: North
+    sku: J03
+    max_inbound_cases: 0
+  false_claim:
+    start: '2025-11-10'
+    days: 7
+    customers: [S05]
+    speaker: rep_se
+    mention_probability: 1.0
+background:
+  routine:
+    start: '2024-01-01'
+    days: 728
+    probability: 0.76
+    max_minutes: 34
+    reasons: [changeover, cleaning, mechanical]
+  short_east: {start: '2025-01-07', days: 5, depot: East, sku: S01, max_inbound_cases: 0}
+  short_west: {start: '2025-04-09', days: 5, depot: West, sku: J06, max_inbound_cases: 0}
+  short_south: {start: '2025-09-26', days: 6, depot: South, sku: S04, max_inbound_cases: 0}
+  late_grain: {start: '2025-06-12', days: 2, material: Grain}
+  dip: {start: '2025-04-17', days: 1, customers: [E09], loss: 0.14}
+  spike: {start: '2025-08-06', days: 1, customers: [N10], gain: 0.18}
+  drift:
+    start: '2025-07-05'
+    lasting: true
+    customers: [W07]
+    ranges:
+      loss: [0.10, 0.20]  # Design, unexplained persistence challenge from previous fixture
+# Buyer, line team and field staff may learn different facts on different days.
+# Each value is [days from event start, probability of volunteering it].
+knowledge:
+  fridge: {rep_nw: [0, 0.0]}
+  south: {rep_se: [draw, 0.0]}
+  renovation: {rep_se: [-10, 0.68], planner: [-4, 0.0]}
+  kiosks: {rep_nw: [1, 0.0]}
+  promotion: {rep_nw: [-5, 0.52], planner: [-2, 0.0]}
+  transfers: {warehouse: [3, 0.0], finance: [7, 0.0]}
+  stockout: {warehouse: [0, 0.0]}
+  short_east: {warehouse: [1, 0.26]}
+  short_west: {warehouse: [0, 0.18]}
+  short_south: {warehouse: [1, 0.31]}
+  late_grain: {buyer: [0, 0.55]}
+  dip: {rep_se: [0, 0.18]}
+  spike: {rep_nw: [0, 0.25]}
+  hotel: {rep_nw: [draw, 0.62]}
+  shelf: {rep_se: [draw, 0.57]}
+  cooler: {rep_se: [-3, 0.64]}
+people:
+  planner: {name: Sela Varin, role: Dispatch planner, stages: [planning], regions: [All], reliability: 0.93, willingness: 0.88}
+  plant: {name: Riva Oltess, role: Plant manager, stages: [plant], regions: [All], reliability: 0.96, willingness: 0.85}
+  buyer: {name: Oren Peldri, role: Buyer, stages: [suppliers], regions: [All], reliability: 0.91, willingness: 0.76}
+  warehouse: {name: Leni Tavren, role: Warehouse lead, stages: [central, depots], regions: [All], reliability: 0.95, willingness: 0.81}
+  rep_nw: {name: Fenn Avelri, role: Regional rep, stages: [retail], regions: [North, West], reliability: 0.90, willingness: 0.93}
+  rep_se: {name: Torin Kelvi, role: Regional rep, stages: [retail], regions: [South, East], reliability: 0.78, willingness: 0.88}
+  finance: {name: Mira Dovren, role: Finance lead, stages: [billing], regions: [All], reliability: 0.98, willingness: 0.67}

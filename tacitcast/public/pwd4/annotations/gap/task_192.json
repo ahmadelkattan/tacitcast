@@ -1,0 +1,23 @@
+{"task": "task_192", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_7074", "quote": "During active data collection, it was observed that the system experienced a loss of proper sensor calibration"},
+   {"doc": "doc_7075", "quote": "the data exhibited a persistent and additive trend relative to actual conditions"},
+   {"doc": "doc_7076", "quote": "the stream exhibits a persistent and additive trend relative to actual conditions"}
+  ],
+  "start": [
+   {"doc": "doc_7072", "quote": "On January 10, 2024, at 18:00:00, this measurement device began operating outside of its nominal parameters", "form": "calendar"},
+   {"doc": "doc_7073", "quote": "An operational deviation was recorded at 18:00:00 on January 10, 2024", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_7077", "quote": "this hourly data drift progression continued uninterrupted until 11:00:00 on January 15, 2024", "form": "end"},
+   {"doc": "doc_7078", "quote": "On 2024-01-15 at 11:00:00, a critical hardware intervention was completed on the Sentinel-P12 unit", "form": "end"}
+  ],
+  "size": [
+   {"doc": "doc_7076", "quote": "the error magnitude within the sequence grows by exactly 0.0870 units with every sixty-minute increment", "form": "reworded"},
+   {"doc": "doc_7077", "quote": "the error magnitude in the sequence grows by exactly 0.0870 units with every sixty-minute increment", "form": "reworded"}
+  ],
+  "start_needs": "none",
+  "notes": "Start 18:00 on January 10 is in doc_7072 and doc_7073; drift stops at 11:00 on January 15 per doc_7077, and doc_7078 gives the same 11:00 as a restoration time; rate is written as 0.0870 in the documents against 0.087 in the change."
+ }
+]}

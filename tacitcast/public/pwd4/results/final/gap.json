@@ -1,0 +1,599 @@
+{
+ "summary": {
+  "reference_changes": 28,
+  "tasks": 27,
+  "labelled": 28,
+  "start_stated": 27,
+  "start_form": {
+   "None": 1,
+   "joined across documents": 1,
+   "one document": 3,
+   "one sentence": 12,
+   "one timestamp": 11
+  },
+  "finish_needed": 26,
+  "finish_stated": 26,
+  "finish_form": {
+   "None": 2,
+   "end": 21,
+   "length": 5
+  },
+  "length_reading": {
+   "end tick excluded": 1,
+   "length": 16
+  },
+  "size_needed": 15,
+  "size_stated": 15,
+  "all_fields_stated": 27,
+  "all_fields_in_one_document": 14,
+  "needs_a_join_across_documents": 13,
+  "by_kind": {
+   "correction/drift": {
+    "n": 2,
+    "complete": 2,
+    "single_document": 1
+   },
+   "correction/flat": {
+    "n": 9,
+    "complete": 9,
+    "single_document": 5
+   },
+   "excursion/flat": {
+    "n": 13,
+    "complete": 12,
+    "single_document": 5
+   },
+   "stop/flat": {
+    "n": 4,
+    "complete": 4,
+    "single_document": 3
+   }
+  },
+  "incomplete": [
+   "task_108#0"
+  ]
+ },
+ "changes": [
+  {
+   "task": "task_42",
+   "k": 0,
+   "kind": "correction",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one sentence",
+   "finish_form": "end",
+   "length_reading": [],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_51",
+   "k": 0,
+   "kind": "correction",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one document",
+   "finish_form": "end",
+   "length_reading": [],
+   "complete": true,
+   "single_document": [
+    "doc_1900"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_57",
+   "k": 0,
+   "kind": "correction",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one timestamp",
+   "finish_form": "end",
+   "length_reading": [],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_57",
+   "k": 1,
+   "kind": "correction",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "joined across documents",
+   "finish_form": "end",
+   "length_reading": [],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_86",
+   "k": 0,
+   "kind": "stop",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one sentence",
+   "finish_form": "length",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [
+    "doc_3192"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_103",
+   "k": 0,
+   "kind": "stop",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one timestamp",
+   "finish_form": "length",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_107",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one timestamp",
+   "finish_form": "length",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_108",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": false,
+    "finish": true,
+    "size": true
+   },
+   "start_form": null,
+   "finish_form": "end",
+   "length_reading": [
+    "length"
+   ],
+   "complete": false,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_123",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one sentence",
+   "finish_form": "end",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_126",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one sentence",
+   "finish_form": "end",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [
+    "doc_4669"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_128",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one sentence",
+   "finish_form": "end",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_131",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one sentence",
+   "finish_form": "end",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [
+    "doc_4877"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_133",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one timestamp",
+   "finish_form": "end",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [
+    "doc_4967"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_136",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one sentence",
+   "finish_form": "end",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [
+    "doc_5082"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_138",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one sentence",
+   "finish_form": "length",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_141",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one document",
+   "finish_form": "end",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_170",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one sentence",
+   "finish_form": "end",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_174",
+   "k": 0,
+   "kind": "stop",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one sentence",
+   "finish_form": "end",
+   "length_reading": [],
+   "complete": true,
+   "single_document": [
+    "doc_6451"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_175",
+   "k": 0,
+   "kind": "stop",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one timestamp",
+   "finish_form": "end",
+   "length_reading": [],
+   "complete": true,
+   "single_document": [
+    "doc_6481",
+    "doc_6483",
+    "doc_6484"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_184",
+   "k": 0,
+   "kind": "correction",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one document",
+   "finish_form": "end",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [
+    "doc_6783",
+    "doc_6784"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_189",
+   "k": 0,
+   "kind": "correction",
+   "shape": "drift",
+   "stated": {
+    "start": true,
+    "finish": null,
+    "size": true
+   },
+   "start_form": "one timestamp",
+   "finish_form": null,
+   "length_reading": [],
+   "complete": true,
+   "single_document": [
+    "doc_6966"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_190",
+   "k": 0,
+   "kind": "correction",
+   "shape": "drift",
+   "stated": {
+    "start": true,
+    "finish": null,
+    "size": true
+   },
+   "start_form": "one sentence",
+   "finish_form": null,
+   "length_reading": [],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_195",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one sentence",
+   "finish_form": "end",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_198",
+   "k": 0,
+   "kind": "excursion",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": true
+   },
+   "start_form": "one timestamp",
+   "finish_form": "length",
+   "length_reading": [
+    "length"
+   ],
+   "complete": true,
+   "single_document": [
+    "doc_7278"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_199",
+   "k": 0,
+   "kind": "correction",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one timestamp",
+   "finish_form": "end",
+   "length_reading": [],
+   "complete": true,
+   "single_document": [],
+   "labelled": true
+  },
+  {
+   "task": "task_201",
+   "k": 0,
+   "kind": "correction",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one timestamp",
+   "finish_form": "end",
+   "length_reading": [],
+   "complete": true,
+   "single_document": [
+    "doc_7385"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_205",
+   "k": 0,
+   "kind": "correction",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one timestamp",
+   "finish_form": "end",
+   "length_reading": [
+    "end tick excluded"
+   ],
+   "complete": true,
+   "single_document": [
+    "doc_7544"
+   ],
+   "labelled": true
+  },
+  {
+   "task": "task_210",
+   "k": 0,
+   "kind": "correction",
+   "shape": "flat",
+   "stated": {
+    "start": true,
+    "finish": true,
+    "size": null
+   },
+   "start_form": "one timestamp",
+   "finish_form": "end",
+   "length_reading": [],
+   "complete": true,
+   "single_document": [
+    "doc_7733"
+   ],
+   "labelled": true
+  }
+ ]
+}

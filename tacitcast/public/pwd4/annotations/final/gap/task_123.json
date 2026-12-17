@@ -1,0 +1,28 @@
+{
+  "task": "task_123",
+  "changes": [
+    {
+      "k": 0,
+      "event": [
+        {"doc": "doc_4567", "quote": "the consumption levels deviated significantly from all baseline expectations"},
+        {"doc": "doc_4566", "quote": "reached an amount exactly five times the standard usage levels"},
+        {"doc": "doc_4562", "quote": "showed a vertical trend profile as the simultaneous cooling load integrated into the municipal grid"}
+      ],
+      "start": [
+        {"doc": "doc_4559", "quote": "On 2012-10-09, an intense heat wave persisted across the Ardentia City region, with peak impact occurring between 18:00:00 and 21:00:00", "form": "calendar"},
+        {"doc": "doc_4558", "quote": "the extreme temperature event was specifically recorded from 18:00:00 to 21:00:00", "form": "partial"},
+        {"doc": "doc_4563", "quote": "Beginning at 18:00:00, significant changes in external conditions were recorded over a three-hour window", "form": "partial"}
+      ],
+      "end_or_length": [
+        {"doc": "doc_4563", "quote": "recorded over a three-hour window", "form": "length"},
+        {"doc": "doc_4558", "quote": "recorded from 18:00:00 to 21:00:00", "form": "end"}
+      ],
+      "size": [
+        {"doc": "doc_4567", "quote": "reached an amount exactly five times the standard usage levels established for this period", "form": "reworded"},
+        {"doc": "doc_4566", "quote": "resulted in a quantified five-fold increase in consumption", "form": "reworded"}
+      ],
+      "start_needs": "none",
+      "notes": "The 18:00:00 start and three-hour window appear in several documents, and the 5x level is given only as five times or five-fold. doc_4566 gives a 20:00:00 to 21:00:00 reporting period, which differs from the 18:00 start and was not used as a witness."
+    }
+  ]
+}

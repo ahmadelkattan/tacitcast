@@ -1,0 +1,30 @@
+{
+  "task": "task_128",
+  "changes": [
+    {
+      "k": 0,
+      "event": [
+        {"doc": "doc_4744", "quote": "the power grid is facing an unprecedented surge in demand"},
+        {"doc": "doc_4745", "quote": "the power grid is experiencing an unprecedented surge in demand across the region"},
+        {"doc": "doc_4746", "quote": "This 5-fold increase in consumption has forced grid management into a state of emergency response"}
+      ],
+      "start": [
+        {"doc": "doc_4740", "quote": "recorded between 18:00 and 21:00 on 2012-10-09", "form": "calendar"},
+        {"doc": "doc_4742", "quote": "During the early evening of October 9th, 2012", "form": "partial"},
+        {"doc": "doc_4741", "quote": "The intensity of this heat wave during the 18:00 to 21:00 window", "form": "partial"}
+      ],
+      "end_or_length": [
+        {"doc": "doc_4740", "quote": "for a precise three-hour window", "form": "length"},
+        {"doc": "doc_4743", "quote": "observed during this three-hour window", "form": "length"},
+        {"doc": "doc_4742", "quote": "a significant surge in air-conditioning use and total energy demand between 18:00 and 21:00", "form": "end"}
+      ],
+      "size": [
+        {"doc": "doc_4746", "quote": "This 5-fold increase in consumption", "form": "literal"},
+        {"doc": "doc_4743", "quote": "the 5x increase in regional electricity consumption", "form": "literal"},
+        {"doc": "doc_4745", "quote": "has resulted in a quintupling of standard power demand", "form": "reworded"}
+      ],
+      "start_needs": "none",
+      "notes": "The 18:00 to 21:00 window on 2012-10-09 and the three-hour length are stated, and the 5x level appears as 5x, 5-fold and quintupling. Other documents in the packet describe a historical 11-fold drop and freeze shutdowns; those are different events and were not used."
+    }
+  ]
+}

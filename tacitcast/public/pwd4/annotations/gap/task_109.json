@@ -1,0 +1,9 @@
+{"task": "task_109", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_3971", "quote": "Securing the perimeter results in most of the thoroughfare becoming inaccessible to public transit."}, {"doc": "doc_3972", "quote": "All lanes on the Cedar Glen Overpass, with the exception of one single travel lane, have been cordoned off."}],
+   "start": [{"doc": "doc_3970", "quote": "2024-03-19 09:00:00 - Following the arrival of specialized crews, the formal start time for site containment has been established and recorded.", "form": "iso"}, {"doc": "doc_3971", "quote": "Safety protocols were initiated at 09:00:00 on March 19th, 2024.", "form": "calendar"}],
+   "end_or_length": [{"doc": "doc_3972", "quote": "This temporary lane management system is being strictly enforced for a continuous period of 120 minutes.", "form": "length"}, {"doc": "doc_3973", "quote": "strict enforcement was maintained for a continuous period of 120 minutes.", "form": "length"}],
+   "size": [{"doc": "doc_3974", "quote": "leaving the segment utilized at only 10% of its standard historical average.", "form": "literal"}, {"doc": "doc_3974", "quote": "vehicle flow density through the segment is currently recorded at one-tenth of its historical average.", "form": "reworded"}],
+   "start_needs": "none",
+   "notes": "Start 09:00:00 on 2024-03-19 and a 120-minute enforcement period are stated; doc_3974 gives the 10% level both as a percentage and as one-tenth, and it is the only size witness."}
+]}

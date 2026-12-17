@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="640" viewBox="0 0 1080 640" role="img" aria-labelledby="title description">
+<title id="title">What changes when one component is removed?</title>
+<desc id="description">199 development tasks   ·   Mean scaled CRPS   ·   Lower scores are better. Points show mean reductions in error. Lines span paired 95% block bootstrap intervals.</desc>
+<rect width="1080" height="640" fill="white"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="30.00" y="42.00" fill="#152e42" font-size="30" font-weight="700" text-anchor="start">What changes when one component is removed?</text>
+<text x="30.00" y="71.00" fill="#4b6071" font-size="18" font-weight="400" text-anchor="start">199 development tasks   ·   Mean scaled CRPS   ·   Lower scores are better</text>
+<line x1="30.00" y1="91.00" x2="1050.00" y2="91.00" stroke="#cdd9e0" stroke-width="1"/>
+<line x1="31.00" y1="112.00" x2="31.00" y2="130.00" stroke="#006c5f" stroke-width="4"/>
+<text x="43.00" y="128.00" fill="#006c5f" font-size="18" font-weight="700" text-anchor="start">Stopped listener at round 3   ·   0.291312</text>
+<text x="697.00" y="167.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">Score</text>
+<text x="816.00" y="167.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">Gain</text>
+<text x="1046.00" y="167.00" fill="#4b6071" font-size="16" font-weight="700" text-anchor="end">95% interval</text>
+<text x="431.76" y="167.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="431.76" y1="178.00" x2="431.76" y2="383.00" stroke="#4b6071" stroke-width="1"/>
+<line x1="431.76" y1="466.00" x2="431.76" y2="508.00" stroke="#4b6071" stroke-width="1"/>
+<line x1="31.00" y1="422.00" x2="31.00" y2="440.00" stroke="#74488b" stroke-width="4"/>
+<text x="43.00" y="438.00" fill="#74488b" font-size="18" font-weight="700" text-anchor="start">Simulated people   ·   Learned routing after round 1   ·   Starting score 0.289648</text>
+<text x="31.00" y="207.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="start">Fresh record each round</text>
+<line x1="360.51" y1="201.00" x2="454.58" y2="201.00" stroke="#006c5f" stroke-width="3"/>
+<circle cx="417.09" cy="201.00" r="7" stroke="white" fill="#006c5f"/>
+<text x="697.00" y="207.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.290136</text>
+<text x="816.00" y="207.00" fill="#006c5f" font-size="17" font-weight="700" text-anchor="end">-0.001176</text>
+<text x="1046.00" y="207.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">[-0.00571, +0.00183]</text>
+<text x="31.00" y="259.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="start">Single mixed reading</text>
+<line x1="290.00" y1="253.00" x2="528.45" y2="253.00" stroke="#006c5f" stroke-width="3"/>
+<circle cx="424.83" cy="253.00" r="7" stroke="white" fill="#006c5f"/>
+<text x="697.00" y="259.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.290756</text>
+<text x="816.00" y="259.00" fill="#006c5f" font-size="17" font-weight="700" text-anchor="end">-0.000555</text>
+<text x="1046.00" y="259.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">[-0.01136, +0.00775]</text>
+<text x="31.00" y="311.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="start">Code checks only</text>
+<line x1="376.99" y1="305.00" x2="487.51" y2="305.00" stroke="#006c5f" stroke-width="3"/>
+<circle cx="431.32" cy="305.00" r="7" stroke="white" fill="#006c5f"/>
+<text x="697.00" y="311.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.291276</text>
+<text x="816.00" y="311.00" fill="#006c5f" font-size="17" font-weight="700" text-anchor="end">-0.000036</text>
+<text x="1046.00" y="311.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">[-0.00439, +0.00447]</text>
+<text x="31.00" y="363.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="start">Legacy time binding</text>
+<line x1="328.08" y1="357.00" x2="582.00" y2="357.00" stroke="#006c5f" stroke-width="3"/>
+<circle cx="466.57" cy="357.00" r="7" stroke="white" fill="#006c5f"/>
+<text x="697.00" y="363.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.294102</text>
+<text x="816.00" y="363.00" fill="#006c5f" font-size="17" font-weight="700" text-anchor="end">+0.002790</text>
+<text x="1046.00" y="363.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">[-0.00831, +0.01204]</text>
+<text x="31.00" y="492.00" fill="#152e42" font-size="18" font-weight="400" text-anchor="start">Two questions vs none</text>
+<line x1="377.95" y1="486.00" x2="467.39" y2="486.00" stroke="#74488b" stroke-width="3"/>
+<circle cx="426.39" cy="486.00" r="7" stroke="white" fill="#74488b"/>
+<text x="697.00" y="492.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">0.290078</text>
+<text x="816.00" y="492.00" fill="#74488b" font-size="17" font-weight="700" text-anchor="end">-0.000430</text>
+<text x="1046.00" y="492.00" fill="#152e42" font-size="17" font-weight="400" text-anchor="end">[-0.00431, +0.00286]</text>
+<line x1="30.00" y1="528.00" x2="1048.00" y2="528.00" stroke="#cdd9e0" stroke-width="1"/>
+<text x="30.00" y="559.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">Top rows show each variant’s score. Positive gain favors the complete listener over that variant.</text>
+<text x="30.00" y="582.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">The last row compares two questions with the first search alone, without stopping. Positive gain favors asking.</text>
+<text x="30.00" y="605.00" fill="#4b6071" font-size="16" font-weight="400" text-anchor="start">Bars span paired 95% block bootstrap intervals. They hold fitted models and predictions fixed.</text>
+</g></svg>

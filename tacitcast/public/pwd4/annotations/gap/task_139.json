@@ -1,0 +1,25 @@
+{"task": "task_139", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_5197", "quote": "the power distribution network experienced a massive load surge"},
+     {"doc": "doc_5196", "quote": "driven by the localized surge in energy consumption for refrigeration cycles"},
+     {"doc": "doc_5194", "quote": "building management systems across the district triggered maximum-capacity cooling protocols"}
+   ],
+   "start": [
+     {"doc": "doc_5192", "quote": "At 12:00 PM on October 3, 2013", "form": "calendar"},
+     {"doc": "doc_5198", "quote": "On October 3, 2013, a sixty-minute behavioral objective was implemented starting at 12:00 PM", "form": "calendar"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_5193", "quote": "was sustained for a specific sixty-minute window", "form": "length"},
+     {"doc": "doc_5194", "quote": "external heat began to dissipate at approximately 13:00:00 local time", "form": "end"},
+     {"doc": "doc_5198", "quote": "During this one-hour window", "form": "length"}
+   ],
+   "size": [
+     {"doc": "doc_5198", "quote": "an observed consumption of approximately 4x the usual levels", "form": "literal"},
+     {"doc": "doc_5197", "quote": "approximately four times the hourly baseline average", "form": "literal"},
+     {"doc": "doc_5199", "quote": "limited to approximately four times the usual levels", "form": "literal"}
+   ],
+   "start_needs": "none",
+   "notes": "The 12:00 start and one-hour span come from docs 5192, 5193 and 5198, and the 4x observed level from docs 5197-5199; doc_5199 also cites an unrestricted 10x projection, which was not used as size."
+  }
+]}

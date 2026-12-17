@@ -1,0 +1,3926 @@
+{
+  "arms": {
+    "colleague_direct_ordinary": {
+      "changes": 1,
+      "eligible": 39,
+      "gain": 0.005023522518646892,
+      "gold": {
+        "interval": [
+          0.0,
+          22.867369016321156
+        ],
+        "negative": 0,
+        "percent": 6.535876654865968,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 1,
+      "interval": [
+        0.0,
+        0.016164399072097657
+      ],
+      "loss": 0.3218145473375563,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          0.0,
+          24.211675611064848
+        ],
+        "negative": 0,
+        "percent": 7.042117134691122,
+        "zero": 0
+      },
+      "tie": 132,
+      "used": 0
+    },
+    "colleague_direct_target": {
+      "changes": 5,
+      "eligible": 39,
+      "gain": -0.0018966640056930233,
+      "gold": {
+        "interval": [
+          -24.85414922847646,
+          9.235504726987804
+        ],
+        "negative": 0,
+        "percent": -2.4676632683379744,
+        "zero": 0
+      },
+      "harm": 2,
+      "help": 3,
+      "interval": [
+        -0.014879330463848284,
+        0.007526068198202969
+      ],
+      "loss": 0.3287347338618962,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -25.94516994190973,
+          9.873380041891723
+        ],
+        "negative": 0,
+        "percent": -2.658797694976866,
+        "zero": 0
+      },
+      "tie": 128,
+      "used": 1
+    },
+    "colleague_issuerR_both": {
+      "changes": 1,
+      "eligible": 39,
+      "gain": -3.2135138785969735e-06,
+      "gold": {
+        "interval": [
+          -0.012937271641209164,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.004180956741260321,
+        "zero": 0
+      },
+      "harm": 1,
+      "help": 0,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "loss": 0.32684128337008184,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -0.014355031200198662,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.00450479540263531,
+        "zero": 0
+      },
+      "tie": 132,
+      "used": 0
+    },
+    "colleague_issuerR_ordinary": {
+      "changes": 0,
+      "eligible": 39,
+      "gain": 0.0,
+      "gold": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "loss": 0.32683806985620323,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "tie": 133,
+      "used": 0
+    },
+    "colleague_issuerR_target": {
+      "changes": 2,
+      "eligible": 39,
+      "gain": -0.000573730100447396,
+      "gold": {
+        "interval": [
+          -3.205484827608713,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.7464541376671434,
+        "zero": 0
+      },
+      "harm": 2,
+      "help": 0,
+      "interval": [
+        -0.0018507001466743966,
+        0.0
+      ],
+      "loss": 0.3274117999566506,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -3.4254203285810294,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.804271217268661,
+        "zero": 0
+      },
+      "tie": 131,
+      "used": 0
+    },
+    "colleague_issuer_both": {
+      "changes": 1,
+      "eligible": 39,
+      "gain": -3.2135138785969735e-06,
+      "gold": {
+        "interval": [
+          -0.012937271641209164,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.004180956741260321,
+        "zero": 0
+      },
+      "harm": 1,
+      "help": 0,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "loss": 0.32684128337008184,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -0.014355031200198662,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.00450479540263531,
+        "zero": 0
+      },
+      "tie": 132,
+      "used": 0
+    },
+    "colleague_issuer_ordinary": {
+      "changes": 0,
+      "eligible": 39,
+      "gain": 0.0,
+      "gold": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "loss": 0.32683806985620323,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "tie": 133,
+      "used": 0
+    },
+    "colleague_issuer_target": {
+      "changes": 2,
+      "eligible": 39,
+      "gain": -0.000573730100447396,
+      "gold": {
+        "interval": [
+          -3.205484827608713,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.7464541376671434,
+        "zero": 0
+      },
+      "harm": 2,
+      "help": 0,
+      "interval": [
+        -0.0018507001466743966,
+        0.0
+      ],
+      "loss": 0.3274117999566506,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -3.4254203285810294,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.804271217268661,
+        "zero": 0
+      },
+      "tie": 131,
+      "used": 0
+    },
+    "colleague_pwd4R_both": {
+      "changes": 52,
+      "eligible": 39,
+      "gain": 0.0573663579075209,
+      "gold": {
+        "interval": [
+          52.10354636145397,
+          93.77725645885275
+        ],
+        "negative": 0,
+        "percent": 74.63675897355053,
+        "zero": 0
+      },
+      "harm": 17,
+      "help": 35,
+      "interval": [
+        0.025420178999182967,
+        0.09274630632391431
+      ],
+      "loss": 0.26947171194868236,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          59.86968904355904,
+          94.0745209082545
+        ],
+        "negative": 0,
+        "percent": 80.4177965711977,
+        "zero": 0
+      },
+      "tie": 81,
+      "used": 14
+    },
+    "colleague_pwd4R_ordinary": {
+      "changes": 0,
+      "eligible": 39,
+      "gain": 0.0,
+      "gold": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "loss": 0.32683806985620323,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "tie": 133,
+      "used": 0
+    },
+    "colleague_pwd4R_target": {
+      "changes": 53,
+      "eligible": 39,
+      "gain": 0.050823998803573335,
+      "gold": {
+        "interval": [
+          29.69181151114883,
+          89.4111219847894
+        ],
+        "negative": 0,
+        "percent": 66.12479312159724,
+        "zero": 0
+      },
+      "harm": 18,
+      "help": 35,
+      "interval": [
+        0.0145969320946871,
+        0.08953987196929863
+      ],
+      "loss": 0.27601407105262993,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          32.75873172904361,
+          91.41845601840478
+        ],
+        "negative": 0,
+        "percent": 71.24653099486237,
+        "zero": 0
+      },
+      "tie": 80,
+      "used": 14
+    },
+    "colleague_pwd4_both": {
+      "changes": 52,
+      "eligible": 39,
+      "gain": 0.0573663579075209,
+      "gold": {
+        "interval": [
+          52.10354636145397,
+          93.77725645885275
+        ],
+        "negative": 0,
+        "percent": 74.63675897355053,
+        "zero": 0
+      },
+      "harm": 17,
+      "help": 35,
+      "interval": [
+        0.025420178999182967,
+        0.09274630632391431
+      ],
+      "loss": 0.26947171194868236,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          59.86968904355904,
+          94.0745209082545
+        ],
+        "negative": 0,
+        "percent": 80.4177965711977,
+        "zero": 0
+      },
+      "tie": 81,
+      "used": 14
+    },
+    "colleague_pwd4_ordinary": {
+      "changes": 0,
+      "eligible": 39,
+      "gain": 0.0,
+      "gold": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "loss": 0.32683806985620323,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "tie": 133,
+      "used": 0
+    },
+    "colleague_pwd4_target": {
+      "changes": 53,
+      "eligible": 39,
+      "gain": 0.050823998803573335,
+      "gold": {
+        "interval": [
+          29.69181151114883,
+          89.4111219847894
+        ],
+        "negative": 0,
+        "percent": 66.12479312159724,
+        "zero": 0
+      },
+      "harm": 18,
+      "help": 35,
+      "interval": [
+        0.0145969320946871,
+        0.08953987196929863
+      ],
+      "loss": 0.27601407105262993,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          32.75873172904361,
+          91.41845601840478
+        ],
+        "negative": 0,
+        "percent": 71.24653099486237,
+        "zero": 0
+      },
+      "tie": 80,
+      "used": 14
+    },
+    "colleague_restatement_both": {
+      "changes": 1,
+      "eligible": 39,
+      "gain": -3.2135138785969735e-06,
+      "gold": {
+        "interval": [
+          -0.012937271641209164,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.004180956741260321,
+        "zero": 0
+      },
+      "harm": 1,
+      "help": 0,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "loss": 0.32684128337008184,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -0.014355031200198662,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.00450479540263531,
+        "zero": 0
+      },
+      "tie": 132,
+      "used": 0
+    },
+    "colleague_restatement_ordinary": {
+      "changes": 0,
+      "eligible": 39,
+      "gain": 0.0,
+      "gold": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "loss": 0.32683806985620323,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "tie": 133,
+      "used": 0
+    },
+    "colleague_restatement_target": {
+      "changes": 1,
+      "eligible": 39,
+      "gain": -3.2135138785969735e-06,
+      "gold": {
+        "interval": [
+          -0.012937271641209164,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.004180956741260321,
+        "zero": 0
+      },
+      "harm": 1,
+      "help": 0,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "loss": 0.32684128337008184,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -0.014355031200198662,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.00450479540263531,
+        "zero": 0
+      },
+      "tie": 132,
+      "used": 0
+    },
+    "gold": {
+      "gain": 0.07686073015020677,
+      "gold": {
+        "interval": [
+          99.99999999999999,
+          100.00000000000001
+        ],
+        "negative": 0,
+        "percent": 100.0,
+        "zero": 0
+      },
+      "harm": 4,
+      "help": 47,
+      "interval": [
+        0.04157141176654221,
+        0.11311567998126129
+      ],
+      "loss": 0.24997733970599648,
+      "stack": {
+        "interval": [
+          95.01724873192364,
+          120.64293812459493
+        ],
+        "negative": 0,
+        "percent": 107.74556354958531,
+        "zero": 0
+      },
+      "tie": 82
+    },
+    "history": {
+      "changes": 0,
+      "eligible": 133,
+      "gain": 0.0,
+      "gold": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "loss": 0.32683806985620323,
+      "questions": 0,
+      "stack": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "tie": 133,
+      "used": 0
+    },
+    "issuer_listen": {
+      "changes": 1,
+      "eligible": 133,
+      "gain": -3.2135138785969735e-06,
+      "gold": {
+        "interval": [
+          -0.012937271641209164,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.004180956741260321,
+        "zero": 0
+      },
+      "harm": 1,
+      "help": 0,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "loss": 0.32684128337008184,
+      "questions": 0,
+      "stack": {
+        "interval": [
+          -0.014355031200198662,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.00450479540263531,
+        "zero": 0
+      },
+      "tie": 132,
+      "used": 1
+    },
+    "oracle_direct_ordinary": {
+      "changes": 24,
+      "eligible": 133,
+      "gain": -0.024317161465533497,
+      "gold": {
+        "interval": [
+          -111.25869943044688,
+          15.467993147136195
+        ],
+        "negative": 0,
+        "percent": -31.63795272047397,
+        "zero": 0
+      },
+      "harm": 8,
+      "help": 16,
+      "interval": [
+        -0.07313828527241505,
+        0.012015719660273252
+      ],
+      "loss": 0.3511552313217367,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -126.28521232167691,
+          16.56903271155059
+        ],
+        "negative": 0,
+        "percent": -34.08849045422603,
+        "zero": 0
+      },
+      "tie": 109,
+      "used": 24
+    },
+    "oracle_direct_target": {
+      "changes": 46,
+      "eligible": 133,
+      "gain": -0.014915906382069254,
+      "gold": {
+        "interval": [
+          -96.8629467698116,
+          19.508366041088614
+        ],
+        "negative": 0,
+        "percent": -19.406407346013392,
+        "zero": 0
+      },
+      "harm": 23,
+      "help": 23,
+      "interval": [
+        -0.05253824300780947,
+        0.017214199687087792
+      ],
+      "loss": 0.3417539762382724,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -103.84936831363653,
+          21.69666616755619
+        ],
+        "negative": 0,
+        "percent": -20.909542959690253,
+        "zero": 0
+      },
+      "tie": 87,
+      "used": 46
+    },
+    "oracle_issuerR_both": {
+      "changes": 5,
+      "eligible": 133,
+      "gain": 0.0028573260825349982,
+      "gold": {
+        "interval": [
+          0.08951493120857637,
+          11.109360141125235
+        ],
+        "negative": 0,
+        "percent": 3.7175370009509487,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 5,
+      "interval": [
+        6.101232398011189e-05,
+        0.007436113251048256
+      ],
+      "loss": 0.3239807437736682,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          0.09326433615946732,
+          12.716196365431243
+        ],
+        "negative": 0,
+        "percent": 4.005481191838952,
+        "zero": 0
+      },
+      "tie": 128,
+      "used": 5
+    },
+    "oracle_issuerR_ordinary": {
+      "changes": 5,
+      "eligible": 133,
+      "gain": 0.0028573260825349982,
+      "gold": {
+        "interval": [
+          0.08951493120857637,
+          11.109360141125235
+        ],
+        "negative": 0,
+        "percent": 3.7175370009509487,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 5,
+      "interval": [
+        6.101232398011189e-05,
+        0.007436113251048256
+      ],
+      "loss": 0.3239807437736682,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          0.09326433615946732,
+          12.716196365431243
+        ],
+        "negative": 0,
+        "percent": 4.005481191838952,
+        "zero": 0
+      },
+      "tie": 128,
+      "used": 5
+    },
+    "oracle_issuerR_target": {
+      "changes": 4,
+      "eligible": 133,
+      "gain": 0.0022427598037326217,
+      "gold": {
+        "interval": [
+          0.08951493120857637,
+          8.265692886175461
+        ],
+        "negative": 0,
+        "percent": 2.9179527690534024,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 4,
+      "interval": [
+        6.101232398011189e-05,
+        0.00558094143367197
+      ],
+      "loss": 0.3245953100524706,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          0.09326433615946732,
+          9.459359465096947
+        ],
+        "negative": 0,
+        "percent": 3.143964655127318,
+        "zero": 0
+      },
+      "tie": 129,
+      "used": 4
+    },
+    "oracle_issuer_both": {
+      "changes": 3,
+      "eligible": 133,
+      "gain": 0.0006726647398626312,
+      "gold": {
+        "interval": [
+          -0.0077890255038192725,
+          2.9646851623395176
+        ],
+        "negative": 0,
+        "percent": 0.8751734969835199,
+        "zero": 0
+      },
+      "harm": 1,
+      "help": 2,
+      "interval": [
+        -6.626315439587558e-06,
+        0.00197604992898886
+      ],
+      "loss": 0.32616540511634057,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -0.008231119203078462,
+          3.4108611993871025
+        ],
+        "negative": 0,
+        "percent": 0.9429606163615066,
+        "zero": 0
+      },
+      "tie": 130,
+      "used": 3
+    },
+    "oracle_issuer_ordinary": {
+      "changes": 2,
+      "eligible": 133,
+      "gain": 0.0006758782537412282,
+      "gold": {
+        "interval": [
+          0.0,
+          2.9648675819820416
+        ],
+        "negative": 0,
+        "percent": 0.8793544537247803,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 2,
+      "interval": [
+        0.0,
+        0.00197604992898886
+      ],
+      "loss": 0.32616219160246196,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          0.0,
+          3.4189333548993566
+        ],
+        "negative": 0,
+        "percent": 0.9474654117641419,
+        "zero": 0
+      },
+      "tie": 131,
+      "used": 2
+    },
+    "oracle_issuer_target": {
+      "changes": 3,
+      "eligible": 133,
+      "gain": 0.00026935237627157704,
+      "gold": {
+        "interval": [
+          -0.00785058005257031,
+          1.2254899949761915
+        ],
+        "negative": 0,
+        "percent": 0.3504421253157357,
+        "zero": 0
+      },
+      "harm": 1,
+      "help": 2,
+      "interval": [
+        -6.678083528959336e-06,
+        0.0007244536082868626
+      ],
+      "loss": 0.32656871747993166,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -0.008557773965624802,
+          1.3423456426373102
+        ],
+        "negative": 0,
+        "percent": 0.3775858428365834,
+        "zero": 0
+      },
+      "tie": 130,
+      "used": 3
+    },
+    "oracle_pwd4R_both": {
+      "changes": 62,
+      "eligible": 133,
+      "gain": 0.06241149158593913,
+      "gold": {
+        "interval": [
+          57.118838026361644,
+          97.0736646993601
+        ],
+        "negative": 0,
+        "percent": 81.20075292541472,
+        "zero": 0
+      },
+      "harm": 19,
+      "help": 43,
+      "interval": [
+        0.026893923562849212,
+        0.09922271108269104
+      ],
+      "loss": 0.2644265782702641,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          62.88472803156544,
+          102.09342944107804
+        ],
+        "negative": 0,
+        "percent": 87.49020884599447,
+        "zero": 0
+      },
+      "tie": 71,
+      "used": 62
+    },
+    "oracle_pwd4R_ordinary": {
+      "changes": 28,
+      "eligible": 133,
+      "gain": 0.008009530229152715,
+      "gold": {
+        "interval": [
+          -33.85109062072576,
+          38.32384073049344
+        ],
+        "negative": 0,
+        "percent": 10.420835468905793,
+        "zero": 0
+      },
+      "harm": 5,
+      "help": 23,
+      "interval": [
+        -0.020491944840211856,
+        0.030592409695630905
+      ],
+      "loss": 0.3188285396270505,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -35.93771740353208,
+          42.66968920055494
+        ],
+        "negative": 0,
+        "percent": 11.227987902547618,
+        "zero": 0
+      },
+      "tie": 105,
+      "used": 28
+    },
+    "oracle_pwd4R_target": {
+      "changes": 63,
+      "eligible": 133,
+      "gain": 0.06730915982116227,
+      "gold": {
+        "interval": [
+          63.60937014837546,
+          102.2261264789068
+        ],
+        "negative": 0,
+        "percent": 87.57288629658068,
+        "zero": 0
+      },
+      "harm": 17,
+      "help": 46,
+      "interval": [
+        0.029469689094511867,
+        0.10577869692165427
+      ],
+      "loss": 0.2595289100350409,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          68.81382930651212,
+          109.45603805088633
+        ],
+        "negative": 0,
+        "percent": 94.35589985688841,
+        "zero": 0
+      },
+      "tie": 70,
+      "used": 63
+    },
+    "oracle_pwd4_both": {
+      "changes": 55,
+      "eligible": 133,
+      "gain": 0.056660767287782125,
+      "gold": {
+        "interval": [
+          47.5591709639768,
+          92.00819258050926
+        ],
+        "negative": 0,
+        "percent": 73.7187471118887,
+        "zero": 0
+      },
+      "harm": 17,
+      "help": 38,
+      "interval": [
+        0.022811998363719044,
+        0.0928247129564147
+      ],
+      "loss": 0.27017730256842115,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          53.05054493819753,
+          93.85285193628494
+        ],
+        "negative": 0,
+        "percent": 79.42867951739814,
+        "zero": 0
+      },
+      "tie": 78,
+      "used": 55
+    },
+    "oracle_pwd4_ordinary": {
+      "changes": 13,
+      "eligible": 133,
+      "gain": 0.0049158690934997945,
+      "gold": {
+        "interval": [
+          -9.754901184242224,
+          18.309999999480848
+        ],
+        "negative": 0,
+        "percent": 6.395813680006486,
+        "zero": 0
+      },
+      "harm": 2,
+      "help": 11,
+      "interval": [
+        -0.006133741166944777,
+        0.013483422423776559
+      ],
+      "loss": 0.3219222007627034,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -10.170655715941708,
+          20.877485708070605
+        ],
+        "negative": 0,
+        "percent": 6.89120549310446,
+        "zero": 0
+      },
+      "tie": 120,
+      "used": 13
+    },
+    "oracle_pwd4_target": {
+      "changes": 58,
+      "eligible": 133,
+      "gain": 0.06187606694127362,
+      "gold": {
+        "interval": [
+          55.159173769089776,
+          96.62349050201912
+        ],
+        "negative": 0,
+        "percent": 80.50413627394765,
+        "zero": 0
+      },
+      "harm": 16,
+      "help": 42,
+      "interval": [
+        0.025658897577026968,
+        0.09979115688425891
+      ],
+      "loss": 0.2649620029149296,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          61.24374224825531,
+          99.72754091618577
+        ],
+        "negative": 0,
+        "percent": 86.73963530909103,
+        "zero": 0
+      },
+      "tie": 75,
+      "used": 58
+    },
+    "oracle_restatement_both": {
+      "changes": 1,
+      "eligible": 133,
+      "gain": -3.2135138785969735e-06,
+      "gold": {
+        "interval": [
+          -0.012937271641209164,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.004180956741260321,
+        "zero": 0
+      },
+      "harm": 1,
+      "help": 0,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "loss": 0.32684128337008184,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -0.014355031200198662,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.00450479540263531,
+        "zero": 0
+      },
+      "tie": 132,
+      "used": 1
+    },
+    "oracle_restatement_ordinary": {
+      "changes": 0,
+      "eligible": 133,
+      "gain": 0.0,
+      "gold": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "harm": 0,
+      "help": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "loss": 0.32683806985620323,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "negative": 0,
+        "percent": 0.0,
+        "zero": 0
+      },
+      "tie": 133,
+      "used": 0
+    },
+    "oracle_restatement_target": {
+      "changes": 1,
+      "eligible": 133,
+      "gain": -3.2135138785969735e-06,
+      "gold": {
+        "interval": [
+          -0.012937271641209164,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.004180956741260321,
+        "zero": 0
+      },
+      "harm": 1,
+      "help": 0,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "loss": 0.32684128337008184,
+      "questions": 1,
+      "stack": {
+        "interval": [
+          -0.014355031200198662,
+          0.0
+        ],
+        "negative": 0,
+        "percent": -0.00450479540263531,
+        "zero": 0
+      },
+      "tie": 132,
+      "used": 1
+    },
+    "pwd4_listen": {
+      "changes": 52,
+      "eligible": 133,
+      "gain": 0.0573663579075209,
+      "gold": {
+        "interval": [
+          52.10354636145397,
+          93.77725645885275
+        ],
+        "negative": 0,
+        "percent": 74.63675897355053,
+        "zero": 0
+      },
+      "harm": 17,
+      "help": 35,
+      "interval": [
+        0.025420178999182967,
+        0.09274630632391431
+      ],
+      "loss": 0.26947171194868236,
+      "questions": 0,
+      "stack": {
+        "interval": [
+          59.86968904355904,
+          94.0745209082545
+        ],
+        "negative": 0,
+        "percent": 80.4177965711977,
+        "zero": 0
+      },
+      "tie": 81,
+      "used": 52
+    },
+    "stack": {
+      "gain": 0.07133540130850481,
+      "gold": {
+        "interval": [
+          82.88922796259929,
+          105.24404920859529
+        ],
+        "negative": 0,
+        "percent": 92.81124596279015,
+        "zero": 0
+      },
+      "harm": 5,
+      "help": 44,
+      "interval": [
+        0.0381485348285361,
+        0.10610625157412783
+      ],
+      "loss": 0.2555026685476984,
+      "stack": {
+        "interval": [
+          99.99999999999999,
+          100.00000000000001
+        ],
+        "negative": 0,
+        "percent": 100.0,
+        "zero": 0
+      },
+      "tie": 84
+    }
+  },
+  "blocks": 57,
+  "communication": {
+    "colleague_ordinary": {
+      "bad": 0,
+      "invalid_edit": 0,
+      "truncated": 0,
+      "words": 3809
+    },
+    "colleague_target": {
+      "bad": 0,
+      "invalid_edit": 2,
+      "truncated": 0,
+      "words": 3838
+    },
+    "oracle_ordinary": {
+      "bad": 0,
+      "invalid_edit": 1,
+      "truncated": 2,
+      "words": 5011
+    },
+    "oracle_target": {
+      "bad": 0,
+      "invalid_edit": 2,
+      "truncated": 5,
+      "words": 5385
+    }
+  },
+  "contrasts": {
+    "colleague_direct_ordinary vs colleague_direct_target": {
+      "active_blocks": 6,
+      "cluster_sd": 0.05706788491810794,
+      "gain": -0.006920186524339914,
+      "harm": 3,
+      "help": 3,
+      "independent_blocks": 1023,
+      "interval": [
+        -0.023810759910540623,
+        0.005747890588447138
+      ],
+      "losses": [
+        4,
+        102,
+        107
+      ],
+      "tie": 127,
+      "wins": [
+        45,
+        49,
+        66
+      ]
+    },
+    "colleague_issuerR_both vs colleague_issuerR_target": {
+      "active_blocks": 1,
+      "cluster_sd": 0.004269132925400547,
+      "gain": -0.000570516586568799,
+      "harm": 1,
+      "help": 0,
+      "independent_blocks": 6,
+      "interval": [
+        -0.0018507001466743966,
+        0.0
+      ],
+      "losses": [
+        76
+      ],
+      "tie": 132,
+      "wins": []
+    },
+    "colleague_issuerR_ordinary vs colleague_direct_ordinary": {
+      "active_blocks": 1,
+      "cluster_sd": 0.037296642196661414,
+      "gain": 0.005023522518646892,
+      "harm": 0,
+      "help": 1,
+      "independent_blocks": 437,
+      "interval": [
+        0.0,
+        0.016164399072097657
+      ],
+      "losses": [],
+      "tie": 132,
+      "wins": [
+        102
+      ]
+    },
+    "colleague_issuerR_ordinary vs colleague_issuerR_both": {
+      "active_blocks": 1,
+      "cluster_sd": 2.3858413469662318e-05,
+      "gain": -3.2135138785969735e-06,
+      "harm": 1,
+      "help": 0,
+      "independent_blocks": 1,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "losses": [
+        61
+      ],
+      "tie": 132,
+      "wins": []
+    },
+    "colleague_issuerR_ordinary vs colleague_issuerR_target": {
+      "active_blocks": 2,
+      "cluster_sd": 0.004268143077912241,
+      "gain": -0.000573730100447396,
+      "harm": 2,
+      "help": 0,
+      "independent_blocks": 6,
+      "interval": [
+        -0.0018507001466743966,
+        0.0
+      ],
+      "losses": [
+        61,
+        76
+      ],
+      "tie": 131,
+      "wins": []
+    },
+    "colleague_issuerR_target vs colleague_direct_target": {
+      "active_blocks": 7,
+      "cluster_sd": 0.04314913375754569,
+      "gain": -0.0013229339052456273,
+      "harm": 2,
+      "help": 5,
+      "independent_blocks": 585,
+      "interval": [
+        -0.014459007272710645,
+        0.008011063357716583
+      ],
+      "losses": [
+        4,
+        107
+      ],
+      "tie": 126,
+      "wins": [
+        45,
+        49,
+        61,
+        66,
+        76
+      ]
+    },
+    "colleague_issuer_both vs colleague_issuer_target": {
+      "active_blocks": 1,
+      "cluster_sd": 0.004269132925400547,
+      "gain": -0.000570516586568799,
+      "harm": 1,
+      "help": 0,
+      "independent_blocks": 6,
+      "interval": [
+        -0.0018507001466743966,
+        0.0
+      ],
+      "losses": [
+        76
+      ],
+      "tie": 132,
+      "wins": []
+    },
+    "colleague_issuer_ordinary vs colleague_direct_ordinary": {
+      "active_blocks": 1,
+      "cluster_sd": 0.037296642196661414,
+      "gain": 0.005023522518646892,
+      "harm": 0,
+      "help": 1,
+      "independent_blocks": 437,
+      "interval": [
+        0.0,
+        0.016164399072097657
+      ],
+      "losses": [],
+      "tie": 132,
+      "wins": [
+        102
+      ]
+    },
+    "colleague_issuer_ordinary vs colleague_issuer_both": {
+      "active_blocks": 1,
+      "cluster_sd": 2.3858413469662318e-05,
+      "gain": -3.2135138785969735e-06,
+      "harm": 1,
+      "help": 0,
+      "independent_blocks": 1,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "losses": [
+        61
+      ],
+      "tie": 132,
+      "wins": []
+    },
+    "colleague_issuer_ordinary vs colleague_issuer_target": {
+      "active_blocks": 2,
+      "cluster_sd": 0.004268143077912241,
+      "gain": -0.000573730100447396,
+      "harm": 2,
+      "help": 0,
+      "independent_blocks": 6,
+      "interval": [
+        -0.0018507001466743966,
+        0.0
+      ],
+      "losses": [
+        61,
+        76
+      ],
+      "tie": 131,
+      "wins": []
+    },
+    "colleague_issuer_target vs colleague_direct_target": {
+      "active_blocks": 7,
+      "cluster_sd": 0.04314913375754569,
+      "gain": -0.0013229339052456273,
+      "harm": 2,
+      "help": 5,
+      "independent_blocks": 585,
+      "interval": [
+        -0.014459007272710645,
+        0.008011063357716583
+      ],
+      "losses": [
+        4,
+        107
+      ],
+      "tie": 126,
+      "wins": [
+        45,
+        49,
+        61,
+        66,
+        76
+      ]
+    },
+    "colleague_pwd4R_both vs colleague_pwd4R_target": {
+      "active_blocks": 1,
+      "cluster_sd": 0.04895598360852991,
+      "gain": -0.006542359103947561,
+      "harm": 1,
+      "help": 0,
+      "independent_blocks": 753,
+      "interval": [
+        -0.021222774654268913,
+        0.0
+      ],
+      "losses": [
+        76
+      ],
+      "tie": 132,
+      "wins": []
+    },
+    "colleague_pwd4R_ordinary vs colleague_direct_ordinary": {
+      "active_blocks": 1,
+      "cluster_sd": 0.037296642196661414,
+      "gain": 0.005023522518646892,
+      "harm": 0,
+      "help": 1,
+      "independent_blocks": 437,
+      "interval": [
+        0.0,
+        0.016164399072097657
+      ],
+      "losses": [],
+      "tie": 132,
+      "wins": [
+        102
+      ]
+    },
+    "colleague_pwd4R_ordinary vs colleague_pwd4R_both": {
+      "active_blocks": 35,
+      "cluster_sd": 0.13034294175173256,
+      "gain": 0.0573663579075209,
+      "harm": 17,
+      "help": 35,
+      "independent_blocks": 5334,
+      "interval": [
+        0.025420178999182967,
+        0.09274630632391431
+      ],
+      "losses": [
+        11,
+        16,
+        53,
+        65,
+        70,
+        86,
+        99,
+        104,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124,
+        130
+      ],
+      "tie": 81,
+      "wins": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        36,
+        44,
+        45,
+        46,
+        47,
+        49,
+        58,
+        60,
+        62,
+        66,
+        68,
+        72,
+        90,
+        91,
+        92,
+        98,
+        100,
+        101,
+        102,
+        103,
+        105,
+        111,
+        123
+      ]
+    },
+    "colleague_pwd4R_ordinary vs colleague_pwd4R_target": {
+      "active_blocks": 36,
+      "cluster_sd": 0.1447488108218841,
+      "gain": 0.050823998803573335,
+      "harm": 18,
+      "help": 35,
+      "independent_blocks": 6579,
+      "interval": [
+        0.0145969320946871,
+        0.08953987196929863
+      ],
+      "losses": [
+        11,
+        16,
+        53,
+        65,
+        70,
+        76,
+        86,
+        99,
+        104,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124,
+        130
+      ],
+      "tie": 80,
+      "wins": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        36,
+        44,
+        45,
+        46,
+        47,
+        49,
+        58,
+        60,
+        62,
+        66,
+        68,
+        72,
+        90,
+        91,
+        92,
+        98,
+        100,
+        101,
+        102,
+        103,
+        105,
+        111,
+        123
+      ]
+    },
+    "colleague_pwd4R_target vs colleague_direct_target": {
+      "active_blocks": 37,
+      "cluster_sd": 0.14025123825451172,
+      "gain": -0.05272066280926636,
+      "harm": 36,
+      "help": 18,
+      "independent_blocks": 6176,
+      "interval": [
+        -0.09039847117937438,
+        -0.01709462869546257
+      ],
+      "losses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        36,
+        44,
+        45,
+        46,
+        47,
+        58,
+        60,
+        62,
+        66,
+        68,
+        72,
+        90,
+        91,
+        92,
+        98,
+        100,
+        101,
+        102,
+        103,
+        105,
+        107,
+        111,
+        123
+      ],
+      "tie": 79,
+      "wins": [
+        11,
+        16,
+        49,
+        53,
+        65,
+        70,
+        76,
+        86,
+        99,
+        104,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124,
+        130
+      ]
+    },
+    "colleague_pwd4_both vs colleague_issuer_both": {
+      "active_blocks": 35,
+      "cluster_sd": 0.1303445070434634,
+      "gain": -0.057369571421399486,
+      "harm": 36,
+      "help": 17,
+      "independent_blocks": 5335,
+      "interval": [
+        -0.09275195751968225,
+        -0.025423093071995608
+      ],
+      "losses": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        36,
+        44,
+        45,
+        46,
+        47,
+        49,
+        58,
+        60,
+        61,
+        62,
+        66,
+        68,
+        72,
+        90,
+        91,
+        92,
+        98,
+        100,
+        101,
+        102,
+        103,
+        105,
+        111,
+        123
+      ],
+      "tie": 80,
+      "wins": [
+        11,
+        16,
+        53,
+        65,
+        70,
+        86,
+        99,
+        104,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124,
+        130
+      ]
+    },
+    "colleague_pwd4_both vs colleague_pwd4_target": {
+      "active_blocks": 1,
+      "cluster_sd": 0.04895598360852991,
+      "gain": -0.006542359103947561,
+      "harm": 1,
+      "help": 0,
+      "independent_blocks": 753,
+      "interval": [
+        -0.021222774654268913,
+        0.0
+      ],
+      "losses": [
+        76
+      ],
+      "tie": 132,
+      "wins": []
+    },
+    "colleague_pwd4_ordinary vs colleague_direct_ordinary": {
+      "active_blocks": 1,
+      "cluster_sd": 0.037296642196661414,
+      "gain": 0.005023522518646892,
+      "harm": 0,
+      "help": 1,
+      "independent_blocks": 437,
+      "interval": [
+        0.0,
+        0.016164399072097657
+      ],
+      "losses": [],
+      "tie": 132,
+      "wins": [
+        102
+      ]
+    },
+    "colleague_pwd4_ordinary vs colleague_issuer_ordinary": {
+      "active_blocks": 0,
+      "cluster_sd": 0.0,
+      "gain": 0.0,
+      "harm": 0,
+      "help": 0,
+      "independent_blocks": null,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "losses": [],
+      "tie": 133,
+      "wins": []
+    },
+    "colleague_pwd4_ordinary vs colleague_pwd4_both": {
+      "active_blocks": 35,
+      "cluster_sd": 0.13034294175173256,
+      "gain": 0.0573663579075209,
+      "harm": 17,
+      "help": 35,
+      "independent_blocks": 5334,
+      "interval": [
+        0.025420178999182967,
+        0.09274630632391431
+      ],
+      "losses": [
+        11,
+        16,
+        53,
+        65,
+        70,
+        86,
+        99,
+        104,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124,
+        130
+      ],
+      "tie": 81,
+      "wins": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        36,
+        44,
+        45,
+        46,
+        47,
+        49,
+        58,
+        60,
+        62,
+        66,
+        68,
+        72,
+        90,
+        91,
+        92,
+        98,
+        100,
+        101,
+        102,
+        103,
+        105,
+        111,
+        123
+      ]
+    },
+    "colleague_pwd4_ordinary vs colleague_pwd4_target": {
+      "active_blocks": 36,
+      "cluster_sd": 0.1447488108218841,
+      "gain": 0.050823998803573335,
+      "harm": 18,
+      "help": 35,
+      "independent_blocks": 6579,
+      "interval": [
+        0.0145969320946871,
+        0.08953987196929863
+      ],
+      "losses": [
+        11,
+        16,
+        53,
+        65,
+        70,
+        76,
+        86,
+        99,
+        104,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124,
+        130
+      ],
+      "tie": 80,
+      "wins": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        36,
+        44,
+        45,
+        46,
+        47,
+        49,
+        58,
+        60,
+        62,
+        66,
+        68,
+        72,
+        90,
+        91,
+        92,
+        98,
+        100,
+        101,
+        102,
+        103,
+        105,
+        111,
+        123
+      ]
+    },
+    "colleague_pwd4_target vs colleague_direct_target": {
+      "active_blocks": 37,
+      "cluster_sd": 0.14025123825451172,
+      "gain": -0.05272066280926636,
+      "harm": 36,
+      "help": 18,
+      "independent_blocks": 6176,
+      "interval": [
+        -0.09039847117937438,
+        -0.01709462869546257
+      ],
+      "losses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        36,
+        44,
+        45,
+        46,
+        47,
+        58,
+        60,
+        62,
+        66,
+        68,
+        72,
+        90,
+        91,
+        92,
+        98,
+        100,
+        101,
+        102,
+        103,
+        105,
+        107,
+        111,
+        123
+      ],
+      "tie": 79,
+      "wins": [
+        11,
+        16,
+        49,
+        53,
+        65,
+        70,
+        76,
+        86,
+        99,
+        104,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124,
+        130
+      ]
+    },
+    "colleague_pwd4_target vs colleague_issuer_target": {
+      "active_blocks": 36,
+      "cluster_sd": 0.14288584513916822,
+      "gain": -0.05139772890402073,
+      "harm": 36,
+      "help": 18,
+      "independent_blocks": 6410,
+      "interval": [
+        -0.08962953562952422,
+        -0.01579869526157623
+      ],
+      "losses": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        36,
+        44,
+        45,
+        46,
+        47,
+        49,
+        58,
+        60,
+        61,
+        62,
+        66,
+        68,
+        72,
+        90,
+        91,
+        92,
+        98,
+        100,
+        101,
+        102,
+        103,
+        105,
+        111,
+        123
+      ],
+      "tie": 79,
+      "wins": [
+        11,
+        16,
+        53,
+        65,
+        70,
+        76,
+        86,
+        99,
+        104,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124,
+        130
+      ]
+    },
+    "colleague_restatement_both vs colleague_restatement_target": {
+      "active_blocks": 0,
+      "cluster_sd": 0.0,
+      "gain": 0.0,
+      "harm": 0,
+      "help": 0,
+      "independent_blocks": null,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "losses": [],
+      "tie": 133,
+      "wins": []
+    },
+    "colleague_restatement_ordinary vs colleague_direct_ordinary": {
+      "active_blocks": 1,
+      "cluster_sd": 0.037296642196661414,
+      "gain": 0.005023522518646892,
+      "harm": 0,
+      "help": 1,
+      "independent_blocks": 437,
+      "interval": [
+        0.0,
+        0.016164399072097657
+      ],
+      "losses": [],
+      "tie": 132,
+      "wins": [
+        102
+      ]
+    },
+    "colleague_restatement_ordinary vs colleague_restatement_both": {
+      "active_blocks": 1,
+      "cluster_sd": 2.3858413469662318e-05,
+      "gain": -3.2135138785969735e-06,
+      "harm": 1,
+      "help": 0,
+      "independent_blocks": 1,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "losses": [
+        61
+      ],
+      "tie": 132,
+      "wins": []
+    },
+    "colleague_restatement_ordinary vs colleague_restatement_target": {
+      "active_blocks": 1,
+      "cluster_sd": 2.3858413469662318e-05,
+      "gain": -3.2135138785969735e-06,
+      "harm": 1,
+      "help": 0,
+      "independent_blocks": 1,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "losses": [
+        61
+      ],
+      "tie": 132,
+      "wins": []
+    },
+    "colleague_restatement_target vs colleague_direct_target": {
+      "active_blocks": 6,
+      "cluster_sd": 0.04297358472088222,
+      "gain": -0.0018934504918144263,
+      "harm": 2,
+      "help": 4,
+      "independent_blocks": 580,
+      "interval": [
+        -0.014871181586277583,
+        0.007531708387635477
+      ],
+      "losses": [
+        4,
+        107
+      ],
+      "tie": 127,
+      "wins": [
+        45,
+        49,
+        61,
+        66
+      ]
+    },
+    "oracle_direct_ordinary vs oracle_direct_target": {
+      "active_blocks": 22,
+      "cluster_sd": 0.21969785028332187,
+      "gain": 0.009401255083464241,
+      "harm": 26,
+      "help": 24,
+      "independent_blocks": 15154,
+      "interval": [
+        -0.04398791655951611,
+        0.06794761110889927
+      ],
+      "losses": [
+        25,
+        30,
+        32,
+        38,
+        45,
+        46,
+        47,
+        49,
+        51,
+        57,
+        60,
+        65,
+        68,
+        77,
+        79,
+        88,
+        90,
+        92,
+        93,
+        94,
+        95,
+        107,
+        116,
+        117,
+        126,
+        130
+      ],
+      "tie": 83,
+      "wins": [
+        2,
+        14,
+        31,
+        44,
+        48,
+        53,
+        58,
+        59,
+        61,
+        62,
+        63,
+        64,
+        66,
+        67,
+        69,
+        73,
+        74,
+        76,
+        87,
+        89,
+        91,
+        103,
+        104,
+        105
+      ]
+    },
+    "oracle_issuerR_both vs oracle_issuerR_target": {
+      "active_blocks": 2,
+      "cluster_sd": 0.004572454434657632,
+      "gain": -0.0006145662788023768,
+      "harm": 1,
+      "help": 1,
+      "independent_blocks": 7,
+      "interval": [
+        -0.0019338121065466361,
+        1.5863043806993698e-05
+      ],
+      "losses": [
+        46
+      ],
+      "tie": 131,
+      "wins": [
+        30
+      ]
+    },
+    "oracle_issuerR_ordinary vs oracle_direct_ordinary": {
+      "active_blocks": 12,
+      "cluster_sd": 0.1674537401550856,
+      "gain": -0.027174487548068494,
+      "harm": 11,
+      "help": 16,
+      "independent_blocks": 8804,
+      "interval": [
+        -0.07519219617744616,
+        0.008815214654782801
+      ],
+      "losses": [
+        32,
+        44,
+        45,
+        50,
+        59,
+        63,
+        66,
+        69,
+        76,
+        89,
+        96
+      ],
+      "tie": 106,
+      "wins": [
+        30,
+        31,
+        46,
+        47,
+        49,
+        58,
+        60,
+        61,
+        62,
+        68,
+        77,
+        90,
+        92,
+        94,
+        95,
+        104
+      ]
+    },
+    "oracle_issuerR_ordinary vs oracle_issuerR_both": {
+      "active_blocks": 0,
+      "cluster_sd": 0.0,
+      "gain": 0.0,
+      "harm": 0,
+      "help": 0,
+      "independent_blocks": null,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "losses": [],
+      "tie": 133,
+      "wins": []
+    },
+    "oracle_issuerR_ordinary vs oracle_issuerR_target": {
+      "active_blocks": 2,
+      "cluster_sd": 0.004572454434657632,
+      "gain": -0.0006145662788023768,
+      "harm": 1,
+      "help": 1,
+      "independent_blocks": 7,
+      "interval": [
+        -0.0019338121065466361,
+        1.5863043806993698e-05
+      ],
+      "losses": [
+        46
+      ],
+      "tie": 131,
+      "wins": [
+        30
+      ]
+    },
+    "oracle_issuerR_target vs oracle_direct_target": {
+      "active_blocks": 22,
+      "cluster_sd": 0.13552910626245424,
+      "gain": -0.017158666185801877,
+      "harm": 24,
+      "help": 23,
+      "independent_blocks": 5767,
+      "interval": [
+        -0.05416032109132648,
+        0.014659844877550744
+      ],
+      "losses": [
+        25,
+        30,
+        32,
+        38,
+        44,
+        45,
+        47,
+        50,
+        51,
+        57,
+        59,
+        65,
+        76,
+        79,
+        88,
+        90,
+        92,
+        93,
+        96,
+        107,
+        116,
+        117,
+        126,
+        130
+      ],
+      "tie": 86,
+      "wins": [
+        2,
+        14,
+        31,
+        46,
+        48,
+        49,
+        53,
+        58,
+        60,
+        61,
+        62,
+        64,
+        66,
+        67,
+        69,
+        73,
+        74,
+        87,
+        89,
+        91,
+        103,
+        104,
+        105
+      ]
+    },
+    "oracle_issuer_both vs oracle_issuer_target": {
+      "active_blocks": 2,
+      "cluster_sd": 0.004944615409986723,
+      "gain": -0.00040331236359105415,
+      "harm": 1,
+      "help": 1,
+      "independent_blocks": 8,
+      "interval": [
+        -0.0018472235047609657,
+        0.0005931939490762932
+      ],
+      "losses": [
+        46
+      ],
+      "tie": 131,
+      "wins": [
+        30
+      ]
+    },
+    "oracle_issuer_ordinary vs oracle_direct_ordinary": {
+      "active_blocks": 12,
+      "cluster_sd": 0.16871533257515572,
+      "gain": -0.024993039719274725,
+      "harm": 9,
+      "help": 16,
+      "independent_blocks": 8937,
+      "interval": [
+        -0.07342538550035489,
+        0.011182638505526624
+      ],
+      "losses": [
+        32,
+        44,
+        45,
+        59,
+        63,
+        66,
+        69,
+        76,
+        96
+      ],
+      "tie": 108,
+      "wins": [
+        30,
+        31,
+        46,
+        47,
+        49,
+        58,
+        60,
+        61,
+        62,
+        68,
+        77,
+        90,
+        92,
+        94,
+        95,
+        104
+      ]
+    },
+    "oracle_issuer_ordinary vs oracle_issuer_both": {
+      "active_blocks": 1,
+      "cluster_sd": 2.3858413469662318e-05,
+      "gain": -3.2135138785969735e-06,
+      "harm": 1,
+      "help": 0,
+      "independent_blocks": 1,
+      "interval": [
+        -1.0177650654571438e-05,
+        0.0
+      ],
+      "losses": [
+        61
+      ],
+      "tie": 132,
+      "wins": []
+    },
+    "oracle_issuer_ordinary vs oracle_issuer_target": {
+      "active_blocks": 3,
+      "cluster_sd": 0.004943799446083962,
+      "gain": -0.0004065258774696511,
+      "harm": 2,
+      "help": 1,
+      "independent_blocks": 8,
+      "interval": [
+        -0.0018504130371927077,
+        0.0005902665699951056
+      ],
+      "losses": [
+        46,
+        61
+      ],
+      "tie": 130,
+      "wins": [
+        30
+      ]
+    },
+    "oracle_issuer_target vs oracle_direct_target": {
+      "active_blocks": 22,
+      "cluster_sd": 0.13815132071518765,
+      "gain": -0.015185258758340828,
+      "harm": 23,
+      "help": 23,
+      "independent_blocks": 5993,
+      "interval": [
+        -0.05296258209006216,
+        0.01721253447809833
+      ],
+      "losses": [
+        25,
+        30,
+        32,
+        38,
+        44,
+        45,
+        47,
+        51,
+        57,
+        59,
+        65,
+        76,
+        79,
+        88,
+        90,
+        92,
+        93,
+        96,
+        107,
+        116,
+        117,
+        126,
+        130
+      ],
+      "tie": 87,
+      "wins": [
+        2,
+        14,
+        31,
+        46,
+        48,
+        49,
+        53,
+        58,
+        60,
+        61,
+        62,
+        64,
+        66,
+        67,
+        69,
+        73,
+        74,
+        87,
+        89,
+        91,
+        103,
+        104,
+        105
+      ]
+    },
+    "oracle_pwd4R_both vs oracle_pwd4R_target": {
+      "active_blocks": 5,
+      "cluster_sd": 0.01758839327482735,
+      "gain": 0.004897668235223158,
+      "harm": 0,
+      "help": 5,
+      "independent_blocks": 98,
+      "interval": [
+        0.0008059824397200131,
+        0.009613441477336115
+      ],
+      "losses": [],
+      "tie": 128,
+      "wins": [
+        48,
+        54,
+        63,
+        65,
+        67
+      ]
+    },
+    "oracle_pwd4R_ordinary vs oracle_direct_ordinary": {
+      "active_blocks": 15,
+      "cluster_sd": 0.15683935902995141,
+      "gain": -0.032326691694686216,
+      "harm": 26,
+      "help": 8,
+      "independent_blocks": 7723,
+      "interval": [
+        -0.0784633372188355,
+        -0.0010064009719039228
+      ],
+      "losses": [
+        30,
+        31,
+        32,
+        44,
+        45,
+        46,
+        47,
+        50,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        66,
+        68,
+        69,
+        76,
+        89,
+        90,
+        91,
+        92,
+        96,
+        104,
+        105
+      ],
+      "tie": 99,
+      "wins": [
+        49,
+        54,
+        55,
+        65,
+        77,
+        94,
+        95,
+        130
+      ]
+    },
+    "oracle_pwd4R_ordinary vs oracle_pwd4R_both": {
+      "active_blocks": 30,
+      "cluster_sd": 0.13700424396449198,
+      "gain": 0.05440196135678641,
+      "harm": 14,
+      "help": 22,
+      "independent_blocks": 5893,
+      "interval": [
+        0.02079715557177643,
+        0.09145660966579117
+      ],
+      "losses": [
+        11,
+        16,
+        53,
+        70,
+        86,
+        99,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124
+      ],
+      "tie": 97,
+      "wins": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        36,
+        63,
+        74,
+        98,
+        100,
+        101,
+        102,
+        103,
+        111,
+        123,
+        130
+      ]
+    },
+    "oracle_pwd4R_ordinary vs oracle_pwd4R_target": {
+      "active_blocks": 32,
+      "cluster_sd": 0.14262045347691485,
+      "gain": 0.05929962959200957,
+      "harm": 14,
+      "help": 26,
+      "independent_blocks": 6387,
+      "interval": [
+        0.02430986296904567,
+        0.09789002809283084
+      ],
+      "losses": [
+        11,
+        16,
+        53,
+        70,
+        86,
+        99,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124
+      ],
+      "tie": 93,
+      "wins": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        36,
+        48,
+        54,
+        63,
+        65,
+        67,
+        74,
+        98,
+        100,
+        101,
+        102,
+        103,
+        111,
+        123,
+        130
+      ]
+    },
+    "oracle_pwd4R_target vs oracle_direct_target": {
+      "active_blocks": 40,
+      "cluster_sd": 0.15313045319958177,
+      "gain": -0.08222506620323154,
+      "harm": 57,
+      "help": 20,
+      "independent_blocks": 7362,
+      "interval": [
+        -0.12262569416489626,
+        -0.044229607899892685
+      ],
+      "losses": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        25,
+        30,
+        31,
+        32,
+        36,
+        38,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        57,
+        58,
+        59,
+        60,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        76,
+        79,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        96,
+        98,
+        100,
+        101,
+        102,
+        103,
+        105,
+        107,
+        111,
+        116,
+        117,
+        123,
+        126,
+        130
+      ],
+      "tie": 56,
+      "wins": [
+        11,
+        14,
+        16,
+        53,
+        54,
+        55,
+        61,
+        62,
+        70,
+        73,
+        74,
+        86,
+        87,
+        99,
+        104,
+        109,
+        112,
+        114,
+        120,
+        124
+      ]
+    },
+    "oracle_pwd4_both vs oracle_issuer_both": {
+      "active_blocks": 34,
+      "cluster_sd": 0.1366814150658242,
+      "gain": -0.05598810254791949,
+      "harm": 39,
+      "help": 17,
+      "independent_blocks": 5866,
+      "interval": [
+        -0.09216964508337841,
+        -0.022056358982024266
+      ],
+      "losses": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        31,
+        32,
+        36,
+        44,
+        45,
+        46,
+        47,
+        49,
+        58,
+        60,
+        61,
+        62,
+        64,
+        66,
+        68,
+        69,
+        90,
+        91,
+        92,
+        98,
+        100,
+        101,
+        102,
+        103,
+        105,
+        111,
+        123
+      ],
+      "tie": 77,
+      "wins": [
+        11,
+        16,
+        53,
+        65,
+        70,
+        86,
+        99,
+        104,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124,
+        130
+      ]
+    },
+    "oracle_pwd4_both vs oracle_pwd4_target": {
+      "active_blocks": 4,
+      "cluster_sd": 0.022330537620083763,
+      "gain": 0.0052152996534915,
+      "harm": 1,
+      "help": 4,
+      "independent_blocks": 157,
+      "interval": [
+        -3.0883791854910414e-05,
+        0.011443967106362099
+      ],
+      "losses": [
+        54
+      ],
+      "tie": 128,
+      "wins": [
+        48,
+        65,
+        67,
+        104
+      ]
+    },
+    "oracle_pwd4_ordinary vs oracle_direct_ordinary": {
+      "active_blocks": 13,
+      "cluster_sd": 0.17293088687872504,
+      "gain": -0.02923303055903329,
+      "harm": 15,
+      "help": 14,
+      "independent_blocks": 9389,
+      "interval": [
+        -0.07782767463240205,
+        0.00860867740208714
+      ],
+      "losses": [
+        31,
+        32,
+        44,
+        45,
+        46,
+        47,
+        59,
+        63,
+        64,
+        66,
+        69,
+        76,
+        92,
+        96,
+        105
+      ],
+      "tie": 104,
+      "wins": [
+        30,
+        49,
+        58,
+        60,
+        61,
+        62,
+        65,
+        68,
+        77,
+        90,
+        94,
+        95,
+        104,
+        130
+      ]
+    },
+    "oracle_pwd4_ordinary vs oracle_issuer_ordinary": {
+      "active_blocks": 9,
+      "cluster_sd": 0.036667732879741954,
+      "gain": -0.004239990839758567,
+      "harm": 11,
+      "help": 2,
+      "independent_blocks": 423,
+      "interval": [
+        -0.012247194514959833,
+        0.006515636158578882
+      ],
+      "losses": [
+        31,
+        32,
+        44,
+        45,
+        46,
+        47,
+        64,
+        66,
+        69,
+        92,
+        105
+      ],
+      "tie": 120,
+      "wins": [
+        65,
+        130
+      ]
+    },
+    "oracle_pwd4_ordinary vs oracle_pwd4_both": {
+      "active_blocks": 32,
+      "cluster_sd": 0.13098182649660475,
+      "gain": 0.051744898194282324,
+      "harm": 15,
+      "help": 28,
+      "independent_blocks": 5387,
+      "interval": [
+        0.020143174936158206,
+        0.08775577069266173
+      ],
+      "losses": [
+        11,
+        16,
+        53,
+        70,
+        86,
+        99,
+        104,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124
+      ],
+      "tie": 90,
+      "wins": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        36,
+        49,
+        58,
+        60,
+        62,
+        68,
+        90,
+        91,
+        98,
+        100,
+        101,
+        102,
+        103,
+        111,
+        123,
+        130
+      ]
+    },
+    "oracle_pwd4_ordinary vs oracle_pwd4_target": {
+      "active_blocks": 33,
+      "cluster_sd": 0.13807369922759627,
+      "gain": 0.05696019784777382,
+      "harm": 15,
+      "help": 32,
+      "independent_blocks": 5986,
+      "interval": [
+        0.023223560482881912,
+        0.09478857707597799
+      ],
+      "losses": [
+        11,
+        16,
+        53,
+        54,
+        70,
+        86,
+        99,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124
+      ],
+      "tie": 86,
+      "wins": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        36,
+        48,
+        49,
+        58,
+        60,
+        62,
+        65,
+        67,
+        68,
+        90,
+        91,
+        98,
+        100,
+        101,
+        102,
+        103,
+        104,
+        111,
+        123,
+        130
+      ]
+    },
+    "oracle_pwd4_target vs oracle_direct_target": {
+      "active_blocks": 39,
+      "cluster_sd": 0.15890932828197435,
+      "gain": -0.07679197332334287,
+      "harm": 55,
+      "help": 20,
+      "independent_blocks": 7929,
+      "interval": [
+        -0.11886346706350706,
+        -0.037238264761810344
+      ],
+      "losses": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        25,
+        30,
+        31,
+        32,
+        36,
+        38,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        51,
+        57,
+        58,
+        59,
+        60,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        76,
+        79,
+        88,
+        90,
+        91,
+        92,
+        93,
+        96,
+        98,
+        100,
+        101,
+        102,
+        103,
+        105,
+        107,
+        111,
+        116,
+        117,
+        123,
+        126,
+        130
+      ],
+      "tie": 58,
+      "wins": [
+        11,
+        14,
+        16,
+        53,
+        54,
+        61,
+        62,
+        70,
+        73,
+        74,
+        86,
+        87,
+        89,
+        99,
+        104,
+        109,
+        112,
+        114,
+        120,
+        124
+      ]
+    },
+    "oracle_pwd4_target vs oracle_issuer_target": {
+      "active_blocks": 35,
+      "cluster_sd": 0.14370508562045797,
+      "gain": -0.06160671456500204,
+      "harm": 43,
+      "help": 16,
+      "independent_blocks": 6484,
+      "interval": [
+        -0.09961254361734878,
+        -0.02549025162876352
+      ],
+      "losses": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        30,
+        31,
+        32,
+        36,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        58,
+        60,
+        61,
+        62,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        90,
+        91,
+        92,
+        98,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        111,
+        123
+      ],
+      "tie": 74,
+      "wins": [
+        11,
+        16,
+        53,
+        54,
+        70,
+        86,
+        99,
+        107,
+        109,
+        112,
+        114,
+        116,
+        117,
+        120,
+        124,
+        130
+      ]
+    },
+    "oracle_restatement_both vs oracle_restatement_target": {
+      "active_blocks": 0,
+      "cluster_sd": 0.0,
+      "gain": 0.0,
+      "harm": 0,
+      "help": 0,
+      "independent_blocks": null,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "losses": [],
+      "tie": 133,
+      "wins": []
+    },
+    "oracle_restatement_ordinary vs oracle_direct_ordinary": {
+      "active_blocks": 12,
+      "cluster_sd": 0.169410588133419,
+      "gain": -0.024317161465533497,
+      "harm": 8,
+      "help": 16,
+      "independent_blocks": 9011,
+      "interval": [
+        -0.07313828527241505,
+        0.012015719660273252
+      ],
+      "losses": [
+        44,
+        45,
+        59,
+        63,
+        66,
+        69,
+        76,
+        96
+      ],
+      "tie": 109,
+      "wins": [
+        30,
+        31,
+        46,
+        47,
+        49,
+        58,
+        60,
+        61,
+        62,
+        68,
+        77,
+        90,
+        92,
+        94,
+        95,
+        104
+      ]
+    },
+    "oracle_restatement_ordinary vs oracle_restatement_both": {
+      "active_blocks": 1,
+      "cluster_sd": 2.3858413469662318e-05,
+      "gain": -3.2135138785969735e-06,
+      "harm": 1,
+      "help": 0,
+      "independent_blocks": 1,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "losses": [
+        61
+      ],
+      "tie": 132,
+      "wins": []
+    },
+    "oracle_restatement_ordinary vs oracle_restatement_target": {
+      "active_blocks": 1,
+      "cluster_sd": 2.3858413469662318e-05,
+      "gain": -3.2135138785969735e-06,
+      "harm": 1,
+      "help": 0,
+      "independent_blocks": 1,
+      "interval": [
+        -1.0177650654571387e-05,
+        0.0
+      ],
+      "losses": [
+        61
+      ],
+      "tie": 132,
+      "wins": []
+    },
+    "oracle_restatement_target vs oracle_direct_target": {
+      "active_blocks": 22,
+      "cluster_sd": 0.1371132131873712,
+      "gain": -0.014912692868190656,
+      "harm": 23,
+      "help": 23,
+      "independent_blocks": 5903,
+      "interval": [
+        -0.05253824300780947,
+        0.01722383869040046
+      ],
+      "losses": [
+        25,
+        30,
+        32,
+        38,
+        44,
+        45,
+        47,
+        51,
+        57,
+        59,
+        65,
+        76,
+        79,
+        88,
+        90,
+        92,
+        93,
+        96,
+        107,
+        116,
+        117,
+        126,
+        130
+      ],
+      "tie": 87,
+      "wins": [
+        2,
+        14,
+        31,
+        46,
+        48,
+        49,
+        53,
+        58,
+        60,
+        61,
+        62,
+        64,
+        66,
+        67,
+        69,
+        73,
+        74,
+        87,
+        89,
+        91,
+        103,
+        104,
+        105
+      ]
+    }
+  },
+  "coverage": {
+    "strict": {
+      "assumed": {
+        "changes": 1,
+        "eligible": 133,
+        "harmful": 1,
+        "helpful": 0,
+        "tasks": 133,
+        "unsupported": 1
+      },
+      "corroborated": {
+        "changes": 0,
+        "eligible": 133,
+        "harmful": 0,
+        "helpful": 0,
+        "tasks": 133,
+        "unsupported": 0
+      },
+      "history": {
+        "changes": 0,
+        "eligible": 133,
+        "harmful": 0,
+        "helpful": 0,
+        "tasks": 133,
+        "unsupported": 0
+      },
+      "issuer": {
+        "changes": 1,
+        "eligible": 133,
+        "harmful": 1,
+        "helpful": 0,
+        "tasks": 133,
+        "unsupported": 1
+      },
+      "issuer_high": {
+        "changes": 1,
+        "eligible": 133,
+        "harmful": 1,
+        "helpful": 0,
+        "tasks": 133,
+        "unsupported": 1
+      },
+      "pwd4": {
+        "changes": 52,
+        "eligible": 133,
+        "harmful": 17,
+        "helpful": 35,
+        "tasks": 133,
+        "unsupported": 11
+      }
+    },
+    "thin1": {
+      "history": {
+        "changes": 0,
+        "eligible": 133,
+        "harmful": 0,
+        "helpful": 0,
+        "tasks": 133,
+        "unsupported": 0
+      },
+      "issuer": {
+        "changes": 1,
+        "eligible": 133,
+        "harmful": 1,
+        "helpful": 0,
+        "tasks": 133,
+        "unsupported": 1
+      }
+    },
+    "thin2": {
+      "history": {
+        "changes": 0,
+        "eligible": 133,
+        "harmful": 0,
+        "helpful": 0,
+        "tasks": 133,
+        "unsupported": 0
+      },
+      "issuer": {
+        "changes": 1,
+        "eligible": 133,
+        "harmful": 1,
+        "helpful": 0,
+        "tasks": 133,
+        "unsupported": 1
+      }
+    }
+  },
+  "native": [
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "document": "ce39b33dc878d1e0921388e85aaf0b6021629233febcdc45b099bb937c4f8c36",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "c3bb85769dfdad07d8ad85e1989d2453266aa7059f4fed99dfa8ec9a4739ec5e",
+      "row": 100
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "document": "517418cb2bfae59a1a59e2e9c1993c19444dc5a27c4515d977480c0233b179ef",
+      "native": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "receipt": "ec667aa6fdad566418d8906b194f00c2e11e4bd233b3c381cb0d1c490fb125c1",
+      "row": 101
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "document": "0cc12576933e150588f298382d628d5513d04dfca03620aa9ed68777121838b8",
+      "native": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "receipt": "43a4c5d5852982b424ff022de12acef772d936aef52fec316799967fe0481389",
+      "row": 33
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "document": "0b938811b6ed40df9eaa4b8c3c8feab8958ba0dbcaab2bfbc17c07dd17d8465f",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "3f61d4430a3f71beb4926a0ca60d19e653f52552e6ac0b9ac2bdb4c5b5a800fb",
+      "row": 4
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "document": "54af28d71858b2755d02e998ec6aa45da6de22f74926ad4237732d2714d6755e",
+      "native": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "receipt": "3df1c749c7a60ecee8eec1d218a4e9c539aedf09192c5c77b9b00db92e727723",
+      "row": 55
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "document": "39441ad406891ba62b0cff066974e70b36400d017373e834ce38ecc08153d465",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "065847a94f86f127389791e05a647cd5ac87017a55108f7d20f9c79475e984c5",
+      "row": 94
+    },
+    {
+      "archived": {
+        "evidence": 1,
+        "parsed": 1
+      },
+      "document": "556108e6500460cc74a2554907aa0237860eb8af8cc1ad4cb29e9c388ba39727",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "cc104bf6fb58b9a6f1b09d32018208d854e7e3b9b1db144f25e6495e5daab7b7",
+      "row": 41
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "document": "76a4effec532295ed77651c76fb77d7df37dece24b378d10acab050bbb5e7af0",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "61031171196c9bfefebcc1ea2eb5822550309cb004355c0e18f5ace0f227457c",
+      "row": 95
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "document": "56db076cef203cb42eaa035dcebdc23275ce7e424c0e482226410edad27d4309",
+      "native": {
+        "evidence": 0,
+        "parsed": 3
+      },
+      "receipt": "9289fbd40166640c818f4e82f7a35b5016eb1a57e014c63dfdb9368d992600dc",
+      "row": 70
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "document": "2d1da4cb3bcc2fc37c1dd1189902d2c69a0c211aaa64ce4f93d16b8d337e3656",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "ed8cbf56e46cc83b332baf8cf51a2c24c0642c29f2a6ff9a236aa8851b325b00",
+      "row": 120
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "document": "252c29b205ebdf0ad68bec714b4f3b4aeaf2076d762aa0c2187060d40fb27f6a",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "c8db45fa031a9ccf13a687f90d72aa064e5698c331dc789c4fdefcb9bb12b0b8",
+      "row": 116
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "document": "29fbd30f351e9015035e0d788e0aed5d6f6649979e6e53dcee343535813c1a08",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "badf1b598c0433dd92e9344fc48f97d60c73dcf523cd76d15ebac0305e9e120e",
+      "row": 74
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "document": "15b2abfae6d3e057d140a58c66714cfd20c159e787e4d94eb6712d925fc2a868",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "4107b847b5c1834b2db2a099cb0dbff5bb358a0e94217f594cfdb2382da87912",
+      "row": 7
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "document": "3a74f13d8e01237497090cb674f2fa89bc4b8ea1e83d39cbcb28f0127c822843",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "032db53178a7e470bf03bb1f033606d686f113ada556a773b195daa926b67613",
+      "row": 130
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "document": "03b5705d2e4eaa5aa8e9c086deff3b1151095464cec7af64d131f52d1517252e",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "63ae74e45968c6190e1e6d960fca0f7efc2ba3e5ea8b852f3e2c5f52c6056f11",
+      "row": 63
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "document": "087edba7f9fe7eccf85f3566e4dd8bb1fe41153f145a4ad1dbf74e0d92eecaa2",
+      "native": {
+        "evidence": 0,
+        "parsed": 3
+      },
+      "receipt": "0a078ed5759b5dc5b24f3eacc79e9585d34851a8c5a8e8edbdb313e9cca7dd04",
+      "row": 67
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "document": "cafca2d67dca1d74bf541fc8a5f067a75a8744f90a451fdbc17695fcec43a588",
+      "native": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "receipt": "2cd232ea0488b5b957955e74f5531ae6ff0ff85284965e34420513454dbee094",
+      "row": 60
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "document": "23348e354f0eb89c56f9fd2d224b5a6bbbffa52b14c2117bc34c9739b52d4a5a",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "4f15a2f6ad7acf8e434d29adf4ac1427b73e13938b8006321ab3e669804c7b89",
+      "row": 1
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "document": "23787dfee2f136cd864ebf8cd3cba6db37f53641aa769a9e1999fe8d288a71dc",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "5ae6eb49667d178e7a514216dd8a2eb0f213fd31a669326c622ed10cda24f959",
+      "row": 37
+    },
+    {
+      "archived": {
+        "evidence": 0,
+        "parsed": 0
+      },
+      "document": "26ae68328a46a5bcf0776ba8a1d24fc75eec6150406baaa0654c984d5f464a8c",
+      "native": {
+        "evidence": 0,
+        "parsed": 1
+      },
+      "receipt": "e30491f6bdf542b180e5af74389aa30696a11a52154218ad5b9285907dbd23c1",
+      "row": 78
+    }
+  ],
+  "population": "Dr-CiK development",
+  "receipts": {
+    "direct": {
+      "calls": 532,
+      "completion_tokens": 5469,
+      "edits": 0,
+      "model": "deepseek/deepseek-v4-flash",
+      "prompt_tokens": 3408397,
+      "usd": "0.28392911680"
+    },
+    "native": {
+      "calls": 20,
+      "completion_tokens": 2422,
+      "edits": 0,
+      "model": "openai/gpt-5.4",
+      "prompt_tokens": 34553,
+      "usd": "0.1227125"
+    },
+    "relay": {
+      "calls": 342,
+      "completion_tokens": 53675,
+      "edits": 0,
+      "model": "deepseek/deepseek-v4-flash",
+      "prompt_tokens": 555494,
+      "usd": "0.06436644052"
+    },
+    "reply": {
+      "calls": 342,
+      "completion_tokens": 21004,
+      "edits": 0,
+      "model": "deepseek/deepseek-v4-pro-0813",
+      "prompt_tokens": 787115,
+      "usd": "0.51444883760"
+    }
+  },
+  "specific": {
+    "account": 37,
+    "fallback": 95,
+    "size": 1
+  },
+  "tasks": 133
+}

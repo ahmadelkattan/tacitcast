@@ -1,0 +1,9 @@
+{"task": "task_125", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_4630", "quote": "a sudden, record-breaking spike in ambient thermal energy"}, {"doc": "doc_4631", "quote": "a sudden and record-breaking spike in high external temperatures"}],
+   "start": [{"doc": "doc_4633", "quote": "during the incident window of December 19, 2013, from 00:00 to 01:00", "form": "calendar"}],
+   "end_or_length": [{"doc": "doc_4631", "quote": "during the first hour of December 19, 2013", "form": "length"}, {"doc": "doc_4633", "quote": "from 00:00 to 01:00", "form": "end"}],
+   "size": [{"doc": "doc_4634", "quote": "reached exactly triple the standard baseline for this hour", "form": "reworded"}],
+   "start_needs": "none",
+   "notes": "Start and window end (01:00) are both in doc_4633, and doc_4631 gives the one-hour length; no document states a literal 3x, and the size is only the word triple in doc_4634."}
+]}

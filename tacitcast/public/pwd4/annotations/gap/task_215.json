@@ -1,0 +1,20 @@
+{"task": "task_215", "changes": [
+  {"k": 0,
+   "event": [
+     {"doc": "doc_7923", "quote": "the algorithm became trapped in a high-priority loop"},
+     {"doc": "doc_7921", "quote": "the underlying logic for processing metrics failed to distribute tasks evenly across available threads"}
+   ],
+   "start": [
+     {"doc": "doc_7924", "quote": "[03:45] MONITOR_START: Anomalous activity detected in Vanguard North Complex CPU usage", "form": "partial"},
+     {"doc": "doc_7923", "quote": "Anomalous activity was captured and logged strictly between the interval of 03:45 and 04:30", "form": "partial"}
+   ],
+   "end_or_length": [
+     {"doc": "doc_7924", "quote": "[04:30] MONITOR_END: Anomalous activity interval concluded", "form": "end"},
+     {"doc": "doc_7924", "quote": "Total duration: 45 minutes", "form": "length"},
+     {"doc": "doc_7923", "quote": "Anomalous activity was captured and logged strictly between the interval of 03:45 and 04:30", "form": "end"}
+   ],
+   "size": [],
+   "start_needs": "document date",
+   "notes": "Clock times 03:45 and 04:30 are in docs 7923 and 7924, with the date from doc_7924's header; 45-minute length is in doc_7924; size is empty because value is null."
+  }
+]}

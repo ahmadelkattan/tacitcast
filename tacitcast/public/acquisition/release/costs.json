@@ -1,0 +1,88 @@
+{
+  "new_receipts": 38551,
+  "new_usd": 13.687614064332038,
+  "model_usd": {
+    "deepseek/deepseek-v4-flash": 3.796058271120047,
+    "qwen/qwen3.8-flash": 1.6832944361720013,
+    "deepseek/deepseek-v4-pro-0813": 8.20826135703999
+  },
+  "stages": {
+    "loop": {
+      "dated": {
+        "calls": 5255,
+        "prompt_tokens": 29415402,
+        "completion_tokens": 1596940,
+        "cost": 1.023201164884
+      },
+      "detect": {
+        "calls": 279,
+        "prompt_tokens": 405469,
+        "completion_tokens": 39007,
+        "cost": 0.03422983376
+      },
+      "extract": {
+        "calls": 14054,
+        "prompt_tokens": 23950874,
+        "completion_tokens": 2331045,
+        "cost": 2.5639187297
+      },
+      "open": {
+        "calls": 1459,
+        "prompt_tokens": 3338398,
+        "completion_tokens": 44149,
+        "cost": 1.498946789884
+      },
+      "repair": {
+        "calls": 3637,
+        "prompt_tokens": 6762274,
+        "completion_tokens": 576392,
+        "cost": 0.46642445846
+      },
+      "search": {
+        "calls": 4974,
+        "prompt_tokens": 13229847,
+        "completion_tokens": 404583,
+        "cost": 6.390114058304
+      }
+    },
+    "stack-heldout": {
+      "agent": {
+        "calls": 154,
+        "prompt_tokens": 312874,
+        "completion_tokens": 3131,
+        "cost": 0.167399693424
+      },
+      "dated": {
+        "calls": 4169,
+        "prompt_tokens": 19725172,
+        "completion_tokens": 1374682,
+        "cost": 0.747524474716
+      },
+      "direct": {
+        "calls": 4163,
+        "prompt_tokens": 4743142,
+        "completion_tokens": 1349707,
+        "cost": 0.342297649544
+      },
+      "effects": {
+        "calls": 99,
+        "prompt_tokens": 199069,
+        "completion_tokens": 9750,
+        "cost": 0.111484897344
+      },
+      "review": {
+        "calls": 154,
+        "prompt_tokens": 607042,
+        "completion_tokens": 4328,
+        "cost": 0.330421204352
+      },
+      "tool": {
+        "calls": 154,
+        "prompt_tokens": 172267,
+        "completion_tokens": 1698,
+        "cost": 0.01165110996
+      }
+    }
+  },
+  "previous_stack_usd": 1.8764354055799999
+}

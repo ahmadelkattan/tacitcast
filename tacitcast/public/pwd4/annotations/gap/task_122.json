@@ -1,0 +1,9 @@
+{"task": "task_122", "changes": [
+  {"k": 0,
+   "event": [{"doc": "doc_4521", "quote": "This incident represents an acute localized heat surge"}, {"doc": "doc_4522", "quote": "sensors recorded a significant spike in temperature throughout the Ardentia City monitoring grid"}],
+   "start": [{"doc": "doc_4521", "quote": "the geographical onset of the weather event occurred exactly at 12:00:00 on May 28, 2013", "form": "calendar"}, {"doc": "doc_4522", "quote": "At precisely 12:00:00 on May 28, 2013", "form": "calendar"}],
+   "end_or_length": [{"doc": "doc_4521", "quote": "reached its conclusion exactly 120 minutes later at 14:00:00", "form": "end"}, {"doc": "doc_4522", "quote": "Event Conclusion: 14:00:00", "form": "end"}, {"doc": "doc_4522", "quote": "for a total duration of 120 minutes", "form": "length"}],
+   "size": [{"doc": "doc_4526", "quote": "observed 400% (4x) increase in city-wide consumption", "form": "literal"}, {"doc": "doc_4530", "quote": "the energy draw reached exactly quadruple the standard operational requirements", "form": "reworded"}, {"doc": "doc_4531", "quote": "exactly quadruple (400%) the standard operational requirements", "form": "reworded"}],
+   "start_needs": "none",
+   "notes": "Start (12:00:00 on May 28, 2013) and the 120-minute length ending at 14:00:00 are stated in docs 4521 and 4522; the 4x size is stated only as 4x or quadruple in docs 4526, 4530 and 4531."}
+]}

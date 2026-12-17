@@ -1,0 +1,7678 @@
+{
+  "chat": {
+    "counts": {
+      "cards": 3487,
+      "decision/accepted": 38,
+      "decision/already recorded": 32,
+      "decision/contradiction: question": 5,
+      "decision/inference: verifier": 25,
+      "decision/replay loss": 31,
+      "decisions": 131,
+      "failure/'00836239159431a3b04e888da078424911a6fb63d576fdaa9827e377428450e2'": 1,
+      "failure/'0e4e5e5f210e3320da4420b544b5a91af3c5632d4274874f298f89749500bd21'": 1,
+      "failure/'2efc83988e9dfe4f4295fce3b522d442508b7522103e7d3682828a138f675b91'": 1,
+      "failure/'46524effcff27d4e01671e8aaf1fbaac075cba4d7dcaf9d38df759c1279cf11d'": 1,
+      "failure/'9bab50c88f1fe2af16acaf4d503e74dc3d19fd453f7d73751323a9513d668ea7'": 1,
+      "failure/'d3591dc8381d5ab4069221d8c82f86d9c6e2e6875fe58238a0eb8a69fa4ee28c'": 3,
+      "failure/'d5a774b6e143b43a7ba03c808ac2af995b13e282de29243b4cb3065c1b90688c'": 1,
+      "failure/A bound needs a level": 3,
+      "failure/Ambiguous clock-only reference": 10,
+      "failure/Collection period": 38,
+      "failure/Expected finite numerical magnitude": 36,
+      "failure/Invalid clock text or attribution": 54,
+      "failure/Invalid duration": 21,
+      "failure/Invalid shape or direction": 1,
+      "failure/Invalid weekdays or clock hours": 3,
+      "failure/Missing direction": 18,
+      "failure/Missing drift rate or start": 2,
+      "failure/Missing magnitude": 1,
+      "failure/Missing rate at the series frequency": 2,
+      "failure/Negated or unrelated event": 1,
+      "failure/No calibration error": 4,
+      "failure/No confirmation of ongoing fault": 13,
+      "failure/No direct stop": 16,
+      "failure/No explicit level": 3,
+      "failure/No historical distortion": 34,
+      "failure/No window": 4,
+      "failure/Number and unit absent from cited quote": 35,
+      "failure/Observed history disagrees": 23,
+      "failure/Outside clock": 293,
+      "failure/Possible non-event": 459,
+      "failure/Unbounded forecast window": 82,
+      "failure/Unconfirmed direction": 2,
+      "failure/Unconfirmed duration or repetition": 698,
+      "failure/Unconfirmed shape": 2,
+      "failure/Unsupported clock token": 1338,
+      "failure/Unsupported time": 8,
+      "failure/Upper is only for bounds": 3,
+      "failure/Use a nonnegative magnitude and a direction": 2,
+      "failure/Use an inclusive end or a repeating or single duration": 2,
+      "failure/invalid literal for int() with base 10: '02:00'": 1,
+      "failure/invalid literal for int() with base 10: 'each'": 1,
+      "failure/invalid literal for int() with base 10: 'full'": 1,
+      "failure/invalid literal for int() with base 10: 'mid-march'": 1,
+      "failure/invalid literal for int() with base 10: 'peak'": 1,
+      "failure/invalid literal for int() with base 10: 'several'": 7,
+      "failure/not enough values to unpack (expected 2, got 1)": 47,
+      "failure/off-entity": 25,
+      "failure/off-variable": 2,
+      "failure/too many values to unpack (expected 2)": 10,
+      "failure/unconfirmed zero": 12,
+      "final": 11,
+      "groups": 963,
+      "inferences": 3328,
+      "linked/already recorded": 1,
+      "linked/inference: verifier": 2,
+      "missed_round": 9,
+      "proposed": 19,
+      "reads": 1133,
+      "reference": 85,
+      "retained": 11,
+      "tasks_with_record": 34,
+      "unresolved": 2583
+    },
+    "tasks": {
+      "task_100": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_101": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_102": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_103": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_104": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_105": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_106": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_107": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_108": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_109": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_110": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_111": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_112": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_113": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_114": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_115": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_116": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_117": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_118": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_119": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_120": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_121": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_122": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_123": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_124": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_125": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_126": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_127": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_128": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_129": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_130": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_131": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_132": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_133": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_134": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_135": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_136": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_137": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_138": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_139": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_140": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_141": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_142": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_143": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_144": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_145": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_146": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_147": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_148": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_149": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_150": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_151": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_152": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_153": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_154": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_155": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_156": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_157": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_158": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_159": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_160": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_161": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_162": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_163": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_164": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_165": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_166": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_167": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_168": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_169": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_170": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_171": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_172": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_173": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_174": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_175": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_176": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_177": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_178": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_179": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_180": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_181": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_182": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_183": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_184": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_185": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_186": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_187": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_188": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_189": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_190": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_191": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_192": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_193": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_194": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_195": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_196": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_197": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_198": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_199": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_200": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_201": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_202": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_203": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_204": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_205": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_206": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_207": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_208": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_209": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_210": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_211": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_212": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_213": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_214": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_215": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_216": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_217": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_218": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_219": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_220": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_221": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_222": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_223": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_224": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_225": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_226": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_227": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_228": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_229": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_230": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_231": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_232": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_233": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_234": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_235": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_236": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_237": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_238": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_239": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_240": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_42": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_43": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_44": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_45": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_46": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_47": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_48": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_49": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_50": {
+        "final": 0,
+        "missed_round": 2,
+        "proposed": 2,
+        "retained": 0
+      },
+      "task_51": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_52": {
+        "final": 1,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_53": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_54": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_55": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_56": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_57": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_58": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_59": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_60": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_61": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_62": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_63": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_64": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_65": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_66": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_67": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_68": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_69": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_70": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_71": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_72": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_73": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_74": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_75": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_76": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_77": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_78": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_79": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_80": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_81": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_82": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_83": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_84": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_85": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_86": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_87": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_88": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_89": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_90": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_91": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_92": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_93": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_94": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_95": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_96": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_97": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_98": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_99": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      }
+    }
+  },
+  "checks": {
+    "counts": {
+      "cards": 3487,
+      "decision/accepted": 75,
+      "decision/already recorded": 92,
+      "decision/contradiction: question": 36,
+      "decision/no viable repair": 1,
+      "decision/replay loss": 89,
+      "decisions": 293,
+      "failure/'05b93f6152045086371a10385078e317dfb4eafda94939b55ee7f724b2bfc4d9'": 2,
+      "failure/'222e1df459ac18b0f937e0873e787b9540c732bd8e4dc842e5f4188be4e84238'": 1,
+      "failure/'29511eb207b019a23bd75d42a5082d728632aa233ff5d4ca9694fa1971f30ecc'": 1,
+      "failure/'2f26b5f879b52f34b49905402fdfe19ed5966661cd6ab71240a0d9322dae100f'": 1,
+      "failure/'44b2fe3a5ebdd0d4ffaa6fd56bc55d6902164d2d4ed1b015c5d570b392458334'": 1,
+      "failure/'4d0287b83e56f930f3cf94f51834c902b313e73d065f66d6de0f2ca8309915a0'": 1,
+      "failure/'4ece456815ed396e7e3f0c0172e28c8a11005913066770ae09e3f379524ddeb3'": 3,
+      "failure/'7946bce1d0b22c6ea9db288ae1a5641d0827b54f690dd1261b07edd4e8130424'": 1,
+      "failure/'7bc359ac4041c29a2bc15030edcd4cc2ff7acd98f099cce43c98487efb9ea7ee'": 4,
+      "failure/'7edf583e669fd9d24902abc19f71625a1d0636b35f635359a801090f8f3bc11d'": 1,
+      "failure/'8a0a5d38e06d6251579f8704157e407aaa11b23d28181044225a3f2a137f2016'": 1,
+      "failure/'92d3d578240ce3afdb0956497bea051af08b2e4be284d5187e80db2587f08125'": 1,
+      "failure/'9bab50c88f1fe2af16acaf4d503e74dc3d19fd453f7d73751323a9513d668ea7'": 1,
+      "failure/'a32a872a8883a8fcd73a7ccdfa767274cb15e668f3b540766723752a7b2a217f'": 1,
+      "failure/'a74128a1f0bccb5ea669115e537fc609d31c6203d8406202f32c97c4d6bd0935'": 1,
+      "failure/'b460de994730c540febb4319a01faaf0fc99106cbe23ff29991f0bfe9fd455df'": 1,
+      "failure/'c8b51d2544f382941f3ebc862ecdc61ee26b35b1f10b7dbe140293cbce76221c'": 1,
+      "failure/'d3591dc8381d5ab4069221d8c82f86d9c6e2e6875fe58238a0eb8a69fa4ee28c'": 2,
+      "failure/'f1ab5190f03777c8d261f6701060d79acdeafa4627ae848117b8e7363c62d630'": 1,
+      "failure/'fcb17725598f8903d31c940c567d83dfdde2982ad6e0bf9a39b18bb14e4db6e0'": 1,
+      "failure/'record'": 2,
+      "failure/Ambiguous clock-only reference": 4,
+      "failure/Collection period": 68,
+      "failure/Empty window": 1,
+      "failure/Expected finite numerical magnitude": 33,
+      "failure/Invalid clock text or attribution": 48,
+      "failure/Invalid duration": 14,
+      "failure/Invalid historical mask": 1,
+      "failure/Invalid shape or direction": 1,
+      "failure/Invalid weekdays or clock hours": 1,
+      "failure/Missing direction": 10,
+      "failure/Missing drift rate or start": 1,
+      "failure/Missing magnitude": 6,
+      "failure/Missing rate at the series frequency": 1,
+      "failure/Negated or unrelated event": 3,
+      "failure/No calibration error": 4,
+      "failure/No confirmation of ongoing fault": 23,
+      "failure/No direct stop": 34,
+      "failure/No explicit level": 5,
+      "failure/No historical distortion": 62,
+      "failure/No past stop": 1,
+      "failure/No window": 5,
+      "failure/Number and unit absent from cited quote": 118,
+      "failure/Observed history disagrees": 35,
+      "failure/Outside clock": 306,
+      "failure/Possible negation": 6,
+      "failure/Possible non-event": 36,
+      "failure/Unbounded forecast window": 81,
+      "failure/Unconfirmed direction": 1,
+      "failure/Unconfirmed duration or repetition": 655,
+      "failure/Unconfirmed shape": 1,
+      "failure/Unquoted daily hours": 2,
+      "failure/Unsupported clock token": 1415,
+      "failure/Unsupported field": 1,
+      "failure/Unsupported kind or provenance": 2,
+      "failure/Unsupported time": 7,
+      "failure/Upper is only for bounds": 2,
+      "failure/Use a nonnegative magnitude and a direction": 2,
+      "failure/Use an inclusive end or a repeating or single duration": 1,
+      "failure/invalid literal for int() with base 10: '02:00'": 1,
+      "failure/invalid literal for int() with base 10: 'afternoon'": 1,
+      "failure/invalid literal for int() with base 10: 'mid-march'": 1,
+      "failure/invalid literal for int() with base 10: 'midday'": 1,
+      "failure/invalid literal for int() with base 10: 'peak'": 1,
+      "failure/invalid literal for int() with base 10: 'several'": 5,
+      "failure/invalid literal for int() with base 10: 'winter'": 1,
+      "failure/not enough values to unpack (expected 2, got 1)": 45,
+      "failure/off-entity": 50,
+      "failure/off-variable": 5,
+      "failure/too many values to unpack (expected 2)": 10,
+      "failure/unconfirmed zero": 8,
+      "final": 28,
+      "groups": 950,
+      "inferences": 3155,
+      "linked/accepted": 3,
+      "linked/already recorded": 11,
+      "linked/contradiction: question": 3,
+      "linked/replay loss": 2,
+      "missed_round": 10,
+      "proposed": 38,
+      "reads": 1120,
+      "reference": 85,
+      "retained": 28,
+      "tasks_with_record": 68,
+      "unresolved": 2630
+    },
+    "tasks": {
+      "task_100": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_101": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_102": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_103": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_104": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_105": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_106": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_107": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_108": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_109": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_110": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_111": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_112": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_113": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_114": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_115": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_116": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_117": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_118": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_119": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_120": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_121": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_122": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_123": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_124": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_125": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_126": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_127": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_128": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_129": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_130": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_131": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_132": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_133": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_134": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_135": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_136": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_137": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_138": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_139": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_140": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_141": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_142": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_143": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_144": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_145": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_146": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_147": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_148": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_149": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_150": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_151": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_152": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_153": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_154": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_155": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_156": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_157": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_158": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_159": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_160": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_161": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_162": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_163": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_164": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_165": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_166": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_167": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_168": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_169": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_170": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_171": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_172": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_173": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_174": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_175": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_176": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_177": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_178": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_179": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_180": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_181": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_182": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_183": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_184": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_185": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_186": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_187": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_188": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_189": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_190": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_191": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_192": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_193": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_194": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_195": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_196": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_197": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_198": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_199": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_200": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_201": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_202": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_203": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_204": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_205": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_206": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_207": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_208": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_209": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_210": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_211": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_212": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_213": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_214": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_215": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_216": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_217": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_218": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_219": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_220": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_221": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_222": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_223": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_224": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_225": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_226": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_227": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_228": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_229": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_230": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_231": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_232": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_233": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_234": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_235": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_236": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_237": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_238": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_239": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_240": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_42": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_43": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_44": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_45": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_46": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_47": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_48": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_49": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_50": {
+        "final": 0,
+        "missed_round": 2,
+        "proposed": 2,
+        "retained": 0
+      },
+      "task_51": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_52": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_53": {
+        "final": 1,
+        "missed_round": 1,
+        "proposed": 2,
+        "retained": 1
+      },
+      "task_54": {
+        "final": 2,
+        "missed_round": 0,
+        "proposed": 2,
+        "retained": 2
+      },
+      "task_55": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_56": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_57": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_58": {
+        "final": 0,
+        "missed_round": 2,
+        "proposed": 2,
+        "retained": 0
+      },
+      "task_59": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_60": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_61": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_62": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_63": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_64": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_65": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_66": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_67": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_68": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_69": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_70": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_71": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_72": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_73": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_74": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_75": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_76": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_77": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_78": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_79": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_80": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_81": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_82": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_83": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_84": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_85": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_86": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_87": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_88": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_89": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_90": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_91": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_92": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_93": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_94": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_95": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_96": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_97": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_98": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_99": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      }
+    }
+  },
+  "documents": {
+    "counts": {
+      "cards": 3487,
+      "decision/accepted": 66,
+      "decision/already recorded": 92,
+      "decision/contradiction: question": 18,
+      "decision/inference: unconfirmed join": 1,
+      "decision/inference: verifier": 57,
+      "decision/replay loss": 78,
+      "decisions": 312,
+      "failure/'05b93f6152045086371a10385078e317dfb4eafda94939b55ee7f724b2bfc4d9'": 2,
+      "failure/'44b2fe3a5ebdd0d4ffaa6fd56bc55d6902164d2d4ed1b015c5d570b392458334'": 1,
+      "failure/'9bab50c88f1fe2af16acaf4d503e74dc3d19fd453f7d73751323a9513d668ea7'": 1,
+      "failure/'c8b51d2544f382941f3ebc862ecdc61ee26b35b1f10b7dbe140293cbce76221c'": 1,
+      "failure/'c96703a0d6a546fe2c485ccbd053c60fbc37b7f1fa7383df4a6f53f19330e399'": 1,
+      "failure/'d3591dc8381d5ab4069221d8c82f86d9c6e2e6875fe58238a0eb8a69fa4ee28c'": 2,
+      "failure/'record'": 3,
+      "failure/Ambiguous clock-only reference": 4,
+      "failure/Collection period": 77,
+      "failure/Empty window": 1,
+      "failure/Expected finite numerical magnitude": 34,
+      "failure/Invalid clock text or attribution": 48,
+      "failure/Invalid duration": 14,
+      "failure/Invalid shape or direction": 1,
+      "failure/Invalid weekdays or clock hours": 1,
+      "failure/Missing direction": 11,
+      "failure/Missing drift rate or start": 1,
+      "failure/Missing magnitude": 6,
+      "failure/Missing rate at the series frequency": 2,
+      "failure/Negated or unrelated event": 2,
+      "failure/No calibration error": 4,
+      "failure/No confirmation of ongoing fault": 22,
+      "failure/No direct stop": 37,
+      "failure/No explicit level": 5,
+      "failure/No historical distortion": 63,
+      "failure/No past stop": 1,
+      "failure/No window": 9,
+      "failure/Number and unit absent from cited quote": 125,
+      "failure/Observed history disagrees": 42,
+      "failure/Outside clock": 293,
+      "failure/Possible negation": 6,
+      "failure/Possible non-event": 32,
+      "failure/Unbounded forecast window": 80,
+      "failure/Unconfirmed direction": 1,
+      "failure/Unconfirmed duration or repetition": 659,
+      "failure/Unconfirmed shape": 1,
+      "failure/Unquoted daily hours": 1,
+      "failure/Unsupported clock token": 1389,
+      "failure/Unsupported field": 1,
+      "failure/Unsupported kind or provenance": 2,
+      "failure/Unsupported time": 7,
+      "failure/Upper is only for bounds": 2,
+      "failure/Use a nonnegative magnitude and a direction": 2,
+      "failure/invalid literal for int() with base 10: '02:00'": 1,
+      "failure/invalid literal for int() with base 10: 'afternoon'": 1,
+      "failure/invalid literal for int() with base 10: 'mid-march'": 1,
+      "failure/invalid literal for int() with base 10: 'midday'": 1,
+      "failure/invalid literal for int() with base 10: 'peak'": 1,
+      "failure/invalid literal for int() with base 10: 'several'": 4,
+      "failure/invalid literal for int() with base 10: 'winter'": 1,
+      "failure/not enough values to unpack (expected 2, got 1)": 45,
+      "failure/off-entity": 46,
+      "failure/off-variable": 4,
+      "failure/too many values to unpack (expected 2)": 10,
+      "failure/unconfirmed zero": 12,
+      "final": 28,
+      "groups": 944,
+      "inferences": 3124,
+      "linked/already recorded": 11,
+      "linked/contradiction: question": 1,
+      "linked/inference: unconfirmed join": 1,
+      "linked/inference: verifier": 14,
+      "linked/replay loss": 4,
+      "missed_round": 13,
+      "proposed": 40,
+      "reads": 1119,
+      "reference": 85,
+      "retained": 28,
+      "tasks_with_record": 60,
+      "unresolved": 2572
+    },
+    "tasks": {
+      "task_100": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_101": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_102": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_103": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_104": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_105": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_106": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_107": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_108": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_109": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_110": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_111": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_112": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_113": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_114": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_115": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_116": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_117": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_118": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_119": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_120": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_121": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_122": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_123": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_124": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_125": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_126": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_127": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_128": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_129": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_130": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_131": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_132": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_133": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_134": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_135": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_136": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_137": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_138": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_139": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_140": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_141": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_142": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_143": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_144": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_145": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_146": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_147": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_148": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_149": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_150": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_151": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_152": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_153": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_154": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_155": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_156": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_157": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_158": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_159": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_160": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_161": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_162": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_163": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_164": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_165": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_166": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_167": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_168": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_169": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_170": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_171": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_172": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_173": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_174": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_175": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_176": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_177": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_178": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_179": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_180": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_181": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_182": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_183": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_184": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_185": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_186": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_187": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_188": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_189": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_190": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_191": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_192": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_193": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_194": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_195": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_196": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_197": {
+        "final": 1,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_198": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_199": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_200": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_201": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_202": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_203": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_204": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_205": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_206": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_207": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_208": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_209": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_210": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_211": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_212": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_213": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_214": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_215": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_216": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_217": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_218": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_219": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_220": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_221": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_222": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_223": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_224": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_225": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_226": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_227": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_228": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_229": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_230": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_231": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_232": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_233": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_234": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_235": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_236": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_237": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_238": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_239": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_240": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_42": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_43": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_44": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_45": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_46": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_47": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_48": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_49": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_50": {
+        "final": 0,
+        "missed_round": 2,
+        "proposed": 2,
+        "retained": 0
+      },
+      "task_51": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_52": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_53": {
+        "final": 1,
+        "missed_round": 1,
+        "proposed": 2,
+        "retained": 1
+      },
+      "task_54": {
+        "final": 2,
+        "missed_round": 0,
+        "proposed": 2,
+        "retained": 2
+      },
+      "task_55": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_56": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_57": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_58": {
+        "final": 0,
+        "missed_round": 2,
+        "proposed": 2,
+        "retained": 0
+      },
+      "task_59": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_60": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_61": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_62": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_63": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_64": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_65": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_66": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_67": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_68": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_69": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_70": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_71": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_72": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_73": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_74": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_75": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_76": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_77": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_78": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_79": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_80": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_81": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_82": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_83": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_84": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_85": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_86": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_87": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_88": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_89": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_90": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_91": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_92": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_93": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_94": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_95": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_96": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_97": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_98": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_99": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      }
+    }
+  },
+  "human": {
+    "counts": {
+      "cards": 728,
+      "changed": 0,
+      "decision/inference: scope": 1,
+      "decision/inference: verifier": 1,
+      "decisions": 2,
+      "failure/Ambiguous clock-only reference": 1,
+      "failure/Invalid clock text or attribution": 12,
+      "failure/Invalid duration": 74,
+      "failure/No explicit level": 1,
+      "failure/No window": 4,
+      "failure/Number and unit absent from cited quote": 4,
+      "failure/Outside clock": 19,
+      "failure/Possible non-event": 1,
+      "failure/Unbounded forecast window": 5,
+      "failure/Unconfirmed duration or repetition": 60,
+      "failure/Unsupported clock token": 307,
+      "failure/Unsupported time": 19,
+      "failure/invalid literal for int() with base 10: 'annual'": 1,
+      "failure/invalid literal for int() with base 10: 'cold'": 1,
+      "failure/invalid literal for int() with base 10: 'several'": 1,
+      "failure/not enough values to unpack (expected 2, got 1)": 15,
+      "failure/too many values to unpack (expected 2)": 6,
+      "groups": 183,
+      "inferences": 531,
+      "reads": 212,
+      "tasks": 80,
+      "tasks_with_record": 0,
+      "unresolved": 525
+    }
+  },
+  "mixed": {
+    "counts": {
+      "cards": 3487,
+      "decision/accepted": 44,
+      "decision/already recorded": 50,
+      "decision/contradiction: question": 4,
+      "decision/inference: scope": 2,
+      "decision/inference: unconfirmed join": 13,
+      "decision/inference: verifier": 35,
+      "decision/replay loss": 28,
+      "decisions": 176,
+      "failure/Collection period": 40,
+      "failure/Invalid historical mask": 4,
+      "failure/Missing direction": 4,
+      "failure/Missing rate at the series frequency": 2,
+      "failure/Negated or unrelated event": 1,
+      "failure/No confirmation of ongoing fault": 20,
+      "failure/No direct stop": 7,
+      "failure/No explicit level": 3,
+      "failure/No historical distortion": 10,
+      "failure/No window": 2,
+      "failure/Number and unit absent from cited quote": 13,
+      "failure/Observed history disagrees": 27,
+      "failure/Outside clock": 93,
+      "failure/Possible negation": 1,
+      "failure/Possible non-event": 9,
+      "failure/Unbounded forecast window": 36,
+      "failure/Unconfirmed direction": 5,
+      "failure/Unconfirmed duration or repetition": 57,
+      "failure/Unsupported clock token": 330,
+      "failure/Use a nonnegative magnitude and a direction": 1,
+      "failure/Use an inclusive end or a repeating or single duration": 2,
+      "failure/invalid literal for int() with base 10: 'several'": 1,
+      "failure/off-entity": 4,
+      "failure/off-variable": 2,
+      "failure/unconfirmed zero": 3,
+      "final": 20,
+      "groups": 590,
+      "inferences": 677,
+      "linked/accepted": 3,
+      "linked/already recorded": 2,
+      "linked/inference: scope": 2,
+      "linked/inference: unconfirmed join": 13,
+      "linked/inference: verifier": 3,
+      "linked/replay loss": 1,
+      "missed_round": 9,
+      "proposed": 29,
+      "reads": 590,
+      "reference": 85,
+      "retained": 20,
+      "tasks_with_record": 42,
+      "unresolved": 518
+    },
+    "tasks": {
+      "task_100": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_101": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_102": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_103": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_104": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_105": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_106": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_107": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_108": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_109": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_110": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_111": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_112": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_113": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_114": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_115": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_116": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_117": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_118": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_119": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_120": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_121": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_122": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_123": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_124": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_125": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_126": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_127": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_128": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_129": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_130": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_131": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_132": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_133": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_134": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_135": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_136": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_137": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_138": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_139": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_140": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_141": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_142": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_143": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_144": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_145": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_146": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_147": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_148": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_149": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_150": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_151": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_152": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_153": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_154": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_155": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_156": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_157": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_158": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_159": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_160": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_161": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_162": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_163": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_164": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_165": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_166": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_167": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_168": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_169": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_170": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_171": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_172": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_173": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_174": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_175": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_176": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_177": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_178": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_179": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_180": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_181": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_182": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_183": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_184": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_185": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_186": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_187": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_188": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_189": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_190": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_191": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_192": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_193": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_194": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_195": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_196": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_197": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_198": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_199": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_200": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_201": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_202": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_203": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_204": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_205": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_206": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_207": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_208": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_209": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_210": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_211": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_212": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_213": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_214": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_215": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_216": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_217": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_218": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_219": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_220": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_221": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_222": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_223": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_224": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_225": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_226": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_227": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_228": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_229": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_230": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_231": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_232": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_233": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_234": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_235": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_236": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_237": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_238": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_239": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_240": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_42": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_43": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_44": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_45": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_46": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_47": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_48": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_49": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_50": {
+        "final": 0,
+        "missed_round": 2,
+        "proposed": 2,
+        "retained": 0
+      },
+      "task_51": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_52": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_53": {
+        "final": 1,
+        "missed_round": 1,
+        "proposed": 2,
+        "retained": 1
+      },
+      "task_54": {
+        "final": 2,
+        "missed_round": 0,
+        "proposed": 2,
+        "retained": 2
+      },
+      "task_55": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_56": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_57": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_58": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_59": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_60": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_61": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_62": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_63": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_64": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_65": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_66": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_67": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_68": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_69": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_70": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_71": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_72": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_73": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_74": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_75": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_76": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_77": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_78": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_79": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_80": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_81": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_82": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_83": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_84": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_85": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_86": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_87": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_88": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_89": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_90": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_91": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_92": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_93": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_94": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_95": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_96": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_97": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_98": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_99": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      }
+    }
+  },
+  "no_record": {
+    "counts": {
+      "cards": 3487,
+      "decision/accepted": 172,
+      "decision/already recorded": 89,
+      "decision/contradiction: question": 42,
+      "decision/inference: unconfirmed join": 4,
+      "decision/inference: verifier": 112,
+      "decision/replay loss": 139,
+      "decisions": 558,
+      "failure/Ambiguous clock-only reference": 10,
+      "failure/Collection period": 143,
+      "failure/Empty window": 2,
+      "failure/Expected finite numerical magnitude": 80,
+      "failure/Invalid clock text or attribution": 85,
+      "failure/Invalid duration": 28,
+      "failure/Invalid historical mask": 1,
+      "failure/Invalid shape or direction": 2,
+      "failure/Invalid weekdays or clock hours": 3,
+      "failure/Missing direction": 31,
+      "failure/Missing magnitude": 16,
+      "failure/Missing rate at the series frequency": 4,
+      "failure/Negated or unrelated event": 6,
+      "failure/No calibration error": 9,
+      "failure/No confirmation of ongoing fault": 59,
+      "failure/No direct stop": 68,
+      "failure/No explicit level": 10,
+      "failure/No historical distortion": 98,
+      "failure/No past stop": 3,
+      "failure/No window": 9,
+      "failure/Number and unit absent from cited quote": 267,
+      "failure/Observed history disagrees": 79,
+      "failure/Outside clock": 610,
+      "failure/Possible negation": 14,
+      "failure/Possible non-event": 74,
+      "failure/Unbounded forecast window": 137,
+      "failure/Unconfirmed direction": 3,
+      "failure/Unconfirmed duration or repetition": 1280,
+      "failure/Unconfirmed shape": 3,
+      "failure/Unsupported clock token": 2390,
+      "failure/Unsupported field": 3,
+      "failure/Unsupported kind or provenance": 4,
+      "failure/Unsupported time": 18,
+      "failure/Upper is only for bounds": 4,
+      "failure/Use a nonnegative magnitude and a direction": 3,
+      "failure/invalid literal for int() with base 10: '02:00'": 1,
+      "failure/invalid literal for int() with base 10: 'afternoon'": 1,
+      "failure/invalid literal for int() with base 10: 'mid-march'": 2,
+      "failure/invalid literal for int() with base 10: 'midday'": 2,
+      "failure/invalid literal for int() with base 10: 'peak'": 2,
+      "failure/invalid literal for int() with base 10: 'several'": 6,
+      "failure/invalid literal for int() with base 10: 'winter'": 3,
+      "failure/not enough values to unpack (expected 2, got 1)": 97,
+      "failure/off-entity": 94,
+      "failure/off-variable": 10,
+      "failure/too many values to unpack (expected 2)": 23,
+      "failure/unconfirmed zero": 23,
+      "final": 29,
+      "groups": 992,
+      "inferences": 5820,
+      "linked/accepted": 3,
+      "linked/already recorded": 5,
+      "linked/contradiction: question": 1,
+      "linked/inference: unconfirmed join": 4,
+      "linked/inference: verifier": 16,
+      "linked/replay loss": 4,
+      "missed_round": 13,
+      "proposed": 40,
+      "reads": 1172,
+      "reference": 85,
+      "retained": 30,
+      "tasks_with_record": 61,
+      "unresolved": 4698
+    },
+    "tasks": {
+      "task_100": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_101": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_102": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_103": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_104": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_105": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_106": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_107": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_108": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_109": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_110": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_111": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_112": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_113": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_114": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_115": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_116": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_117": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_118": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_119": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_120": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_121": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_122": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_123": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_124": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_125": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_126": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_127": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_128": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_129": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_130": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_131": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_132": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_133": {
+        "final": 1,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_134": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_135": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_136": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_137": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_138": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_139": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_140": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_141": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_142": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_143": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_144": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_145": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_146": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_147": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_148": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_149": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_150": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_151": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_152": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_153": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_154": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_155": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_156": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_157": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_158": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_159": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_160": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_161": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_162": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_163": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_164": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_165": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_166": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_167": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_168": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_169": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_170": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_171": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_172": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_173": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_174": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_175": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_176": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_177": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_178": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_179": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_180": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_181": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_182": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_183": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_184": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_185": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_186": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_187": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_188": {
+        "final": 1,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_189": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_190": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_191": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_192": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_193": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_194": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_195": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_196": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_197": {
+        "final": 1,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_198": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_199": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_200": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_201": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_202": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_203": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_204": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_205": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_206": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_207": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_208": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_209": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_210": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_211": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_212": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_213": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_214": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_215": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_216": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_217": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_218": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_219": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_220": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_221": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_222": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_223": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_224": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_225": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_226": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_227": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_228": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_229": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_230": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_231": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_232": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_233": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_234": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_235": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_236": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_237": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_238": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_239": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_240": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_42": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_43": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_44": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_45": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_46": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_47": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_48": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_49": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_50": {
+        "final": 0,
+        "missed_round": 2,
+        "proposed": 2,
+        "retained": 0
+      },
+      "task_51": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_52": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_53": {
+        "final": 1,
+        "missed_round": 1,
+        "proposed": 2,
+        "retained": 1
+      },
+      "task_54": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 2,
+        "retained": 2
+      },
+      "task_55": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_56": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_57": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_58": {
+        "final": 0,
+        "missed_round": 2,
+        "proposed": 2,
+        "retained": 0
+      },
+      "task_59": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_60": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_61": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_62": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_63": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_64": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_65": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_66": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_67": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_68": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_69": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_70": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_71": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_72": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_73": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_74": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_75": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_76": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_77": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_78": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_79": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_80": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_81": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_82": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_83": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_84": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_85": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_86": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_87": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_88": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_89": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_90": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_91": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_92": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_93": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_94": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_95": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_96": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_97": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_98": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_99": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      }
+    }
+  },
+  "no_time": {
+    "counts": {
+      "cards": 3487,
+      "decision/accepted": 59,
+      "decision/already recorded": 79,
+      "decision/contradiction: question": 8,
+      "decision/inference: unconfirmed join": 1,
+      "decision/inference: verifier": 49,
+      "decision/replay loss": 65,
+      "decisions": 261,
+      "failure/'05b93f6152045086371a10385078e317dfb4eafda94939b55ee7f724b2bfc4d9'": 2,
+      "failure/'0ec334124083e84b1b50d86356cfa6cf062db27ca402d79ddf6827a89637552d'": 1,
+      "failure/'291ab7bfb915d5b4a5bf5b0b7e0f3e1f3035332766300b3e9539c00a83cead91'": 1,
+      "failure/'a1615214cbdd9b790c77f259a2f9dfd15cd4c1c2b02831910f41bea9aaf1f777'": 1,
+      "failure/'b849449d31d190daca89081c5345c59f838fc035fe7df18edc8f4cede7e560cc'": 1,
+      "failure/'c8b51d2544f382941f3ebc862ecdc61ee26b35b1f10b7dbe140293cbce76221c'": 1,
+      "failure/'d3591dc8381d5ab4069221d8c82f86d9c6e2e6875fe58238a0eb8a69fa4ee28c'": 2,
+      "failure/'record'": 1,
+      "failure/A bound needs a level": 7,
+      "failure/Ambiguous inverse": 7,
+      "failure/Collection period": 74,
+      "failure/Empty window": 1,
+      "failure/Expected finite numerical magnitude": 198,
+      "failure/Invalid clock text or attribution": 50,
+      "failure/Invalid duration": 1,
+      "failure/Invalid shape or direction": 5,
+      "failure/Invalid weekdays or clock hours": 3,
+      "failure/Missing direction": 71,
+      "failure/Missing drift rate or start": 3,
+      "failure/Missing magnitude": 7,
+      "failure/Missing rate at the series frequency": 1,
+      "failure/Negated or unrelated event": 3,
+      "failure/No calibration error": 5,
+      "failure/No confirmation of ongoing fault": 177,
+      "failure/No direct stop": 37,
+      "failure/No explicit level": 58,
+      "failure/No historical distortion": 130,
+      "failure/No past stop": 1,
+      "failure/Number and unit absent from cited quote": 122,
+      "failure/Observed history disagrees": 37,
+      "failure/Outside clock": 94,
+      "failure/Possible negation": 13,
+      "failure/Possible non-event": 105,
+      "failure/Unbounded forecast window": 80,
+      "failure/Unconfirmed direction": 12,
+      "failure/Unconfirmed shape": 1,
+      "failure/Unquoted daily hours": 1,
+      "failure/Unscoped historical mask": 1,
+      "failure/Unsupported clock token": 1704,
+      "failure/Unsupported field": 16,
+      "failure/Unsupported kind or provenance": 27,
+      "failure/Unsupported time": 3,
+      "failure/Unsupported units": 1,
+      "failure/Upper is only for bounds": 37,
+      "failure/Use a nonnegative magnitude and a direction": 6,
+      "failure/Use an inclusive end or a repeating or single duration": 4,
+      "failure/not enough values to unpack (expected 2, got 1)": 5,
+      "failure/off-entity": 41,
+      "failure/off-variable": 2,
+      "failure/too many values to unpack (expected 2)": 1,
+      "failure/unconfirmed zero": 10,
+      "final": 18,
+      "groups": 955,
+      "inferences": 3172,
+      "linked/accepted": 1,
+      "linked/already recorded": 12,
+      "linked/contradiction: question": 1,
+      "linked/inference: unconfirmed join": 1,
+      "linked/inference: verifier": 9,
+      "linked/replay loss": 3,
+      "missed_round": 8,
+      "proposed": 26,
+      "reads": 1126,
+      "reference": 85,
+      "retained": 18,
+      "tasks_with_record": 54,
+      "unresolved": 2609
+    },
+    "tasks": {
+      "task_100": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_101": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_102": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_103": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_104": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_105": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_106": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_107": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_108": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_109": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_110": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_111": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_112": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_113": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_114": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_115": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_116": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_117": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_118": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_119": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_120": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_121": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_122": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_123": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_124": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_125": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_126": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_127": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_128": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_129": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_130": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_131": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_132": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_133": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_134": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_135": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_136": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_137": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_138": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_139": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_140": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_141": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_142": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_143": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_144": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_145": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_146": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_147": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_148": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_149": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_150": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_151": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_152": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_153": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_154": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_155": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_156": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_157": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_158": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_159": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_160": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_161": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_162": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_163": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_164": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_165": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_166": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_167": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_168": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_169": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_170": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_171": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_172": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_173": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_174": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_175": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_176": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_177": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_178": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_179": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_180": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_181": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_182": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_183": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_184": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_185": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_186": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_187": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_188": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_189": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_190": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_191": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_192": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_193": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_194": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_195": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_196": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_197": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_198": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_199": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_200": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_201": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_202": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_203": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_204": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_205": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_206": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_207": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_208": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_209": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_210": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_211": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_212": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_213": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_214": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_215": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_216": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_217": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_218": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_219": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_220": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_221": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_222": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_223": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_224": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_225": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_226": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_227": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_228": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_229": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_230": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_231": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_232": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_233": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_234": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_235": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_236": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_237": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_238": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_239": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_240": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_42": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_43": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_44": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_45": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_46": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_47": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_48": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_49": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_50": {
+        "final": 0,
+        "missed_round": 2,
+        "proposed": 2,
+        "retained": 0
+      },
+      "task_51": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_52": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_53": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_54": {
+        "final": 2,
+        "missed_round": 0,
+        "proposed": 2,
+        "retained": 2
+      },
+      "task_55": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_56": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_57": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_58": {
+        "final": 0,
+        "missed_round": 1,
+        "proposed": 1,
+        "retained": 0
+      },
+      "task_59": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_60": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_61": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_62": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_63": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_64": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_65": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_66": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_67": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_68": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_69": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_70": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_71": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_72": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_73": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_74": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_75": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_76": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_77": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_78": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_79": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_80": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_81": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_82": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_83": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_84": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_85": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_86": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_87": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_88": {
+        "final": 1,
+        "missed_round": 0,
+        "proposed": 1,
+        "retained": 1
+      },
+      "task_89": {
+        "final": 0,
+        "missed_round": 0,
+        "proposed": 0,
+        "retained": 0
+      },
+      "task_90": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_91": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_92": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_93": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_94": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_95": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_96": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_97": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_98": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      },
+      "task_99": {
+        "final": null,
+        "missed_round": null,
+        "proposed": null,
+        "retained": null
+      }
+    }
+  },
+  "overlap": {
+    "all_shortlist_pairs": 3487,
+    "description": 36,
+    "entity": 116,
+    "history": 0,
+    "past": 47,
+    "shared_shortlist_pairs": 1031,
+    "task_with_shared_local_text": 0
+  }
+}

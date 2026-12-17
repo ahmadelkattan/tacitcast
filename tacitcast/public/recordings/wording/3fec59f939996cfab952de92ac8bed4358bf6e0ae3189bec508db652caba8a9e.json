@@ -1,0 +1,1 @@
+{"completion_tokens":17,"cost":8.264e-05,"model":"deepseek/deepseek-v3.2","prompt_tokens":293,"text":"{\n  \"when\": \"A\",\n  \"effect\": \"C\"\n}"}

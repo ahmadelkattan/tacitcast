@@ -1,0 +1,28 @@
+{
+ "task": "task_86",
+ "changes": [
+  {
+   "k": 0,
+   "event": [
+    {"doc": "doc_3191", "quote": "the resulting site-wide closure renders Unit-Alpha-9921 completely inaccessible within the center until further notice"},
+    {"doc": "doc_3190", "quote": "the requirement for evacuation causes the facility to be closed at the specified midnight timestamp"},
+    {"doc": "doc_3191", "quote": "this lockout is officially initiated at midnight on January 30, 1998"}
+   ],
+   "start": [
+    {"doc": "doc_3190", "quote": "officially initiated at 00:00:00 on January 30, 1998", "form": "calendar"},
+    {"doc": "doc_3191", "quote": "this lockout is officially initiated at midnight on January 30, 1998", "form": "calendar"},
+    {"doc": "doc_3191", "quote": "suspended effective 00:00 hours, January 30, 1998", "form": "calendar"},
+    {"doc": "doc_3192", "quote": "Commencement: January 30, 1998, 00:00 AM", "form": "calendar"}
+   ],
+   "end_or_length": [
+    {"doc": "doc_3193", "quote": "this 216-hour duration is exactly equivalent to nine calendar rotations", "form": "length"},
+    {"doc": "doc_3193", "quote": "following the conclusion of the nine-day block", "form": "length"},
+    {"doc": "doc_3194", "quote": "The total duration of the seal is 216 hours", "form": "length"},
+    {"doc": "doc_3192", "quote": "accounts for the required 216-hour duration", "form": "length"}
+   ],
+   "size": [],
+   "start_needs": "none",
+   "notes": "The closure starting at 00:00 on January 30, 1998 and lasting nine days (216 hours) is stated across the security and maintenance documents. No document says withdrawals fall to zero, only that the unit is inaccessible. doc_3193 also says the window falls in early February, which conflicts with the January 30 start and is not quoted as a witness. Size is null."
+  }
+ ]
+}

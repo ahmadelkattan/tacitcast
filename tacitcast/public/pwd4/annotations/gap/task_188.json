@@ -1,0 +1,21 @@
+{"task": "task_188", "changes": [
+ {"k": 0,
+  "event": [
+   {"doc": "doc_6930", "quote": "the unit recorded values inconsistent with standard traffic flow patterns"},
+   {"doc": "doc_6922", "quote": "a sudden, sharp deviation in data throughput was observed on Echo-Guard Unit 7"},
+   {"doc": "doc_6931", "quote": "following the data anomaly observed between 16:00 and 18:00 on April 4"}
+  ],
+  "start": [
+   {"doc": "doc_6922", "quote": "The anomaly was recorded at exactly 4:00 PM on April 4, 2024.", "form": "calendar"},
+   {"doc": "doc_6923", "quote": "At 16:00 on April 4, 2024", "form": "calendar"}
+  ],
+  "end_or_length": [
+   {"doc": "doc_6925", "quote": "metrics remained elevated for a total duration of one hundred and twenty minutes", "form": "length"},
+   {"doc": "doc_6924", "quote": "persisted without interruption for 120 minutes", "form": "length"},
+   {"doc": "doc_6926", "quote": "Transmission rates returned to parity at 2024-04-04 18:00:00", "form": "end"}
+  ],
+  "size": [],
+  "start_needs": "none",
+  "notes": "Start 16:00 on April 4 and a 120-minute length (to 18:00) appear across several documents; the documents describe a throughput surge rather than explicitly unreliable readings; value is null so size is empty."
+ }
+]}
